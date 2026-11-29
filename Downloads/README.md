@@ -1,0 +1,35 @@
+# 📥 Downloads – دانلود فایل‌ها
+
+All finished learning files in one place. Click **⬇ Download** to download a file directly.
+همه‌ی فایل‌های آماده در یک جا. برای دانلود مستقیم روی **⬇ Download** کلیک کنید.
+
+**Types – انواع فایل:** Fragen = سؤال‌ها · Lösungen = پاسخ‌نامه · Grammatik = دستور زبان مصور · Wortschatz = واژه‌نامه‌ی مصور · Review = جزوه‌ی مروری (گرامر + لغات + سؤال) · APK = اپ آزمون اندروید (آفلاین)
+
+## A1 – Starten wir! A1
+
+### Lektion 7–9 · [folder](A1/L07-09)
+| File – فایل | Contents – محتوا | Pages | Size | |
+|---|---|---|---|---|
+| Deutsch-L7-9-Fragen.pdf | 10 exams × 30 questions – ۱۰ آزمون | 41 | 0.9 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L07-09/Deutsch-L7-9-Fragen.pdf) |
+| Deutsch-L7-9-Loesungen.pdf | Solutions – پاسخ‌نامه | 67 | 1.3 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L07-09/Deutsch-L7-9-Loesungen.pdf) |
+| Deutsch-L7-9-Grammatik.pdf | Illustrated grammar – گرامر مصور | 38 | 2.3 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L07-09/Deutsch-L7-9-Grammatik.pdf) |
+| Deutsch-L7-9-Exams-1.0.0.apk | Android exam app – اپ آزمون اندروید | – | 0.1 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L07-09/Deutsch-L7-9-Exams-1.0.0.apk) |
+
+### Lektion 10–12 · [folder](A1/L10-12)
+| File – فایل | Contents – محتوا | Pages | Size | |
+|---|---|---|---|---|
+| Deutsch-L10-12-Fragen.pdf | 3 exams × 30 questions – ۳ آزمون | 13 | 0.2 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L10-12/Deutsch-L10-12-Fragen.pdf) |
+| Deutsch-L10-12-Loesungen.pdf | Solutions – پاسخ‌نامه | 22 | 0.4 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L10-12/Deutsch-L10-12-Loesungen.pdf) |
+| Deutsch-L10-12-Grammatik.pdf | Illustrated grammar – گرامر مصور | 39 | 2.2 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L10-12/Deutsch-L10-12-Grammatik.pdf) |
+| Deutsch-L10-12-Wortschatz.pdf | 280 words, illustrated – ۲۸۰ واژه | 66 | 7.5 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A1/L10-12/Deutsch-L10-12-Wortschatz.pdf) |
+
+## A2 – Starten wir! A2
+
+### Lektion 1 · [folder](A2/L01)
+| File – فایل | Contents – محتوا | Pages | Size | |
+|---|---|---|---|---|
+| Deutsch-A2-L01.pdf | Review booklet: grammar, vocabulary, 20 questions + answers – جزوه‌ی مروری | – | – | coming soon – به‌زودی |
+
+---
+Android app: after downloading the APK, allow "install from unknown sources" on your phone.
+اپ اندروید: پس از دانلود فایل APK، نصب از «منابع ناشناس» را در گوشی فعال کنید.
