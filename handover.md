@@ -9,7 +9,7 @@ Course materials for Persian-speaking A1 learners, one folder per lesson block. 
 ## Where we are
 - L07-09: delivered (app 1.0.0 + 3 PDFs). Details: L07-09/_work/handover.md
 - L10-12: delivered (4 PDFs incl. Wortschatz). Details: L10-12/_work/handover.md
-- Repository: sources + notes pushed; PDFs/APK in Release "materials-2026-11-16".
+- Repository: sources + notes pushed (2026-11-29). PDFs/APK NOT yet published: this session may not create Releases (HTTP 403) - waiting on the user.
 
 ## Active decisions (2026-11-29)
 - D49 Repository ariasorhab/Starten_Wir is the base of operation; it stays PUBLIC (user: "I want everyone to use it").
