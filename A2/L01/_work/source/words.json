@@ -1,0 +1,682 @@
+[
+ {
+  "de": "kennenlernen",
+  "en": "to get to know, to meet",
+  "fa": "آشنا شدن، ملاقات کردن",
+  "example_de": "Wir haben uns im Sprachkurs kennengelernt.",
+  "example_fa": "ما در کلاس زبان با هم آشنا شدیم.",
+  "level": 2,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "Freut mich sehr.",
+  "en": "Nice to meet you.",
+  "fa": "خوشبختم.",
+  "example_de": "Ich bin Eva. – Freut mich sehr.",
+  "example_fa": "من اوا هستم. – خوشبختم.",
+  "level": 1,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "Lange nicht gesehen.",
+  "en": "Long time no see.",
+  "fa": "مدت‌هاست همدیگر را ندیده‌ایم.",
+  "example_de": "Hallo Tom! Lange nicht gesehen.",
+  "example_fa": "سلام تام! مدت‌هاست همدیگر را ندیده‌ایم.",
+  "level": 2,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "Mir geht's gut.",
+  "en": "I'm fine.",
+  "fa": "حالم خوب است.",
+  "example_de": "Wie geht es dir? – Mir geht's gut.",
+  "example_fa": "حالت چطور است؟ – حالم خوب است.",
+  "level": 1,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "uninteressant",
+  "en": "uninteresting, boring",
+  "fa": "بی‌جذبه، غیرجالب",
+  "example_de": "Der Film war uninteressant.",
+  "example_fa": "فیلم جالب نبود.",
+  "level": 2,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "interessieren",
+  "en": "to interest",
+  "fa": "برای کسی جالب بودن، علاقه‌مند کردن",
+  "example_de": "Fußball interessiert mich nicht.",
+  "example_fa": "فوتبال برای من جالب نیست.",
+  "level": 3,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "persönlich",
+  "en": "personal, in person",
+  "fa": "شخصی، حضوری",
+  "example_de": "Ich möchte dich persönlich kennenlernen.",
+  "example_fa": "می‌خواهم تو را حضوری ببینم و بشناسم.",
+  "level": 2,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "das Alter",
+  "en": "age",
+  "fa": "سن",
+  "example_de": "Das Alter ist für mich nicht wichtig.",
+  "example_fa": "سن برای من مهم نیست.",
+  "level": 2,
+  "group": "eine Person treffen",
+  "outside": false
+ },
+ {
+  "de": "global",
+  "en": "global, worldwide",
+  "fa": "جهانی، در سطح جهان",
+  "example_de": "Die Firma arbeitet global.",
+  "example_fa": "این شرکت در سطح جهانی کار می‌کند.",
+  "level": 3,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "die Herkunft",
+  "en": "origin, background",
+  "fa": "ریشه، اصل و نسب",
+  "example_de": "Meine Herkunft ist mir wichtig.",
+  "example_fa": "ریشه‌ام برای من مهم است.",
+  "level": 3,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "das Lieblingsland, -¨er",
+  "en": "favourite country",
+  "fa": "کشور مورد علاقه",
+  "example_de": "Mein Lieblingsland ist Italien.",
+  "example_fa": "کشور مورد علاقه‌ی من ایتالیاست.",
+  "level": 2,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "der Traum, -¨e",
+  "en": "dream",
+  "fa": "رویا",
+  "example_de": "Reisen ist mein Traum.",
+  "example_fa": "سفر کردن رویای من است.",
+  "level": 2,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "die Grenze, -n",
+  "en": "border",
+  "fa": "مرز",
+  "example_de": "Wir sind gestern über die Grenze gefahren.",
+  "example_fa": "ما دیروز از مرز گذشتیم.",
+  "level": 3,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "die Kultur, -en",
+  "en": "culture",
+  "fa": "فرهنگ",
+  "example_de": "Ich finde die Kultur in Spanien interessant.",
+  "example_fa": "به نظر من فرهنگ اسپانیا جالب است.",
+  "level": 2,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "vergleichen, hat verglichen",
+  "en": "to compare",
+  "fa": "مقایسه کردن",
+  "example_de": "Ich habe die zwei Länder verglichen.",
+  "example_fa": "من دو کشور را مقایسه کردم.",
+  "level": 3,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "Europa",
+  "en": "Europe",
+  "fa": "اروپا",
+  "example_de": "Wir reisen seit einer Woche durch Europa.",
+  "example_fa": "ما یک هفته است که در اروپا سفر می‌کنیم.",
+  "level": 1,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "ganz",
+  "en": "quite, completely, whole",
+  "fa": "کاملاً، خیلی؛ تمام",
+  "example_de": "Das ist ganz einfach.",
+  "example_fa": "این خیلی ساده است.",
+  "level": 2,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "die Unterkunft, -¨e",
+  "en": "accommodation",
+  "fa": "محل اقامت",
+  "example_de": "Die Unterkunft gefällt uns sehr.",
+  "example_fa": "از محل اقامت‌مان خیلی خوشمان می‌آید.",
+  "level": 3,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "die Verpflegung, -en",
+  "en": "catering, meals (board)",
+  "fa": "غذا و پذیرایی، تأمین غذا",
+  "example_de": "Die Verpflegung im Hotel ist gut.",
+  "example_fa": "غذا و پذیرایی در هتل خوب است.",
+  "level": 4,
+  "group": "reisen",
+  "outside": false
+ },
+ {
+  "de": "heiraten",
+  "en": "to marry",
+  "fa": "ازدواج کردن",
+  "example_de": "Meine Schwester heiratet im Sommer.",
+  "example_fa": "خواهرم تابستان ازدواج می‌کند.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "die Oma, -s",
+  "en": "grandma",
+  "fa": "مادربزرگ",
+  "example_de": "Ich habe meine Oma gestern angerufen.",
+  "example_fa": "من دیروز به مادربزرگم زنگ زدم.",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "berichten",
+  "en": "to report, to tell",
+  "fa": "گزارش دادن، تعریف کردن",
+  "example_de": "Sie berichtet über ihre Reise.",
+  "example_fa": "او درباره‌ی سفرش تعریف می‌کند.",
+  "level": 3,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "finden, hat gefunden",
+  "en": "to find; to think",
+  "fa": "پیدا کردن؛ به نظر آمدن",
+  "example_de": "Ich finde den Kurs interessant.",
+  "example_fa": "به نظر من این دوره جالب است.",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "das Motto, -s",
+  "en": "motto",
+  "fa": "شعار",
+  "example_de": "Mein Motto ist: Immer positiv!",
+  "example_fa": "شعار من این است: همیشه مثبت!",
+  "level": 3,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "der Spielplatz, -¨e",
+  "en": "playground",
+  "fa": "زمین بازی کودکان",
+  "example_de": "Er hat die Kinder vom Spielplatz abgeholt.",
+  "example_fa": "او بچه‌ها را از زمین بازی برداشت و آورد.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "immer mehr",
+  "en": "more and more",
+  "fa": "روزبه‌روز بیشتر",
+  "example_de": "Immer mehr Menschen lernen Deutsch.",
+  "example_fa": "روزبه‌روز افراد بیشتری آلمانی یاد می‌گیرند.",
+  "level": 3,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "der Meter, -",
+  "en": "metre",
+  "fa": "متر",
+  "example_de": "Die Grenze ist nur zehn Meter entfernt.",
+  "example_fa": "مرز فقط ده متر دورتر است.",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "verheiratet",
+  "en": "married",
+  "fa": "متأهل",
+  "example_de": "Sie ist seit zwei Jahren verheiratet.",
+  "example_fa": "او دو سال است که متأهل است.",
+  "level": 2,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "die Hochzeit, -en",
+  "en": "wedding",
+  "fa": "عروسی",
+  "example_de": "Wir haben Freunde zur Hochzeit eingeladen.",
+  "example_fa": "ما دوستان را به عروسی دعوت کردیم.",
+  "level": 2,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "die Reise, -n",
+  "en": "trip, journey",
+  "fa": "سفر",
+  "example_de": "Die Reise war sehr schön.",
+  "example_fa": "سفر خیلی زیبا بود.",
+  "level": 1,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "montags",
+  "en": "on Mondays",
+  "fa": "دوشنبه‌ها",
+  "example_de": "Ich habe montags Sprachkurs.",
+  "example_fa": "من دوشنبه‌ها کلاس زبان دارم.",
+  "level": 1,
+  "group": "Wann?",
+  "outside": false
+ },
+ {
+  "de": "dienstags",
+  "en": "on Tuesdays",
+  "fa": "سه‌شنبه‌ها",
+  "example_de": "Dienstags unterrichtet sie Deutsch.",
+  "example_fa": "سه‌شنبه‌ها او آلمانی درس می‌دهد.",
+  "level": 1,
+  "group": "Wann?",
+  "outside": false
+ },
+ {
+  "de": "mittwochs",
+  "en": "on Wednesdays",
+  "fa": "چهارشنبه‌ها",
+  "example_de": "Mittwochs arbeite ich im Büro.",
+  "example_fa": "چهارشنبه‌ها من در دفتر کار می‌کنم.",
+  "level": 1,
+  "group": "Wann?",
+  "outside": false
+ },
+ {
+  "de": "donnerstags",
+  "en": "on Thursdays",
+  "fa": "پنجشنبه‌ها",
+  "example_de": "Donnerstags besuche ich meine Oma.",
+  "example_fa": "پنجشنبه‌ها به دیدن مادربزرگم می‌روم.",
+  "level": 1,
+  "group": "Wann?",
+  "outside": false
+ },
+ {
+  "de": "freitags",
+  "en": "on Fridays",
+  "fa": "جمعه‌ها",
+  "example_de": "Freitags kaufe ich Lebensmittel ein.",
+  "example_fa": "جمعه‌ها مواد غذایی می‌خرم.",
+  "level": 1,
+  "group": "Wann?",
+  "outside": false
+ },
+ {
+  "de": "samstags",
+  "en": "on Saturdays",
+  "fa": "شنبه‌ها",
+  "example_de": "Samstags stehe ich spät auf.",
+  "example_fa": "شنبه‌ها دیر بلند می‌شوم.",
+  "level": 1,
+  "group": "Wann?",
+  "outside": false
+ },
+ {
+  "de": "sonntags",
+  "en": "on Sundays",
+  "fa": "یکشنبه‌ها",
+  "example_de": "Sonntags rufe ich meine Oma an.",
+  "example_fa": "یکشنبه‌ها به مادربزرگم زنگ می‌زنم.",
+  "level": 1,
+  "group": "Wann?",
+  "outside": false
+ },
+ {
+  "de": "unterrichten",
+  "en": "to teach",
+  "fa": "تدریس کردن، درس دادن",
+  "example_de": "Sie unterrichtet seit drei Jahren Deutsch.",
+  "example_fa": "او سه سال است که آلمانی تدریس می‌کند.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "der Master, -",
+  "en": "master's degree",
+  "fa": "کارشناسی ارشد",
+  "example_de": "Der Master dauert zwei Jahre.",
+  "example_fa": "دوره‌ی کارشناسی ارشد دو سال طول می‌کشد.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "den Master machen",
+  "en": "to do a master's degree",
+  "fa": "ارشد خواندن",
+  "example_de": "Sie möchte in Deutschland den Master machen.",
+  "example_fa": "او می‌خواهد در آلمان ارشد بخواند.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "die Prüfung, -en",
+  "en": "exam",
+  "fa": "امتحان",
+  "example_de": "Die Prüfung war nicht schwer.",
+  "example_fa": "امتحان سخت نبود.",
+  "level": 1,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "eine Prüfung machen",
+  "en": "to take an exam",
+  "fa": "امتحان دادن",
+  "example_de": "Ich habe gestern eine Prüfung gemacht.",
+  "example_fa": "من دیروز امتحان دادم.",
+  "level": 2,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "das Au-pair-Mädchen, -",
+  "en": "au pair (girl)",
+  "fa": "دختر اوپر (مراقب کودک)",
+  "example_de": "Das Au-pair-Mädchen kommt aus Spanien.",
+  "example_fa": "دختر اوپر اهل اسپانیاست.",
+  "level": 4,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "die Gastfamilie, -n",
+  "en": "host family",
+  "fa": "خانواده‌ی میزبان",
+  "example_de": "Sie wohnt seit einem Monat bei ihrer Gastfamilie.",
+  "example_fa": "او یک ماه است که پیش خانواده‌ی میزبانش زندگی می‌کند.",
+  "level": 2,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "die Agentur, -en",
+  "en": "agency",
+  "fa": "آژانس",
+  "example_de": "Die Agentur sucht ein Au-pair-Mädchen.",
+  "example_fa": "آژانس دنبال یک دختر اوپر می‌گردد.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "der Sprachkurs, -e",
+  "en": "language course",
+  "fa": "کلاس زبان",
+  "example_de": "Ich mache seit zwei Monaten einen Sprachkurs.",
+  "example_fa": "من دو ماه است که کلاس زبان می‌روم.",
+  "level": 1,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "erfolgreich",
+  "en": "successful",
+  "fa": "موفق",
+  "example_de": "Die Firma ist sehr erfolgreich.",
+  "example_fa": "این شرکت خیلی موفق است.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "zufrieden",
+  "en": "satisfied, content",
+  "fa": "راضی",
+  "example_de": "Ich bin zufrieden, weil mir die Arbeit gefällt.",
+  "example_fa": "راضی‌ام، چون از کارم خوشم می‌آید.",
+  "level": 2,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "selbstständig",
+  "en": "independent, self-employed",
+  "fa": "مستقل، خوداشتغال",
+  "example_de": "Er arbeitet selbstständig.",
+  "example_fa": "او مستقل (برای خودش) کار می‌کند.",
+  "level": 4,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "kontrollieren",
+  "en": "to check, to control",
+  "fa": "کنترل کردن، بررسی کردن",
+  "example_de": "Ich habe die E-Mail kontrolliert.",
+  "example_fa": "من ایمیل را بررسی کردم.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "das Projekt, -e",
+  "en": "project",
+  "fa": "پروژه",
+  "example_de": "Wir arbeiten seit einem Jahr an einem Projekt.",
+  "example_fa": "ما یک سال است که روی یک پروژه کار می‌کنیم.",
+  "level": 2,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "die Kauffrau, -en",
+  "en": "businesswoman, clerk (female)",
+  "fa": "کارمند بازرگانی (زن)",
+  "example_de": "Sie ist Kauffrau für Büromanagement.",
+  "example_fa": "او کارمند بازرگانی در رشته‌ی مدیریت اداری است.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "das Büromanagement, -s",
+  "en": "office management",
+  "fa": "مدیریت اداری",
+  "example_de": "Sie macht eine Ausbildung im Büromanagement.",
+  "example_fa": "او دوره‌ی آموزش حرفه‌ای مدیریت اداری را می‌گذراند.",
+  "level": 4,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "senden",
+  "en": "to send",
+  "fa": "فرستادن، ارسال کردن",
+  "example_de": "Ich sende dir die Fotos per E-Mail.",
+  "example_fa": "عکس‌ها را با ایمیل برایت می‌فرستم.",
+  "level": 3,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "schicken",
+  "en": "to send",
+  "fa": "فرستادن",
+  "example_de": "Er hat mir eine E-Mail geschickt.",
+  "example_fa": "او برای من یک ایمیل فرستاد.",
+  "level": 2,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "ausdrucken",
+  "en": "to print out",
+  "fa": "پرینت گرفتن، چاپ کردن",
+  "example_de": "Sie hat die E-Mail ausgedruckt.",
+  "example_fa": "او ایمیل را پرینت گرفت.",
+  "level": 2,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "die Universitätsklinik, -en",
+  "en": "university hospital",
+  "fa": "بیمارستان دانشگاهی",
+  "example_de": "Mein Freund arbeitet an der Universitätsklinik.",
+  "example_fa": "دوستم در بیمارستان دانشگاهی کار می‌کند.",
+  "level": 4,
+  "group": "studieren und arbeiten",
+  "outside": false
+ },
+ {
+  "de": "Warum?",
+  "en": "Why?",
+  "fa": "چرا؟",
+  "example_de": "Warum lernst du Deutsch?",
+  "example_fa": "چرا آلمانی یاد می‌گیری؟",
+  "level": 1,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "weil",
+  "en": "because",
+  "fa": "چون، زیرا",
+  "example_de": "Ich lerne Deutsch, weil ich in Berlin arbeiten möchte.",
+  "example_fa": "من آلمانی یاد می‌گیرم، چون می‌خواهم در برلین کار کنم.",
+  "level": 2,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "die Frage, -n",
+  "en": "question",
+  "fa": "سؤال",
+  "example_de": "Ich habe eine Frage.",
+  "example_fa": "من یک سؤال دارم.",
+  "level": 1,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "Was heißt …?",
+  "en": "What does … mean? / What is … called?",
+  "fa": "… چه معنی می‌دهد؟ / … چه می‌شود؟",
+  "example_de": "Was heißt «Unterkunft» auf Englisch?",
+  "example_fa": "«Unterkunft» به انگلیسی چه می‌شود؟",
+  "level": 2,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "Was bedeutet …?",
+  "en": "What does … mean?",
+  "fa": "… یعنی چه؟",
+  "example_de": "Was bedeutet «Grenze»?",
+  "example_fa": "«Grenze» یعنی چه؟",
+  "level": 2,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "bedeuten",
+  "en": "to mean",
+  "fa": "معنی داشتن، یعنی",
+  "example_de": "Dieses Wort bedeutet etwas anderes.",
+  "example_fa": "این کلمه معنی دیگری دارد.",
+  "level": 2,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "Das ist wirklich interessant!",
+  "en": "That is really interesting!",
+  "fa": "این واقعاً جالب است!",
+  "example_de": "Du hast in Japan gelebt? Das ist wirklich interessant!",
+  "example_fa": "تو در ژاپن زندگی کرده‌ای؟ این واقعاً جالب است!",
+  "level": 2,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "Das ist neu für mich!",
+  "en": "That is new to me!",
+  "fa": "این برای من تازگی دارد!",
+  "example_de": "Du bist verheiratet? Das ist neu für mich!",
+  "example_fa": "تو متأهلی؟ این برای من تازگی دارد!",
+  "level": 2,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "Ach ja?",
+  "en": "Oh really?",
+  "fa": "اوه، جدی؟",
+  "example_de": "Ich bin seit einem Jahr verheiratet. – Ach ja?",
+  "example_fa": "من یک سال است که متأهلم. – اوه، جدی؟",
+  "level": 1,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "Ganz klar, …",
+  "en": "Of course, … / Clearly, …",
+  "fa": "معلوم است که …، قطعاً …",
+  "example_de": "Ganz klar, ich komme zur Hochzeit!",
+  "example_fa": "معلوم است که به عروسی می‌آیم!",
+  "level": 3,
+  "group": "nachfragen",
+  "outside": false
+ },
+ {
+  "de": "natürlich",
+  "en": "of course, naturally",
+  "fa": "البته، طبیعتاً",
+  "example_de": "Kommst du mit? – Natürlich!",
+  "example_fa": "همراه می‌آیی؟ – البته!",
+  "level": 1,
+  "group": "nachfragen",
+  "outside": false
+ }
+]

@@ -5,7 +5,7 @@ import json, re, subprocess, sys, unicodedata
 from pathlib import Path
 from pypdf import PdfReader
 
-work = Path(sys.argv[1]).resolve(); src = work / "source"; pdf = work.parent / "Deutsch-A2-L01-Review.pdf"
+work = Path(sys.argv[1]).resolve(); src = work / "source"; pdf = work.parent.parent.parent / "Downloads" / "A2" / "L01" / "Deutsch-A2-L01.pdf"
 fails = 0
 def res(ok, msg):
     global fails

@@ -28,7 +28,7 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 ### Lektion 1 · [folder](A2/L01)
 | File – فایل | Contents – محتوا | Pages | Size | |
 |---|---|---|---|---|
-| Deutsch-A2-L01.pdf | Review booklet: grammar, vocabulary, 20 questions + answers – جزوه‌ی مروری | – | – | coming soon – به‌زودی |
+| Deutsch-A2-L01.pdf | Review booklet: 4 grammar topics with diagrams, 68 words, 20 questions + answers – جزوه‌ی مروری: گرامر، لغات، ۲۰ سؤال و پاسخ‌نامه | 10 | 0.5 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L01/Deutsch-A2-L01.pdf) |
 
 ---
 Android app: after downloading the APK, allow "install from unknown sources" on your phone.

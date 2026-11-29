@@ -13,7 +13,7 @@ Free German learning materials for Persian-speaking A1/A2 learners: exam questio
 |---|---|---|---|
 | [A1/L07-09](Downloads/A1/L07-09) | Lektion 7, 8, 9 | Fragen, Lösungen, Grammatik PDFs + Android app 1.0.0 | 10 exams × 30 questions |
 | [A1/L10-12](Downloads/A1/L10-12) | Lektion 10, 11, 12 | Fragen, Lösungen, Grammatik, Wortschatz PDFs | 3 exams × 30 questions, 280 words |
-| A2/L01 | A2 Lektion 1 | Review booklet PDF (in progress) | grammar, vocabulary, 20 questions |
+| [A2/L01](Downloads/A2/L01) | A2 Lektion 1 | Review booklet PDF | grammar, 68 words, 20 questions + answers |
 
 ## Repository layout
 

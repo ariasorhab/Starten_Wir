@@ -1,0 +1,219 @@
+[
+ {
+  "n": 1,
+  "type": "gap",
+  "question": "Der Sprachkurs gefällt ____ sehr. (ich)",
+  "hint_fa": "ضمیر ich در حالت Dativ",
+  "answer": "mir",
+  "topics": [
+   "dativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 2,
+  "type": "gap",
+  "question": "Lange nicht gesehen! Wie geht es ____? (du)",
+  "hint_fa": "ضمیر du در حالت Dativ",
+  "answer": "dir",
+  "topics": [
+   "dativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 3,
+  "type": "short",
+  "question": "Antworten Sie: Wie geht es Ihnen? (gut)",
+  "hint_fa": "با «من» جواب بده",
+  "answer": "Mir geht's gut. / Mir geht es gut.",
+  "topics": [
+   "dativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 4,
+  "type": "gap",
+  "question": "Wie gefällt die Gastfamilie ____? (Sie, höflich)",
+  "hint_fa": "ضمیر رسمی Sie در Dativ",
+  "answer": "Ihnen",
+  "topics": [
+   "dativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 5,
+  "type": "gap",
+  "question": "Wie geht es der Oma? – ____ geht es gut. (sie)",
+  "hint_fa": "sie (مفرد، مؤنث) در Dativ",
+  "answer": "Ihr",
+  "topics": [
+   "dativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 6,
+  "type": "gap",
+  "question": "Ich ____ die E-Mail gestern ____. (ausdrucken)",
+  "hint_fa": "فعل جداشدنی با haben",
+  "answer": "habe … ausgedruckt",
+  "topics": [
+   "perfekt",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 7,
+  "type": "short",
+  "question": "Perfekt: Er lernt Eva kennen.",
+  "hint_fa": "",
+  "answer": "Er hat Eva kennengelernt.",
+  "topics": [
+   "perfekt",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 8,
+  "type": "short",
+  "question": "Perfekt: Ich stehe um sieben Uhr auf.",
+  "hint_fa": "فعل جداشدنی با sein",
+  "answer": "Ich bin um sieben Uhr aufgestanden.",
+  "topics": [
+   "perfekt"
+  ]
+ },
+ {
+  "n": 9,
+  "type": "short",
+  "question": "Perfekt: Ich rufe meine Oma an.",
+  "hint_fa": "",
+  "answer": "Ich habe meine Oma angerufen.",
+  "topics": [
+   "perfekt",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 10,
+  "type": "short",
+  "question": "Perfekt: Wir laden Freunde ein.",
+  "hint_fa": "",
+  "answer": "Wir haben Freunde eingeladen.",
+  "topics": [
+   "perfekt"
+  ]
+ },
+ {
+  "n": 11,
+  "type": "gap",
+  "question": "Sie arbeitet seit ____ Woche in der Agentur. (eine)",
+  "hint_fa": "seit + Dativ مؤنث",
+  "answer": "einer",
+  "topics": [
+   "seit",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 12,
+  "type": "gap",
+  "question": "Er wohnt seit zwei ____ bei seiner Gastfamilie. (Monat)",
+  "hint_fa": "seit + جمع در Dativ",
+  "answer": "Monaten",
+  "topics": [
+   "seit",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 13,
+  "type": "short",
+  "question": "Welche Frage passt? – Seit einem Jahr unterrichte ich Deutsch.",
+  "hint_fa": "با Seit wann شروع کن",
+  "answer": "Seit wann unterrichtest du Deutsch? / Seit wann unterrichten Sie Deutsch?",
+  "topics": [
+   "seit",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 14,
+  "type": "short",
+  "question": "Antworten Sie: Seit wann lernst du Deutsch? (2 Jahre)",
+  "hint_fa": "",
+  "answer": "Seit zwei Jahren.",
+  "topics": [
+   "seit"
+  ]
+ },
+ {
+  "n": 15,
+  "type": "short",
+  "question": "Verbinden Sie mit weil: Ich mache den Master. Das ist wichtig für mich.",
+  "hint_fa": "جمله‌ی دوم دلیل است",
+  "answer": "Ich mache den Master, weil das wichtig für mich ist. / Ich mache den Master, weil das für mich wichtig ist.",
+  "topics": [
+   "weil",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 16,
+  "type": "gap",
+  "question": "Ich bin zufrieden, weil mein Sprachkurs sehr gut ____. (sein)",
+  "hint_fa": "فعل به آخر جمله می‌رود",
+  "answer": "ist",
+  "topics": [
+   "weil",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 17,
+  "type": "short",
+  "question": "Antworten Sie mit weil: Warum lernst du Deutsch? (in Deutschland arbeiten möchte)",
+  "hint_fa": "با Weil شروع کن",
+  "answer": "Weil ich in Deutschland arbeiten möchte.",
+  "topics": [
+   "weil"
+  ]
+ },
+ {
+  "n": 18,
+  "type": "short",
+  "question": "Verbinden Sie mit weil: Anna ist erfolgreich. Sie arbeitet sehr viel.",
+  "hint_fa": "جمله‌ی دوم دلیل است",
+  "answer": "Anna ist erfolgreich, weil sie sehr viel arbeitet.",
+  "topics": [
+   "weil",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 19,
+  "type": "gap",
+  "question": "Sie ist müde, weil sie früh ____ ____. (aufstehen)",
+  "hint_fa": "Perfekt در جمله‌ی weil",
+  "answer": "aufgestanden ist",
+  "topics": [
+   "perfekt",
+   "weil"
+  ]
+ },
+ {
+  "n": 20,
+  "type": "gap",
+  "question": "Meine Oma wohnt seit einem Jahr in Berlin. Die Stadt gefällt ____ sehr. (sie)",
+  "hint_fa": "Dativ مفرد مؤنث",
+  "answer": "ihr",
+  "topics": [
+   "seit",
+   "dativ",
+   "wortschatz"
+  ]
+ }
+]
