@@ -1,4 +1,1 @@
-# Built files are published as GitHub Release assets
-*.pdf
-*.apk
 __pycache__/

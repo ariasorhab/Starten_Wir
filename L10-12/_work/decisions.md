@@ -30,3 +30,5 @@ D48 2026-11-16 22:31 user approved: root folder E:\#Sources\Mahboob\Starten Wir;
 D49 2026-11-29 GitHub ariasorhab/Starten_Wir is the base of operation, public (user: "I want everyone to use it")
 D50 PDFs/APK not committed; published as Release assets
 D51 Layout kept (root README + handover, notes in _work)
+D52 PDFs/APK committed in lesson folders (Release not allowed, HTTP 403; user 18:10)
+D53 Old 3-lesson PDFs not split; future material lesson by lesson, one folder per lesson

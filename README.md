@@ -6,23 +6,26 @@ Free German learning materials for Persian-speaking A1 learners: exam questions 
 
 ## Downloads
 
-PDFs and the app are on the **[Releases page](https://github.com/ariasorhab/Starten_Wir/releases)**.
+Open a lesson folder and download the PDF (or the APK for the Android app): click the file, then the download button.
 
-| Block | Lessons | Files | Contents |
+برای دانلود، پوشه‌ی درس را باز کنید، روی فایل کلیک کنید و دکمه‌ی دانلود را بزنید.
+
+| Folder | Lessons | Files | Contents |
 |---|---|---|---|
 | L07-09 | Lektion 7, 8, 9 | Fragen, Lösungen, Grammatik PDFs + Android app 1.0.0 | 10 exams × 30 questions |
 | L10-12 | Lektion 10, 11, 12 | Fragen, Lösungen, Grammatik, Wortschatz PDFs | 3 exams × 30 questions, 280 words |
 
-## Repository layout (same for every lesson block)
+## Repository layout
 
-- `Lxx-yy/` – one folder per lesson block (the PDFs live in Releases)
-- `Lxx-yy/_work/` – project notes (handover, ledger, decisions, task board), inputs and source files to rebuild the PDFs and the app
+- `L07-09/`, `L10-12/` – finished PDFs (and the app) for these lesson blocks
+- from Lektion 13 on: one folder per lesson (`L13/`, `L14/` …)
+- `<folder>/_work/` – project notes (handover, ledger, decisions, task board), inputs and source files to rebuild the PDFs and the app
 
 Colours: 1st lesson of a block blue, 2nd teal, 3rd orange.
 
 ## Rebuild
 
-See `Lxx-yy/_work/handover.md` ("How to rebuild").
+See `<folder>/_work/handover.md` ("How to rebuild").
 
 ## Project status
 
