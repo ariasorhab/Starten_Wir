@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deutsch Lektion 7–9</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --text: #1d2330;
+    --muted: #5b6474;
+    --line: #d5dae3;
+    --accent: #2456c7;
+    --accent-text: #ffffff;
+    --ok-bg: #e3f6e8;
+    --ok-text: #17672d;
+    --bad-bg: #fde6e6;
+    --bad-text: #a31d1d;
+    --box: #eef2fa;
+    --chip: #dfe7f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121418;
+      --card: #1d2129;
+      --text: #e8ebf1;
+      --muted: #9aa3b2;
+      --line: #343b48;
+      --accent: #6d95ff;
+      --accent-text: #0d1220;
+      --ok-bg: #173d24;
+      --ok-text: #9be3b2;
+      --bad-bg: #4a1d1d;
+      --bad-text: #ffb3b3;
+      --box: #232a36;
+      --chip: #2b3650;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Tahoma, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 12px 14px 32px; }
+  header.top {
+    display: flex; align-items: center; justify-content: space-between;
+    min-height: 48px; margin-bottom: 8px;
+  }
+  header.top h1 { font-size: 1.15rem; margin: 0; }
+  a { color: var(--accent); }
+  a.navlink {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px;
+    text-decoration: none; font-weight: 600;
+  }
+  h1.home-title { font-size: 1.6rem; margin: 12px 0 4px; line-height: 1.25; }
+  p.subtitle { margin: 0 0 18px; color: var(--muted); }
+
+  /* home cards */
+  .exam-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  a.card {
+    display: block; min-height: 64px; padding: 14px 16px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    text-decoration: none; color: var(--text);
+  }
+  a.card:active { transform: scale(0.99); }
+  .card-title { font-size: 1.1rem; font-weight: 700; }
+  .card-meta { color: var(--muted); font-size: 0.95rem; }
+  .card-best { margin-top: 4px; font-size: 0.98rem; }
+  .card-best.done { color: var(--ok-text); font-weight: 600; }
+
+  /* exam screen */
+  .progress { height: 10px; background: var(--line); border-radius: 6px; overflow: hidden; margin: 6px 0 8px; }
+  .progress .fill { height: 100%; background: var(--accent); width: 0; transition: width 0.2s; }
+  .count { color: var(--muted); font-size: 0.95rem; margin-bottom: 10px; }
+  .tag {
+    display: inline-block; background: var(--chip); color: var(--text);
+    padding: 3px 10px; border-radius: 999px; font-size: 0.9rem; margin-bottom: 10px;
+  }
+  .instruction { font-weight: 600; margin: 0 0 6px; color: var(--muted); }
+  .prompt {
+    font-size: 1.25rem; line-height: 1.7; margin: 0 0 16px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px;
+    overflow-wrap: anywhere;
+  }
+  .blank {
+    display: inline-block; min-width: 4.5em; border-bottom: 3px solid var(--accent);
+    margin: 0 2px; text-align: center; color: transparent; user-select: none;
+  }
+  .answer-input {
+    width: 100%; min-height: 52px; padding: 10px 14px; font-size: 1.2rem;
+    border: 2px solid var(--line); border-radius: 12px; background: var(--card); color: var(--text);
+    font-family: inherit;
+  }
+  .answer-input:focus { outline: none; border-color: var(--accent); }
+  .answer-input:disabled { opacity: 0.9; }
+  .chars { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+  .chars button {
+    min-width: 44px; min-height: 44px; font-size: 1.15rem; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer;
+  }
+  .chars button:disabled { opacity: 0.45; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+  button.btn {
+    min-height: 48px; padding: 10px 18px; border-radius: 12px; font-size: 1.05rem; font-weight: 600;
+    border: 1px solid var(--accent); background: var(--accent); color: var(--accent-text); cursor: pointer;
+    font-family: inherit;
+  }
+  button.btn.secondary { background: var(--card); color: var(--accent); }
+  button.btn.ghost { background: transparent; border-color: var(--line); color: var(--text); }
+  button.btn:disabled { opacity: 0.5; }
+  .btn-row { flex: 1 1 auto; }
+  .spacer { flex: 1 1 100%; }
+
+  .verdict {
+    font-size: 1.2rem; font-weight: 700; padding: 12px 14px; border-radius: 12px; margin: 14px 0 10px;
+  }
+  .verdict.ok { background: var(--ok-bg); color: var(--ok-text); }
+  .verdict.bad { background: var(--bad-bg); color: var(--bad-text); }
+  .detail { margin: 6px 0; }
+  .detail .lbl { color: var(--muted); font-size: 0.95rem; display: block; }
+  .detail .val { font-size: 1.1rem; font-weight: 600; overflow-wrap: anywhere; }
+  .box {
+    background: var(--box); border-radius: 12px; padding: 12px 14px; margin: 10px 0;
+  }
+  .box h3 { margin: 0 0 4px; font-size: 0.95rem; color: var(--muted); font-weight: 600; }
+  .box p { margin: 0; overflow-wrap: anywhere; }
+  .note { color: var(--ok-text); font-weight: 600; margin: 6px 0; }
+
+  /* Persian text */
+  .fa { direction: rtl; text-align: right; font-family: Tahoma, system-ui, sans-serif; }
+  .prompt.fa { text-align: right; }
+
+  /* result screen */
+  .score-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 18px 16px; text-align: center; margin-bottom: 14px;
+  }
+  .score-big { font-size: 2.2rem; font-weight: 800; margin: 4px 0; }
+  .score-pct { font-size: 1.1rem; color: var(--muted); }
+  .score-msg { font-size: 1.05rem; margin-top: 8px; }
+  .score-best { color: var(--muted); font-size: 0.95rem; margin-top: 6px; }
+  h2.section { font-size: 1.1rem; margin: 18px 0 8px; }
+  .wrong-item {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 12px 14px; margin-bottom: 10px;
+  }
+  .wrong-item .prompt-small { font-size: 1.05rem; margin-bottom: 6px; overflow-wrap: anywhere; }
+  .result-actions { display: grid; gap: 10px; margin-top: 16px; }
+  .result-actions .btn { width: 100%; text-align: center; text-decoration: none; display: flex; align-items: center; justify-content: center; }
+  .empty { padding: 24px 0; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1 id="top-title">Deutsch Lektion 7–9</h1>
+    <span></span>
+  </header>
+  <main id="app" aria-live="polite"></main>
+</div>
+
+<script src="questions.js"></script>
+<script src="grade.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  var STORE_PREFIX = 'deL79.best.';
+  var app = document.getElementById('app');
+  var state = null; // in-memory state of the exam being taken
+
+  // ---------- helpers ----------
+  function esc(s) {
+    return String(s === null || s === undefined ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function allQuestions() {
+    var list = (typeof window.QUESTIONS !== 'undefined' && Array.isArray(window.QUESTIONS)) ? window.QUESTIONS : [];
+    return list;
+  }
+
+  function examNumbers() {
+    var seen = {};
+    var nums = [];
+    allQuestions().forEach(function (q) {
+      var n = Number(q.exam);
+      if (!seen[n]) { seen[n] = true; nums.push(n); }
+    });
+    nums.sort(function (a, b) { return a - b; });
+    return nums;
+  }
+
+  function questionsFor(n) {
+    return allQuestions().filter(function (q) { return Number(q.exam) === n; });
+  }
+
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function getBest(n) {
+    try {
+      var v = window.localStorage.getItem(STORE_PREFIX + n);
+      if (v === null) return null;
+      var i = parseInt(v, 10);
+      if (isFinite(i) && i >= 0) return i;
+      return null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function saveBest(n, score) {
+    try {
+      var prev = getBest(n);
+      if (prev === null || score > prev) {
+        window.localStorage.setItem(STORE_PREFIX + n, String(score));
+      }
+    } catch (e) { /* storage unavailable: ignore */ }
+  }
+
+  function blankify(text) {
+    // gap "___" is shown as a visible blank; everything else is escaped text
+    var parts = String(text || '').split('___');
+    if (parts.length === 1) return esc(text);
+    var out = '';
+    for (var i = 0; i < parts.length; i++) {
+      out += esc(parts[i]);
+      if (i < parts.length - 1) out += '<span class="blank" aria-label="Lücke">______</span>';
+    }
+    return out;
+  }
+
+  function otherAnswers(q) {
+    var mainN = normalize(q.model_answer);
+    var seen = {};
+    var out = [];
+    (q.answers || []).forEach(function (a) {
+      var n = normalize(a);
+      if (n !== mainN && !seen[n]) { seen[n] = true; out.push(a); }
+    });
+    return out;
+  }
+
+  function setRoute(hash) {
+    try {
+      history.replaceState(null, '', hash);
+      render();
+    } catch (e) {
+      location.hash = hash;
+    }
+  }
+
+  function parseRoute() {
+    var h = location.hash || '#/';
+    var m = /^#\/exam\/(\d+)$/.exec(h);
+    if (m) return { name: 'exam', exam: parseInt(m[1], 10) };
+    m = /^#\/result\/(\d+)$/.exec(h);
+    if (m) return { name: 'result', exam: parseInt(m[1], 10) };
+    return { name: 'home' };
+  }
+
+  function setTitle(t) {
+    document.title = t;
+  }
+
+  function shownAnswer(r) {
+    if (r.skipped || String(r.input || '').trim() === '') return '(keine Antwort)';
+    return esc(r.input);
+  }
+
+  // ---------- home ----------
+  function renderHome() {
+    setTitle('Deutsch Lektion 7–9');
+    var nums = examNumbers();
+    var html = '<h1 class="home-title">Deutsch Lektion 7–9</h1>' +
+      '<p class="subtitle">10 Prüfungen · je 30 Fragen</p>';
+    if (nums.length === 0) {
+      html += '<p class="empty">Keine Fragen gefunden.</p>';
+      app.innerHTML = html;
+      return;
+    }
+    html += '<ul class="exam-list">';
+    nums.forEach(function (n) {
+      var count = questionsFor(n).length;
+      var best = getBest(n);
+      var bestLine = best === null
+        ? '<div class="card-best">Noch nicht gemacht</div>'
+        : '<div class="card-best done">Beste: ' + esc(best) + '/' + esc(count) + '</div>';
+      html += '<li><a class="card" href="#/exam/' + n + '">' +
+        '<div class="card-title">Prüfung ' + esc(n) + '</div>' +
+        '<div class="card-meta">' + esc(count) + ' Fragen</div>' +
+        bestLine + '</a></li>';
+    });
+    html += '</ul>';
+    app.innerHTML = html;
+  }
+
+  // ---------- exam ----------
+  function newExamState(n) {
+    var qs = shuffle(questionsFor(n));
+    return { exam: n, qs: qs, pos: 0, results: [], phase: 'ask', finished: false };
+  }
+
+  function drawBack(label) {
+    return '<p><a class="navlink" href="#/">' + esc(label || '← Übersicht') + '</a></p>';
+  }
+
+  function renderExam(n) {
+    var qs = questionsFor(n);
+    setTitle('Prüfung ' + n);
+    if (qs.length === 0) {
+      app.innerHTML = '<h2 class="section">Prüfung ' + esc(n) + '</h2>' +
+        '<p class="empty">Diese Prüfung hat keine Fragen.</p>' + drawBack('← Zur Übersicht');
+      return;
+    }
+    if (!state) state = newExamState(n);
+    drawQuestion();
+  }
+
+  function drawQuestion() {
+    var total = state.qs.length;
+    var q = state.qs[state.pos];
+    var checked = state.phase === 'checked';
+    var rec = checked ? state.results[state.pos] : null;
+    var isGap = q.type === 'gap';
+    var pct = Math.round((state.pos / total) * 100);
+
+    var html = '';
+    html += '<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="' + total +
+      '" aria-valuenow="' + (state.pos) + '"><div class="fill" style="width:' + pct + '%"></div></div>';
+    html += '<div class="count">Frage ' + (state.pos + 1) + ' / ' + total + '</div>';
+    html += '<span class="tag">Lektion ' + esc(q.lesson) + ' · ' + esc(q.topic) + '</span>';
+    html += '<p class="instruction">' + esc(q.instruction_de) + '</p>';
+    html += '<div class="prompt">' + blankify(q.prompt_de) + '</div>';
+
+    html += '<input id="ans" class="answer-input" type="text" ' +
+      'autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" ' +
+      'enterkeyhint="done" aria-label="Antwort" ' +
+      (checked ? 'disabled ' : '') +
+      'value="' + esc(checked ? (rec.skipped ? '' : rec.input) : '') + '">';
+
+    html += '<div class="chars" role="group" aria-label="Sonderzeichen">';
+    ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'].forEach(function (c) {
+      html += '<button type="button" class="ch" data-ch="' + c + '"' + (checked ? ' disabled' : '') + '>' + c + '</button>';
+    });
+    html += '</div>';
+
+    if (!checked) {
+      html += '<div class="actions">' +
+        '<button type="button" class="btn btn-row" id="btn-check">Prüfen</button>' +
+        '<button type="button" class="btn ghost btn-row" id="btn-idk">Weiß ich nicht</button>' +
+        '</div>';
+    } else {
+      var ok = rec.correct;
+      html += '<div class="verdict ' + (ok ? 'ok' : 'bad') + '">' +
+        (ok ? 'Richtig!' : 'Leider falsch') + '</div>';
+      if (!ok) {
+        html += '<div class="detail"><span class="lbl">Deine Antwort:</span>' +
+          '<span class="val">' + shownAnswer(rec) + '</span></div>';
+        html += '<div class="detail"><span class="lbl">Richtige Antwort:</span>' +
+          '<span class="val">' + esc(q.model_answer) + '</span></div>';
+        var others = otherAnswers(q);
+        if (others.length) {
+          html += '<div class="detail"><span class="lbl">Auch richtig:</span>' +
+            '<span class="val">' + esc(others.join(' · ')) + '</span></div>';
+        }
+      }
+      html += '<div class="box"><h3>Erklärung</h3><p>' + esc(q.explain_de) + '</p></div>';
+      html += '<div class="box fa" dir="rtl" lang="fa"><p>' + esc(q.explain_fa) + '</p></div>';
+
+      if (rec.overridden) {
+        html += '<p class="note">Als richtig gezählt.</p>';
+      }
+      html += '<div class="actions">';
+      if (!ok && !rec.overridden) {
+        html += '<button type="button" class="btn secondary btn-row" id="btn-override">Meine Antwort war richtig</button>';
+      }
+      html += '<button type="button" class="btn btn-row" id="btn-next">Weiter</button>';
+      html += '</div>';
+    }
+
+    app.innerHTML = html;
+    bindQuestion(checked);
+  }
+
+  function bindQuestion(checked) {
+    var input = document.getElementById('ans');
+    var btnCheck = document.getElementById('btn-check');
+    var btnIdk = document.getElementById('btn-idk');
+    var btnOverride = document.getElementById('btn-override');
+    var btnNext = document.getElementById('btn-next');
+
+    Array.prototype.forEach.call(app.querySelectorAll('button.ch'), function (b) {
+      // keep the keyboard open and the caret in the input
+      b.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      b.addEventListener('click', function () { insertChar(b.getAttribute('data-ch')); });
+    });
+
+    if (!checked) {
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); check(false); }
+      });
+      btnCheck.addEventListener('click', function () { check(false); });
+      btnIdk.addEventListener('click', function () { check(true); });
+      input.focus();
+    } else {
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); next(); }
+      });
+      if (btnOverride) btnOverride.addEventListener('click', override);
+      btnNext.addEventListener('click', next);
+      btnNext.focus();
+    }
+  }
+
+  function insertChar(ch) {
+    var el = document.getElementById('ans');
+    if (!el || el.disabled) return;
+    var s = el.selectionStart;
+    var e = el.selectionEnd;
+    if (typeof s !== 'number') { s = el.value.length; e = s; }
+    el.value = el.value.slice(0, s) + ch + el.value.slice(e);
+    var p = s + ch.length;
+    try { el.setSelectionRange(p, p); } catch (err) { /* ignore */ }
+    el.focus();
+  }
+
+  function check(skipped) {
+    if (state.phase !== 'ask') return;
+    var q = state.qs[state.pos];
+    var input = skipped ? '' : (document.getElementById('ans') || { value: '' }).value;
+    var correct = skipped ? false : isCorrect(input, q.answers);
+    state.results[state.pos] = {
+      q: q, input: input, correct: correct, skipped: skipped, overridden: false
+    };
+    state.phase = 'checked';
+    drawQuestion();
+  }
+
+  function override() {
+    if (state.phase !== 'checked') return;
+    var rec = state.results[state.pos];
+    if (!rec || rec.correct || rec.overridden) return;
+    rec.correct = true;
+    rec.overridden = true;
+    drawQuestion();
+  }
+
+  function next() {
+    if (state.phase !== 'checked') return;
+    state.pos++;
+    if (state.pos >= state.qs.length) {
+      finishExam();
+      return;
+    }
+    state.phase = 'ask';
+    drawQuestion();
+  }
+
+  function finishExam() {
+    var n = state.exam;
+    var total = state.qs.length;
+    var score = 0;
+    state.results.forEach(function (r) { if (r && r.correct) score++; });
+    state.finished = true;
+    state.score = score;
+    state.total = total;
+    saveBest(n, score);
+    setRoute('#/result/' + n);
+  }
+
+  // ---------- result ----------
+  function renderResult(n) {
+    setTitle('Ergebnis Prüfung ' + n);
+    var html = '<h2 class="section">Ergebnis · Prüfung ' + esc(n) + '</h2>';
+
+    if (!state || state.exam !== n || !state.finished) {
+      var best = getBest(n);
+      var total = questionsFor(n).length;
+      html += '<p class="empty">Das Ergebnis ist nicht mehr verfügbar.</p>';
+      if (best !== null) html += '<p class="score-best">Beste: ' + esc(best) + '/' + esc(total) + '</p>';
+      html += '<div class="result-actions">' +
+        '<a class="btn" href="#/exam/' + n + '">Nochmal</a>' +
+        '<a class="btn secondary" href="#/">Zur Übersicht</a></div>';
+      app.innerHTML = html;
+      return;
+    }
+
+    var score = state.score;
+    var total2 = state.total;
+    var pct = total2 ? Math.round((score / total2) * 100) : 0;
+    var msg;
+    if (pct >= 90) msg = 'Ausgezeichnet!';
+    else if (pct >= 70) msg = 'Sehr gut!';
+    else if (pct >= 50) msg = 'Gut gemacht – übe weiter.';
+    else msg = 'Nicht aufgeben – wiederhole die Übungen.';
+    var best2 = getBest(n);
+
+    html += '<div class="score-card">' +
+      '<div class="score-big">' + esc(score) + ' / ' + esc(total2) + '</div>' +
+      '<div class="score-pct">' + esc(pct) + ' %</div>' +
+      '<div class="score-msg">' + esc(msg) + '</div>' +
+      '<div class="score-best">Beste: ' + esc(best2 === null ? score : best2) + '/' + esc(total2) + '</div>' +
+      '</div>';
+
+    var wrong = state.results.filter(function (r) { return r && !r.correct; });
+    if (wrong.length === 0) {
+      html += '<p>Alle Antworten richtig.</p>';
+    } else {
+      html += '<h2 class="section">Falsche Antworten (' + wrong.length + ')</h2>';
+      wrong.forEach(function (r) {
+        html += '<div class="wrong-item">' +
+          '<div class="prompt-small">' + blankify(r.q.prompt_de) + '</div>' +
+          '<div class="detail"><span class="lbl">Deine Antwort:</span>' +
+          '<span class="val">' + shownAnswer(r) + '</span></div>' +
+          '<div class="detail"><span class="lbl">Richtige Antwort:</span>' +
+          '<span class="val">' + esc(r.q.model_answer) + '</span></div>' +
+          '<div class="box fa" dir="rtl" lang="fa"><p>' + esc(r.q.explain_fa) + '</p></div>' +
+          '</div>';
+      });
+    }
+
+    html += '<div class="result-actions">' +
+      '<a class="btn" href="#/exam/' + n + '">Nochmal</a>' +
+      '<a class="btn secondary" href="#/">Zur Übersicht</a></div>';
+    app.innerHTML = html;
+  }
+
+  // ---------- router ----------
+  function render() {
+    var r = parseRoute();
+    // leaving an exam discards it
+    if (state) {
+      var keep = (r.name === 'exam' && state.exam === r.exam && !state.finished) ||
+                 (r.name === 'result' && state.exam === r.exam && state.finished);
+      if (!keep) state = null;
+    }
+    // a finished exam restarts when its exam route is opened again
+    if (r.name === 'exam') {
+      renderExam(r.exam);
+    } else if (r.name === 'result') {
+      renderResult(r.exam);
+    } else {
+      renderHome();
+    }
+    window.scrollTo(0, 0);
+  }
+
+  window.addEventListener('hashchange', render);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', render);
+  } else {
+    render();
+  }
+})();
+</script>
+</body>
+</html>

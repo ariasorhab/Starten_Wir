@@ -1,0 +1,1382 @@
+[
+ {
+  "id": "E01-L10-01",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Wo? Wohin? Wann?",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Familie Weber macht Urlaub ___ Italien. (Wo?)",
+  "answers": [
+   "in"
+  ],
+  "model_answer": "in",
+  "explain_de": "Wo? Bei einem Land sagen wir in: in Italien.",
+  "explain_fa": "با سؤال Wo? و نام کشور (Italien) از in استفاده می‌کنیم: in Italien."
+ },
+ {
+  "id": "E01-L10-02",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Wo? Wohin? Wann?",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "___ Sommer ist es in Spanien sehr heiß. (Wann?)",
+  "answers": [
+   "Im",
+   "In dem"
+  ],
+  "model_answer": "Im",
+  "explain_de": "Bei der Jahreszeit sagen wir im: im Sommer.",
+  "explain_fa": "برای فصل‌ها با سؤال Wann? از im (= in dem) استفاده می‌کنیم: im Sommer."
+ },
+ {
+  "id": "E01-L10-03",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Konjunktiv II: würde",
+  "type": "write",
+  "instruction_de": "Schreiben Sie einen Wunsch mit würde.",
+  "prompt_de": "Ich | gern | nach Paris | fahren",
+  "answers": [
+   "Ich würde gern nach Paris fahren",
+   "Ich würde gerne nach Paris fahren",
+   "Gern würde ich nach Paris fahren",
+   "Gerne würde ich nach Paris fahren"
+  ],
+  "model_answer": "Ich würde gern nach Paris fahren",
+  "explain_de": "Wunsch: würde + Infinitiv am Ende: Ich würde gern nach Paris fahren.",
+  "explain_fa": "برای بیان آرزو از würde + مصدر (Infinitiv) در آخر جمله استفاده می‌کنیم: Ich würde gern nach Paris fahren."
+ },
+ {
+  "id": "E01-L10-04",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Konjunktiv II: würde",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie würde in der richtigen Form.",
+  "prompt_de": "Mia ___ gern in Berlin einkaufen. (Wunsch)",
+  "answers": [
+   "würde"
+  ],
+  "model_answer": "würde",
+  "explain_de": "Bei Mia (sie) heißt es würde: Mia würde gern einkaufen.",
+  "explain_fa": "برای Mia (= sie) شکل würde به کار می‌رود: Mia würde gern in Berlin einkaufen."
+ },
+ {
+  "id": "E01-L10-05",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Frageartikel welcher/welches/welche",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie welcher, welches oder welche.",
+  "prompt_de": "___ Insel ist das? Sylt oder Rügen?",
+  "answers": [
+   "Welche"
+  ],
+  "model_answer": "Welche",
+  "explain_de": "Insel ist feminin: Welche Insel ist das?",
+  "explain_fa": "Insel مؤنث (die Insel) است، پس: Welche Insel ist das؟"
+ },
+ {
+  "id": "E01-L10-06",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Frageartikel welcher/welches/welche",
+  "type": "write",
+  "instruction_de": "Bilden Sie eine Frage.",
+  "prompt_de": "Hotel / ist / welches / das",
+  "answers": [
+   "Welches Hotel ist das"
+  ],
+  "model_answer": "Welches Hotel ist das",
+  "explain_de": "Hotel ist neutral: Welches Hotel ist das?",
+  "explain_fa": "Hotel خنثی (das Hotel) است، پس: Welches Hotel ist das؟"
+ },
+ {
+  "id": "E01-L10-07",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Perfekt mit haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie haben in der richtigen Form.",
+  "prompt_de": "Wir ___ am Strand viel geschlafen. (haben)",
+  "answers": [
+   "haben"
+  ],
+  "model_answer": "haben",
+  "explain_de": "Perfekt: haben + Partizip am Ende. Bei wir heißt es haben.",
+  "explain_fa": "در Perfekt از haben + Partizip استفاده می‌کنیم؛ برای wir می‌شود haben."
+ },
+ {
+  "id": "E01-L10-08",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Perfekt mit haben",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Perfekt.",
+  "prompt_de": "Lisa macht Urlaub in Spanien.",
+  "answers": [
+   "Lisa hat Urlaub in Spanien gemacht",
+   "Lisa hat in Spanien Urlaub gemacht"
+  ],
+  "model_answer": "Lisa hat Urlaub in Spanien gemacht",
+  "explain_de": "Perfekt: hat auf Position 2, Partizip gemacht am Ende.",
+  "explain_fa": "در Perfekt فعل کمکی hat در جایگاه دوم و Partizip (gemacht) در آخر جمله می‌آید."
+ },
+ {
+  "id": "E01-L10-09",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Perfekt mit sein",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie haben oder sein.",
+  "prompt_de": "Tom ___ nach Wien gefahren. (sein)",
+  "answers": [
+   "ist"
+  ],
+  "model_answer": "ist",
+  "explain_de": "Fahren ist eine Bewegung von A nach B: Tom ist gefahren.",
+  "explain_fa": "fahren حرکت از A به B است، پس با sein می‌آید: Tom ist nach Wien gefahren."
+ },
+ {
+  "id": "E01-L10-10",
+  "exam": 1,
+  "lesson": 10,
+  "topic": "Perfekt mit sein",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Perfekt.",
+  "prompt_de": "Wir fahren nach Polen.",
+  "answers": [
+   "Wir sind nach Polen gefahren"
+  ],
+  "model_answer": "Wir sind nach Polen gefahren",
+  "explain_de": "Perfekt mit sein: Wir sind nach Polen gefahren.",
+  "explain_fa": "fahren با sein ساخته می‌شود: Wir sind nach Polen gefahren."
+ },
+ {
+  "id": "E01-L11-01",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "Personalpronomen im Dativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Das Training gefällt ___ sehr. (ich)",
+  "answers": [
+   "mir"
+  ],
+  "model_answer": "mir",
+  "explain_de": "gefallen + Dativ: ich wird mir.",
+  "explain_fa": "بعد از gefallen حالت Dativ می‌آید؛ ضمیر ich در Dativ می‌شود mir: Das Training gefällt mir."
+ },
+ {
+  "id": "E01-L11-02",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "Personalpronomen im Dativ",
+  "type": "write",
+  "instruction_de": "Ersetzen Sie den Namen durch ein Pronomen.",
+  "prompt_de": "Der Trainer hilft Tom.",
+  "answers": [
+   "Der Trainer hilft ihm"
+  ],
+  "model_answer": "Der Trainer hilft ihm",
+  "explain_de": "helfen + Dativ: Tom wird ihm.",
+  "explain_fa": "فعل helfen با Dativ می‌آید؛ به‌جای Tom (مذکر) ضمیر ihm می‌گذاریم: Der Trainer hilft ihm."
+ },
+ {
+  "id": "E01-L11-03",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "Imperativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "___ bitte leise! (du, sein)",
+  "answers": [
+   "Sei"
+  ],
+  "model_answer": "Sei",
+  "explain_de": "Imperativ von sein (du): Sei!",
+  "explain_fa": "امر فعل sein برای du می‌شود Sei: Sei bitte leise!"
+ },
+ {
+  "id": "E01-L11-04",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "Imperativ",
+  "type": "write",
+  "instruction_de": "Schreiben Sie den Imperativ (du).",
+  "prompt_de": "aufstehen",
+  "answers": [
+   "Steh auf",
+   "Stehe auf"
+  ],
+  "model_answer": "Steh auf",
+  "explain_de": "Das Verb trennt sich: Steh auf!",
+  "explain_fa": "فعل aufstehen جداشدنی است؛ در امر برای du می‌شود Steh auf و auf در آخر می‌آید."
+ },
+ {
+  "id": "E01-L11-05",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "Possessivartikel",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Wir haben eine Trainerin. ___ Trainerin ist nett. (wir)",
+  "answers": [
+   "Unsere"
+  ],
+  "model_answer": "Unsere",
+  "explain_de": "Trainerin ist feminin: unsere Trainerin.",
+  "explain_fa": "Trainerin مؤنث است؛ برای wir می‌گوییم unsere: Unsere Trainerin ist nett."
+ },
+ {
+  "id": "E01-L11-06",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "Possessivartikel",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz mit dein.",
+  "prompt_de": "du | Trainer | nett",
+  "answers": [
+   "Dein Trainer ist nett"
+  ],
+  "model_answer": "Dein Trainer ist nett",
+  "explain_de": "Trainer ist maskulin: dein Trainer.",
+  "explain_fa": "Trainer مذکر است و dein بدون پسوند می‌آید: Dein Trainer ist nett."
+ },
+ {
+  "id": "E01-L11-07",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "dürfen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Hier ___ du nicht rauchen. (dürfen)",
+  "answers": [
+   "darfst"
+  ],
+  "model_answer": "darfst",
+  "explain_de": "dürfen mit du: du darfst.",
+  "explain_fa": "صرف dürfen برای du می‌شود darfst: Hier darfst du nicht rauchen."
+ },
+ {
+  "id": "E01-L11-08",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "dürfen",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz.",
+  "prompt_de": "Wir | heute | nicht | schwimmen | dürfen",
+  "answers": [
+   "Wir dürfen heute nicht schwimmen",
+   "Heute dürfen wir nicht schwimmen"
+  ],
+  "model_answer": "Wir dürfen heute nicht schwimmen",
+  "explain_de": "dürfen steht auf Position 2, schwimmen am Ende.",
+  "explain_fa": "فعل dürfen در جایگاه دوم و مصدر schwimmen در آخر جمله می‌آید: Wir dürfen heute nicht schwimmen."
+ },
+ {
+  "id": "E01-L11-09",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "bei und zu",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Ich bin heute ___ Arzt. (Wo?)",
+  "answers": [
+   "beim",
+   "bei dem"
+  ],
+  "model_answer": "beim",
+  "explain_de": "Wo? Dann bei + Dativ: beim Arzt.",
+  "explain_fa": "با Wo? از bei استفاده می‌کنیم؛ bei dem می‌شود beim: Ich bin beim Arzt."
+ },
+ {
+  "id": "E01-L11-10",
+  "exam": 1,
+  "lesson": 11,
+  "topic": "bei und zu",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Lisa geht ___ Schule. (Wohin?)",
+  "answers": [
+   "zur",
+   "zu der"
+  ],
+  "model_answer": "zur",
+  "explain_de": "Wohin? Dann zu + Dativ: zur Schule.",
+  "explain_fa": "با Wohin? از zu استفاده می‌کنیم؛ Schule مؤنث است و zu der می‌شود zur: Lisa geht zur Schule."
+ },
+ {
+  "id": "E01-L12-01",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Das ist ___ Schwester. (Maria)",
+  "answers": [
+   "Marias"
+  ],
+  "model_answer": "Marias",
+  "explain_de": "Bei Namen setzen wir ein s: Marias Schwester.",
+  "explain_fa": "برای نام‌ها در حالت مالکیت یک s به آخر نام اضافه می‌کنیم: Marias Schwester (خواهر ماریا)."
+ },
+ {
+  "id": "E01-L12-02",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "write",
+  "instruction_de": "Schreiben Sie mit Genitiv-s.",
+  "prompt_de": "Das ist die Frau von Thomas.",
+  "answers": [
+   "Das ist Thomas' Frau"
+  ],
+  "model_answer": "Das ist Thomas' Frau",
+  "explain_de": "Thomas endet auf s. Dann schreiben wir ': Thomas' Frau.",
+  "explain_fa": "Thomas به s ختم می‌شود؛ پس به‌جای s دوباره از آپوستروف (') استفاده می‌کنیم: Thomas' Frau (همسر توماس)."
+ },
+ {
+  "id": "E01-L12-03",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie im Präteritum.",
+  "prompt_de": "Vor drei Jahren ___ ich keine Zeit. (haben)",
+  "answers": [
+   "hatte"
+  ],
+  "model_answer": "hatte",
+  "explain_de": "Präteritum von haben: ich hatte.",
+  "explain_fa": "گذشتهٔ ساده (Präteritum) فعل haben برای ich می‌شود hatte."
+ },
+ {
+  "id": "E01-L12-04",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Präteritum.",
+  "prompt_de": "Wir haben einen Chef.",
+  "answers": [
+   "Wir hatten einen Chef"
+  ],
+  "model_answer": "Wir hatten einen Chef",
+  "explain_de": "Präteritum von haben: wir hatten.",
+  "explain_fa": "در Präteritum فعل haben برای wir می‌شود hatten: Wir hatten einen Chef (ما یک رئیس داشتیم)."
+ },
+ {
+  "id": "E01-L12-05",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Modalverb sollen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie die richtige Form von sollen.",
+  "prompt_de": "Ich ___ mehr Sport machen. (sollen)",
+  "answers": [
+   "soll"
+  ],
+  "model_answer": "soll",
+  "explain_de": "Bei ich heißt es soll: Ich soll mehr Sport machen.",
+  "explain_fa": "فعل sollen برای ich می‌شود soll. فعل اصلی (machen) آخر جمله می‌آید."
+ },
+ {
+  "id": "E01-L12-06",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Modalverb sollen",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz mit sollen.",
+  "prompt_de": "Tom | mehr Obst | essen",
+  "answers": [
+   "Tom soll mehr Obst essen"
+  ],
+  "model_answer": "Tom soll mehr Obst essen",
+  "explain_de": "sollen steht auf Position 2, essen steht am Ende.",
+  "explain_fa": "فعل sollen در جایگاه دوم و فعل اصلی (essen) در آخر جمله می‌آید: Tom soll mehr Obst essen (تام باید میوهٔ بیشتری بخورد)."
+ },
+ {
+  "id": "E01-L12-07",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "vor und nach + Dativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Ich trinke einen Tee ___ Arbeit. (vor)",
+  "answers": [
+   "vor der"
+  ],
+  "model_answer": "vor der",
+  "explain_de": "Nach vor steht der Dativ. Arbeit ist feminin: vor der Arbeit.",
+  "explain_fa": "بعد از vor حالت Dativ می‌آید. Arbeit مؤنث است، پس: vor der Arbeit (قبل از کار)."
+ },
+ {
+  "id": "E01-L12-08",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "vor und nach + Dativ",
+  "type": "write",
+  "instruction_de": "Antworten Sie.",
+  "prompt_de": "Wann kommst du? (nach | der Kurs)",
+  "answers": [
+   "Nach dem Kurs",
+   "Ich komme nach dem Kurs"
+  ],
+  "model_answer": "Nach dem Kurs",
+  "explain_de": "Nach nach steht der Dativ. Kurs ist maskulin: nach dem Kurs.",
+  "explain_fa": "بعد از nach حالت Dativ می‌آید. Kurs مذکر است، پس: nach dem Kurs (بعد از دوره)."
+ },
+ {
+  "id": "E01-L12-09",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Das ist ___ Auto. (Max)",
+  "answers": [
+   "Max'"
+  ],
+  "model_answer": "Max'",
+  "explain_de": "Max endet auf x. Dann schreiben wir ': Max' Auto.",
+  "explain_fa": "Max به x ختم می‌شود؛ پس فقط آپوستروف می‌گذاریم: Max' Auto (ماشین ماکس)."
+ },
+ {
+  "id": "E01-L12-10",
+  "exam": 1,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie im Präteritum.",
+  "prompt_de": "Ihr ___ gestern keinen Unterricht. (haben)",
+  "answers": [
+   "hattet"
+  ],
+  "model_answer": "hattet",
+  "explain_de": "Präteritum von haben: ihr hattet.",
+  "explain_fa": "در Präteritum فعل haben برای ihr می‌شود hattet."
+ },
+ {
+  "id": "E02-L10-01",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Wo? Wohin? Wann?",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Wohin fahrt ihr? – Wir fahren ___ Polen. (Wohin?)",
+  "answers": [
+   "nach"
+  ],
+  "model_answer": "nach",
+  "explain_de": "Wohin? Bei einem Land sagen wir nach: nach Polen.",
+  "explain_fa": "با سؤال Wohin? و نام کشور بدون artikel از nach استفاده می‌کنیم: nach Polen."
+ },
+ {
+  "id": "E02-L10-02",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Wo? Wohin? Wann?",
+  "type": "write",
+  "instruction_de": "Antworten Sie.",
+  "prompt_de": "Wann macht Familie Braun Urlaub? (Januar)",
+  "answers": [
+   "Im Januar",
+   "Familie Braun macht im Januar Urlaub",
+   "Sie macht im Januar Urlaub"
+  ],
+  "model_answer": "Im Januar",
+  "explain_de": "Bei Monaten sagen wir im: im Januar.",
+  "explain_fa": "برای ماه‌ها با سؤال Wann? از im استفاده می‌کنیم: im Januar."
+ },
+ {
+  "id": "E02-L10-03",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Konjunktiv II: würde",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie würde in der richtigen Form.",
+  "prompt_de": "Wir ___ gern im Restaurant essen. (Wunsch)",
+  "answers": [
+   "würden"
+  ],
+  "model_answer": "würden",
+  "explain_de": "Bei wir heißt es würden: Wir würden gern essen.",
+  "explain_fa": "برای wir شکل würden به کار می‌رود: Wir würden gern im Restaurant essen."
+ },
+ {
+  "id": "E02-L10-04",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Konjunktiv II: würde",
+  "type": "write",
+  "instruction_de": "Schreiben Sie einen Wunsch mit würde.",
+  "prompt_de": "Ich | gern | das Pergamonmuseum | besuchen",
+  "answers": [
+   "Ich würde gern das Pergamonmuseum besuchen",
+   "Ich würde gerne das Pergamonmuseum besuchen",
+   "Gern würde ich das Pergamonmuseum besuchen",
+   "Gerne würde ich das Pergamonmuseum besuchen"
+  ],
+  "model_answer": "Ich würde gern das Pergamonmuseum besuchen",
+  "explain_de": "Wunsch: würde auf Position 2, Infinitiv besuchen am Ende.",
+  "explain_fa": "در آرزو: würde در جایگاه دوم و مصدر (besuchen) در آخر جمله می‌آید."
+ },
+ {
+  "id": "E02-L10-05",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Frageartikel welcher/welches/welche",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie welcher, welches oder welche.",
+  "prompt_de": "___ Land ist das? Spanien oder Italien?",
+  "answers": [
+   "Welches"
+  ],
+  "model_answer": "Welches",
+  "explain_de": "Land ist neutral: Welches Land ist das?",
+  "explain_fa": "Land خنثی (das Land) است، پس: Welches Land ist das؟"
+ },
+ {
+  "id": "E02-L10-06",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Frageartikel welcher/welches/welche",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie welcher, welches oder welche.",
+  "prompt_de": "___ Sprachen spricht er? Englisch, Deutsch oder Spanisch?",
+  "answers": [
+   "Welche"
+  ],
+  "model_answer": "Welche",
+  "explain_de": "Bei Plural sagen wir welche: Welche Sprachen?",
+  "explain_fa": "برای جمع (Plural) از welche استفاده می‌کنیم: Welche Sprachen؟"
+ },
+ {
+  "id": "E02-L10-07",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Perfekt mit haben",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Perfekt.",
+  "prompt_de": "Ich sehe einen Film.",
+  "answers": [
+   "Ich habe einen Film gesehen"
+  ],
+  "model_answer": "Ich habe einen Film gesehen",
+  "explain_de": "sehen ist unregelmäßig: gesehen. Perfekt: Ich habe einen Film gesehen.",
+  "explain_fa": "sehen فعل بی‌قاعده است و Partizip آن gesehen می‌شود: Ich habe einen Film gesehen."
+ },
+ {
+  "id": "E02-L10-08",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Perfekt mit haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie das Partizip.",
+  "prompt_de": "Anna hat im Hotel gut ___. (schlafen)",
+  "answers": [
+   "geschlafen"
+  ],
+  "model_answer": "geschlafen",
+  "explain_de": "Das Partizip von schlafen ist geschlafen.",
+  "explain_fa": "Partizip فعل schlafen می‌شود geschlafen."
+ },
+ {
+  "id": "E02-L10-09",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Perfekt mit sein",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Perfekt.",
+  "prompt_de": "Ich gehe an den Strand.",
+  "answers": [
+   "Ich bin an den Strand gegangen"
+  ],
+  "model_answer": "Ich bin an den Strand gegangen",
+  "explain_de": "gehen ist eine Bewegung: Ich bin gegangen.",
+  "explain_fa": "gehen حرکت است و با sein می‌آید: Ich bin an den Strand gegangen."
+ },
+ {
+  "id": "E02-L10-10",
+  "exam": 2,
+  "lesson": 10,
+  "topic": "Perfekt mit sein",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie haben oder sein.",
+  "prompt_de": "Ihr ___ mit dem Auto nach Italien gefahren. (sein)",
+  "answers": [
+   "seid"
+  ],
+  "model_answer": "seid",
+  "explain_de": "Bei ihr heißt es seid: Ihr seid gefahren.",
+  "explain_fa": "برای ihr شکل seid به کار می‌رود: Ihr seid nach Italien gefahren."
+ },
+ {
+  "id": "E02-L11-01",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "Personalpronomen im Dativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Die Jacke gehört ___. (er)",
+  "answers": [
+   "ihm"
+  ],
+  "model_answer": "ihm",
+  "explain_de": "gehören + Dativ: er wird ihm.",
+  "explain_fa": "بعد از gehören حالت Dativ می‌آید؛ ضمیر er در Dativ می‌شود ihm: Die Jacke gehört ihm."
+ },
+ {
+  "id": "E02-L11-02",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "Personalpronomen im Dativ",
+  "type": "write",
+  "instruction_de": "Ersetzen Sie den Namen durch ein Pronomen.",
+  "prompt_de": "Ich danke Frau Meier.",
+  "answers": [
+   "Ich danke ihr"
+  ],
+  "model_answer": "Ich danke ihr",
+  "explain_de": "danken + Dativ: Frau Meier wird ihr.",
+  "explain_fa": "فعل danken با Dativ می‌آید؛ به‌جای Frau Meier (مؤنث) ضمیر ihr می‌گذاریم: Ich danke ihr."
+ },
+ {
+  "id": "E02-L11-03",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "Imperativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "___ bitte den Text! (du, lesen)",
+  "answers": [
+   "Lies"
+  ],
+  "model_answer": "Lies",
+  "explain_de": "lesen: du liest, Imperativ: Lies!",
+  "explain_fa": "فعل lesen برای du در امر می‌شود Lies (بدون -st): Lies bitte den Text!"
+ },
+ {
+  "id": "E02-L11-04",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "Imperativ",
+  "type": "write",
+  "instruction_de": "Schreiben Sie den Imperativ (Sie).",
+  "prompt_de": "Sie | bitte | aufstehen",
+  "answers": [
+   "Stehen Sie bitte auf",
+   "Bitte stehen Sie auf"
+  ],
+  "model_answer": "Stehen Sie bitte auf",
+  "explain_de": "Imperativ mit Sie: Verb + Sie, auf am Ende.",
+  "explain_fa": "امر با Sie: فعل قبل از Sie می‌آید و auf در آخر: Stehen Sie bitte auf."
+ },
+ {
+  "id": "E02-L11-05",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "Possessivartikel",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Das ist Max. ___ Frau heißt Eva. (er)",
+  "answers": [
+   "Seine"
+  ],
+  "model_answer": "Seine",
+  "explain_de": "Frau ist feminin: seine Frau.",
+  "explain_fa": "Frau مؤنث است؛ برای er می‌گوییم seine: Seine Frau heißt Eva."
+ },
+ {
+  "id": "E02-L11-06",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "Possessivartikel",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz mit euer.",
+  "prompt_de": "ihr | Kurse | super",
+  "answers": [
+   "Eure Kurse sind super"
+  ],
+  "model_answer": "Eure Kurse sind super",
+  "explain_de": "Kurse ist Plural: eure Kurse.",
+  "explain_fa": "Kurse جمع است؛ euer در جمع می‌شود eure: Eure Kurse sind super."
+ },
+ {
+  "id": "E02-L11-07",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "dürfen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Ihr ___ hier nicht schlafen. (dürfen)",
+  "answers": [
+   "dürft"
+  ],
+  "model_answer": "dürft",
+  "explain_de": "dürfen mit ihr: ihr dürft.",
+  "explain_fa": "صرف dürfen برای ihr می‌شود dürft: Ihr dürft hier nicht schlafen."
+ },
+ {
+  "id": "E02-L11-08",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "dürfen",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz.",
+  "prompt_de": "Du | hier | nicht | essen | dürfen",
+  "answers": [
+   "Du darfst hier nicht essen",
+   "Hier darfst du nicht essen"
+  ],
+  "model_answer": "Du darfst hier nicht essen",
+  "explain_de": "dürfen mit du: darfst. essen steht am Ende.",
+  "explain_fa": "dürfen برای du می‌شود darfst و مصدر essen در آخر جمله می‌آید: Du darfst hier nicht essen."
+ },
+ {
+  "id": "E02-L11-09",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "bei und zu",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Ich gehe jetzt ___ Ärztin. (Wohin?)",
+  "answers": [
+   "zur",
+   "zu der"
+  ],
+  "model_answer": "zur",
+  "explain_de": "Wohin? Dann zur: zur Ärztin.",
+  "explain_fa": "با Wohin? از zu استفاده می‌کنیم؛ Ärztin مؤنث است و zu der می‌شود zur: Ich gehe zur Ärztin."
+ },
+ {
+  "id": "E02-L11-10",
+  "exam": 2,
+  "lesson": 11,
+  "topic": "bei und zu",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Tom ist ___ Training. (Wo?)",
+  "answers": [
+   "beim",
+   "bei dem"
+  ],
+  "model_answer": "beim",
+  "explain_de": "Wo? Dann beim: beim Training.",
+  "explain_fa": "با Wo? از bei استفاده می‌کنیم؛ bei dem می‌شود beim: Tom ist beim Training."
+ },
+ {
+  "id": "E02-L12-01",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Das ist ___ Baby. (Felix)",
+  "answers": [
+   "Felix'"
+  ],
+  "model_answer": "Felix'",
+  "explain_de": "Felix endet auf x. Dann schreiben wir ': Felix' Baby.",
+  "explain_fa": "Felix به x ختم می‌شود؛ پس فقط آپوستروف می‌گذاریم: Felix' Baby (بچهٔ فلیکس)."
+ },
+ {
+  "id": "E02-L12-02",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "write",
+  "instruction_de": "Schreiben Sie mit Genitiv-s.",
+  "prompt_de": "Das sind die Eltern von Patrik.",
+  "answers": [
+   "Das sind Patriks Eltern"
+  ],
+  "model_answer": "Das sind Patriks Eltern",
+  "explain_de": "Bei Namen setzen wir ein s: Patriks Eltern.",
+  "explain_fa": "به نام Patrik یک s اضافه می‌کنیم: Patriks Eltern (والدین پاتریک)."
+ },
+ {
+  "id": "E02-L12-03",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie im Präteritum.",
+  "prompt_de": "Jens ___ vor drei Jahren einen Chef. (haben)",
+  "answers": [
+   "hatte"
+  ],
+  "model_answer": "hatte",
+  "explain_de": "Präteritum von haben: er hatte.",
+  "explain_fa": "در Präteritum فعل haben برای er/es/sie می‌شود hatte."
+ },
+ {
+  "id": "E02-L12-04",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Präteritum.",
+  "prompt_de": "Ich habe keine Zeit.",
+  "answers": [
+   "Ich hatte keine Zeit"
+  ],
+  "model_answer": "Ich hatte keine Zeit",
+  "explain_de": "Präteritum von haben: ich hatte.",
+  "explain_fa": "در Präteritum فعل haben برای ich می‌شود hatte: Ich hatte keine Zeit (من وقت نداشتم)."
+ },
+ {
+  "id": "E02-L12-05",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Modalverb sollen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie die richtige Form von sollen.",
+  "prompt_de": "Du ___ nicht so viel arbeiten. (sollen)",
+  "answers": [
+   "sollst"
+  ],
+  "model_answer": "sollst",
+  "explain_de": "Bei du heißt es sollst: Du sollst nicht so viel arbeiten.",
+  "explain_fa": "فعل sollen برای du می‌شود sollst. فعل اصلی (arbeiten) آخر جمله می‌آید."
+ },
+ {
+  "id": "E02-L12-06",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Modalverb sollen",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz mit sollen.",
+  "prompt_de": "Wir | mehr Wasser | trinken",
+  "answers": [
+   "Wir sollen mehr Wasser trinken"
+  ],
+  "model_answer": "Wir sollen mehr Wasser trinken",
+  "explain_de": "Bei wir heißt es sollen. Das Verb trinken steht am Ende.",
+  "explain_fa": "برای wir فعل sollen همان sollen است و فعل اصلی (trinken) آخر جمله می‌آید: Wir sollen mehr Wasser trinken."
+ },
+ {
+  "id": "E02-L12-07",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "vor und nach + Dativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie dem oder der.",
+  "prompt_de": "___ Kurs trinke ich einen Kaffee. (Vor)",
+  "answers": [
+   "Vor dem"
+  ],
+  "model_answer": "Vor dem",
+  "explain_de": "Nach vor steht der Dativ. Kurs ist maskulin: vor dem Kurs.",
+  "explain_fa": "بعد از vor حالت Dativ می‌آید. Kurs مذکر است، پس: Vor dem Kurs."
+ },
+ {
+  "id": "E02-L12-08",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "vor und nach + Dativ",
+  "type": "write",
+  "instruction_de": "Antworten Sie.",
+  "prompt_de": "Wann machst du Sport? (nach | die Arbeit)",
+  "answers": [
+   "Nach der Arbeit",
+   "Ich mache nach der Arbeit Sport",
+   "Nach der Arbeit mache ich Sport"
+  ],
+  "model_answer": "Nach der Arbeit",
+  "explain_de": "Arbeit ist feminin: nach der Arbeit.",
+  "explain_fa": "Arbeit مؤنث است و بعد از nach حالت Dativ می‌آید: nach der Arbeit (بعد از کار)."
+ },
+ {
+  "id": "E02-L12-09",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie im Präteritum.",
+  "prompt_de": "Meine Eltern ___ früher ein Haus. (haben)",
+  "answers": [
+   "hatten"
+  ],
+  "model_answer": "hatten",
+  "explain_de": "Präteritum von haben: sie hatten.",
+  "explain_fa": "در Präteritum فعل haben برای sie (جمع) می‌شود hatten."
+ },
+ {
+  "id": "E02-L12-10",
+  "exam": 2,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "write",
+  "instruction_de": "Schreiben Sie mit Genitiv-s.",
+  "prompt_de": "Das ist die Mutter von Lena.",
+  "answers": [
+   "Das ist Lenas Mutter"
+  ],
+  "model_answer": "Das ist Lenas Mutter",
+  "explain_de": "Bei Namen setzen wir ein s: Lenas Mutter.",
+  "explain_fa": "به نام Lena یک s اضافه می‌کنیم: Lenas Mutter (مادر لنا)."
+ },
+ {
+  "id": "E03-L10-01",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Wo? Wohin? Wann?",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Wir machen Urlaub ___ Sylt. (Wo? Insel)",
+  "answers": [
+   "auf"
+  ],
+  "model_answer": "auf",
+  "explain_de": "Bei einer Insel sagen wir auf: auf Sylt.",
+  "explain_fa": "برای جزیره (Insel) با سؤال Wo? از auf استفاده می‌کنیم: auf Sylt."
+ },
+ {
+  "id": "E03-L10-02",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Wo? Wohin? Wann?",
+  "type": "write",
+  "instruction_de": "Antworten Sie.",
+  "prompt_de": "Wohin fährst du im Sommer? (Spanien)",
+  "answers": [
+   "Nach Spanien",
+   "Ich fahre nach Spanien",
+   "Ich fahre im Sommer nach Spanien"
+  ],
+  "model_answer": "Nach Spanien",
+  "explain_de": "Wohin? Bei einem Land sagen wir nach: nach Spanien.",
+  "explain_fa": "با سؤال Wohin? و نام کشور از nach استفاده می‌کنیم: nach Spanien."
+ },
+ {
+  "id": "E03-L10-03",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Konjunktiv II: würde",
+  "type": "write",
+  "instruction_de": "Schreiben Sie einen Wunsch mit würde.",
+  "prompt_de": "Wir | gern | ins Kino | gehen",
+  "answers": [
+   "Wir würden gern ins Kino gehen",
+   "Wir würden gerne ins Kino gehen",
+   "Gern würden wir ins Kino gehen",
+   "Gerne würden wir ins Kino gehen"
+  ],
+  "model_answer": "Wir würden gern ins Kino gehen",
+  "explain_de": "Bei wir heißt es würden, gehen steht am Ende.",
+  "explain_fa": "برای wir شکل würden به کار می‌رود و مصدر (gehen) در آخر جمله می‌آید."
+ },
+ {
+  "id": "E03-L10-04",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Konjunktiv II: würde",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie würde in der richtigen Form.",
+  "prompt_de": "Du ___ gern auf Hawaii Urlaub machen. (du)",
+  "answers": [
+   "würdest"
+  ],
+  "model_answer": "würdest",
+  "explain_de": "Bei du heißt es würdest.",
+  "explain_fa": "برای du شکل würdest به کار می‌رود: Du würdest gern auf Hawaii Urlaub machen."
+ },
+ {
+  "id": "E03-L10-05",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Frageartikel welcher/welches/welche",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie welcher, welches oder welche.",
+  "prompt_de": "___ Urlaubsort ist das? Rom oder Paris?",
+  "answers": [
+   "Welcher"
+  ],
+  "model_answer": "Welcher",
+  "explain_de": "Urlaubsort ist maskulin: Welcher Urlaubsort ist das?",
+  "explain_fa": "Urlaubsort مذکر (der Urlaubsort) است، پس: Welcher Urlaubsort ist das؟"
+ },
+ {
+  "id": "E03-L10-06",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Frageartikel welcher/welches/welche",
+  "type": "write",
+  "instruction_de": "Bilden Sie eine Frage.",
+  "prompt_de": "Farbe / ist / welche / das",
+  "answers": [
+   "Welche Farbe ist das"
+  ],
+  "model_answer": "Welche Farbe ist das",
+  "explain_de": "Farbe ist feminin: Welche Farbe ist das?",
+  "explain_fa": "Farbe مؤنث (die Farbe) است، پس: Welche Farbe ist das؟"
+ },
+ {
+  "id": "E03-L10-07",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Perfekt mit haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie haben in der richtigen Form.",
+  "prompt_de": "Ihr ___ viel gesehen. (haben)",
+  "answers": [
+   "habt"
+  ],
+  "model_answer": "habt",
+  "explain_de": "Bei ihr heißt es habt: Ihr habt gesehen.",
+  "explain_fa": "برای ihr شکل habt به کار می‌رود: Ihr habt viel gesehen."
+ },
+ {
+  "id": "E03-L10-08",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Perfekt mit haben",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Perfekt.",
+  "prompt_de": "Wir lernen Deutsch.",
+  "answers": [
+   "Wir haben Deutsch gelernt"
+  ],
+  "model_answer": "Wir haben Deutsch gelernt",
+  "explain_de": "Regelmäßig: gelernt. Wir haben Deutsch gelernt.",
+  "explain_fa": "lernen فعل با قاعده است: gelernt. Wir haben Deutsch gelernt."
+ },
+ {
+  "id": "E03-L10-09",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Perfekt mit sein",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie das Partizip.",
+  "prompt_de": "Ich bin nach Berlin ___. (kommen)",
+  "answers": [
+   "gekommen"
+  ],
+  "model_answer": "gekommen",
+  "explain_de": "Das Partizip von kommen ist gekommen.",
+  "explain_fa": "Partizip فعل kommen می‌شود gekommen."
+ },
+ {
+  "id": "E03-L10-10",
+  "exam": 3,
+  "lesson": 10,
+  "topic": "Perfekt mit sein",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Perfekt.",
+  "prompt_de": "Maria kommt nach Berlin.",
+  "answers": [
+   "Maria ist nach Berlin gekommen"
+  ],
+  "model_answer": "Maria ist nach Berlin gekommen",
+  "explain_de": "kommen ist eine Bewegung: Maria ist gekommen.",
+  "explain_fa": "kommen حرکت است و با sein می‌آید: Maria ist nach Berlin gekommen."
+ },
+ {
+  "id": "E03-L11-01",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "Personalpronomen im Dativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Wie gefällt ___ das Fitnessstudio? (du)",
+  "answers": [
+   "dir"
+  ],
+  "model_answer": "dir",
+  "explain_de": "gefallen + Dativ: du wird dir.",
+  "explain_fa": "بعد از gefallen حالت Dativ می‌آید؛ ضمیر du در Dativ می‌شود dir: Wie gefällt dir das Fitnessstudio?"
+ },
+ {
+  "id": "E03-L11-02",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "Personalpronomen im Dativ",
+  "type": "write",
+  "instruction_de": "Ersetzen Sie den Namen durch ein Pronomen.",
+  "prompt_de": "Das Buch gehört Herrn Braun.",
+  "answers": [
+   "Das Buch gehört ihm"
+  ],
+  "model_answer": "Das Buch gehört ihm",
+  "explain_de": "gehören + Dativ: Herr Braun wird ihm.",
+  "explain_fa": "فعل gehören با Dativ می‌آید؛ به‌جای Herrn Braun ضمیر ihm می‌گذاریم: Das Buch gehört ihm."
+ },
+ {
+  "id": "E03-L11-03",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "Imperativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "___ bitte ruhig, Kinder! (ihr, sein)",
+  "answers": [
+   "Seid"
+  ],
+  "model_answer": "Seid",
+  "explain_de": "Imperativ von sein (ihr): Seid!",
+  "explain_fa": "امر فعل sein برای ihr می‌شود Seid: Seid bitte ruhig!"
+ },
+ {
+  "id": "E03-L11-04",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "Imperativ",
+  "type": "write",
+  "instruction_de": "Schreiben Sie den Imperativ (du).",
+  "prompt_de": "du | bitte | einatmen",
+  "answers": [
+   "Atme bitte ein",
+   "Bitte atme ein"
+  ],
+  "model_answer": "Atme bitte ein",
+  "explain_de": "einatmen trennt sich: Atme ein!",
+  "explain_fa": "فعل einatmen جداشدنی است؛ امر برای du می‌شود Atme ein و ein در آخر می‌آید."
+ },
+ {
+  "id": "E03-L11-05",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "Possessivartikel",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Frau Meier, wo ist ___ Trainer? (Sie)",
+  "answers": [
+   "Ihr"
+  ],
+  "model_answer": "Ihr",
+  "explain_de": "Trainer ist maskulin: Ihr Trainer.",
+  "explain_fa": "Trainer مذکر است؛ برای Sie می‌گوییم Ihr (با I بزرگ): Wo ist Ihr Trainer?"
+ },
+ {
+  "id": "E03-L11-06",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "Possessivartikel",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz mit unser.",
+  "prompt_de": "wir | Team | nett",
+  "answers": [
+   "Unser Team ist nett"
+  ],
+  "model_answer": "Unser Team ist nett",
+  "explain_de": "Team ist neutral: unser Team.",
+  "explain_fa": "Team خنثی است و unser بدون پسوند می‌آید: Unser Team ist nett."
+ },
+ {
+  "id": "E03-L11-07",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "dürfen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Er ___ heute nicht arbeiten. (dürfen)",
+  "answers": [
+   "darf"
+  ],
+  "model_answer": "darf",
+  "explain_de": "dürfen mit er: er darf.",
+  "explain_fa": "صرف dürfen برای er می‌شود darf: Er darf heute nicht arbeiten."
+ },
+ {
+  "id": "E03-L11-08",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "dürfen",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz.",
+  "prompt_de": "Ihr | im Büro | nicht | rauchen | dürfen",
+  "answers": [
+   "Ihr dürft im Büro nicht rauchen",
+   "Im Büro dürft ihr nicht rauchen"
+  ],
+  "model_answer": "Ihr dürft im Büro nicht rauchen",
+  "explain_de": "dürfen mit ihr: dürft. rauchen steht am Ende.",
+  "explain_fa": "dürfen برای ihr می‌شود dürft و مصدر rauchen در آخر جمله می‌آید: Ihr dürft im Büro nicht rauchen."
+ },
+ {
+  "id": "E03-L11-09",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "bei und zu",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Ich bin ___ Ärztin. (Wo?)",
+  "answers": [
+   "bei der"
+  ],
+  "model_answer": "bei der",
+  "explain_de": "Wo? Dann bei + Dativ: bei der Ärztin.",
+  "explain_fa": "با Wo? از bei استفاده می‌کنیم؛ Ärztin مؤنث است و Dativ آن bei der می‌شود: Ich bin bei der Ärztin."
+ },
+ {
+  "id": "E03-L11-10",
+  "exam": 3,
+  "lesson": 11,
+  "topic": "bei und zu",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz.",
+  "prompt_de": "Nina | Rathaus | gehen (Wohin?)",
+  "answers": [
+   "Nina geht zum Rathaus",
+   "Nina geht zu dem Rathaus"
+  ],
+  "model_answer": "Nina geht zum Rathaus",
+  "explain_de": "Wohin? Dann zum: zum Rathaus.",
+  "explain_fa": "با Wohin? از zu استفاده می‌کنیم؛ zu dem می‌شود zum: Nina geht zum Rathaus."
+ },
+ {
+  "id": "E03-L12-01",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Wo ist ___ Handy? (Julia)",
+  "answers": [
+   "Julias"
+  ],
+  "model_answer": "Julias",
+  "explain_de": "Bei Namen setzen wir ein s: Julias Handy.",
+  "explain_fa": "برای نام‌ها یک s اضافه می‌کنیم: Julias Handy (موبایل جولیا)."
+ },
+ {
+  "id": "E03-L12-02",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "write",
+  "instruction_de": "Schreiben Sie mit Genitiv-s.",
+  "prompt_de": "Das ist der Vater von Moritz.",
+  "answers": [
+   "Das ist Moritz' Vater"
+  ],
+  "model_answer": "Das ist Moritz' Vater",
+  "explain_de": "Moritz endet auf z. Dann schreiben wir ': Moritz' Vater.",
+  "explain_fa": "Moritz به z ختم می‌شود؛ پس فقط آپوستروف می‌گذاریم: Moritz' Vater (پدر موریتس)."
+ },
+ {
+  "id": "E03-L12-03",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie im Präteritum.",
+  "prompt_de": "Du ___ gestern keinen Hunger. (haben)",
+  "answers": [
+   "hattest"
+  ],
+  "model_answer": "hattest",
+  "explain_de": "Präteritum von haben: du hattest.",
+  "explain_fa": "در Präteritum فعل haben برای du می‌شود hattest."
+ },
+ {
+  "id": "E03-L12-04",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "write",
+  "instruction_de": "Schreiben Sie im Präteritum.",
+  "prompt_de": "Sie haben viele Probleme.",
+  "answers": [
+   "Sie hatten viele Probleme"
+  ],
+  "model_answer": "Sie hatten viele Probleme",
+  "explain_de": "Präteritum von haben: Sie hatten.",
+  "explain_fa": "در Präteritum فعل haben برای sie/Sie می‌شود hatten: Sie hatten viele Probleme."
+ },
+ {
+  "id": "E03-L12-05",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Modalverb sollen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie die richtige Form von sollen.",
+  "prompt_de": "Der Arzt sagt: Ihr ___ mehr schlafen. (sollen)",
+  "answers": [
+   "sollt"
+  ],
+  "model_answer": "sollt",
+  "explain_de": "Bei ihr heißt es sollt: Ihr sollt mehr schlafen.",
+  "explain_fa": "فعل sollen برای ihr می‌شود sollt. فعل اصلی (schlafen) آخر جمله می‌آید."
+ },
+ {
+  "id": "E03-L12-06",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Modalverb sollen",
+  "type": "write",
+  "instruction_de": "Bilden Sie einen Satz mit sollen.",
+  "prompt_de": "Tom | im Bett | bleiben",
+  "answers": [
+   "Tom soll im Bett bleiben"
+  ],
+  "model_answer": "Tom soll im Bett bleiben",
+  "explain_de": "Bei Tom (er) heißt es soll. Das Verb bleiben steht am Ende.",
+  "explain_fa": "برای er/sie/es فعل sollen می‌شود soll و فعل اصلی (bleiben) آخر جمله می‌آید: Tom soll im Bett bleiben."
+ },
+ {
+  "id": "E03-L12-07",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "vor und nach + Dativ",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie dem oder der.",
+  "prompt_de": "Nach ___ Frühstück gehe ich zur Arbeit. (nach)",
+  "answers": [
+   "dem"
+  ],
+  "model_answer": "dem",
+  "explain_de": "Nach nach steht der Dativ. Frühstück ist neutral: nach dem Frühstück.",
+  "explain_fa": "بعد از nach حالت Dativ می‌آید. Frühstück خنثی است، پس: nach dem Frühstück."
+ },
+ {
+  "id": "E03-L12-08",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Präteritum von haben",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie im Präteritum.",
+  "prompt_de": "Mein Bruder und ich ___ früher ein Zimmer. (haben)",
+  "answers": [
+   "hatten"
+  ],
+  "model_answer": "hatten",
+  "explain_de": "Präteritum von haben: wir hatten.",
+  "explain_fa": "«Mein Bruder und ich» یعنی wir؛ در Präteritum می‌شود hatten."
+ },
+ {
+  "id": "E03-L12-09",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "Genitiv-s bei Namen",
+  "type": "gap",
+  "instruction_de": "Ergänzen Sie.",
+  "prompt_de": "Das sind ___ Kinder. (Emma)",
+  "answers": [
+   "Emmas"
+  ],
+  "model_answer": "Emmas",
+  "explain_de": "Bei Namen setzen wir ein s: Emmas Kinder.",
+  "explain_fa": "به نام Emma یک s اضافه می‌کنیم: Emmas Kinder (بچه‌های اما)."
+ },
+ {
+  "id": "E03-L12-10",
+  "exam": 3,
+  "lesson": 12,
+  "topic": "vor und nach + Dativ",
+  "type": "write",
+  "instruction_de": "Antworten Sie.",
+  "prompt_de": "Wann essen Sie? (vor | das Training)",
+  "answers": [
+   "Vor dem Training",
+   "Ich esse vor dem Training"
+  ],
+  "model_answer": "Vor dem Training",
+  "explain_de": "Training ist neutral: vor dem Training.",
+  "explain_fa": "Training خنثی است و بعد از vor حالت Dativ می‌آید: vor dem Training (قبل از تمرین)."
+ }
+]
