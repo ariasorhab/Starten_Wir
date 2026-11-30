@@ -30,6 +30,11 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 |---|---|---|---|---|
 | Deutsch-A2-L01.pdf | Review booklet: 4 grammar topics with diagrams, 68 words, 20 questions + answers – جزوه‌ی مروری: گرامر، لغات، ۲۰ سؤال و پاسخ‌نامه | 10 | 0.5 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L01/Deutsch-A2-L01.pdf) |
 
+### Lektion 2 · [folder](A2/L02)
+| File – فایل | Contents – محتوا | Pages | Size | |
+|---|---|---|---|---|
+| Deutsch-A2-L02.pdf | Review booklet "Gut aussehen": 4 grammar topics with diagrams (dieser, welch-, Komparativ/Superlativ, Nationalitäten), 99 words, 20 questions + answers – جزوه‌ی مروری: گرامر، لغات، ۲۰ سؤال و پاسخ‌نامه | 11 | 0.5 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L02/Deutsch-A2-L02.pdf) |
+
 ---
 Android app: after downloading the APK, allow "install from unknown sources" on your phone.
 اپ اندروید: پس از دانلود فایل APK، نصب از «منابع ناشناس» را در گوشی فعال کنید.

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8">
+<title>جزوه‌ی مروری درس ۲ – Starten wir! A2</title>
+<style>
+{{FONT_CSS}}
+:root{--blue:#0f766e;--blue-d:#0a4a45;--blue-m:#2bb3a6;--blue-l:#e0f5f2;--ink:#14213d;--muted:#4f6168;--der:#1d4ed8;--die:#d6293e;--das:#1f9d55;--pl:#d9670c;--ac:#0f766e;--acl:#e0f5f2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{direction:rtl}
+body{font-family:"Vazirmatn",sans-serif;font-size:9.2pt;line-height:1.58;color:var(--ink);background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:none;word-break:normal;overflow-wrap:normal}
+[lang="de"],[lang="en"]{direction:ltr;unicode-bidi:isolate;hyphens:none;word-break:normal;overflow-wrap:normal}
+@page{size:A4;margin:10mm 10mm 14mm 10mm}
+b{font-weight:700}
+.hl{color:var(--ac);font-weight:700}
+.blk{display:block;text-align:left}
+.page{height:270mm;position:relative;overflow:hidden;break-after:page;page-break-after:always;display:flex;flex-direction:column;gap:2.3mm}
+.page.last{break-after:auto;page-break-after:auto}
+.page.g1,.page.g2,.page.g3,.page.g4{justify-content:space-between}
+.g1{--ac:#0f766e;--acl:#e0f5f2}
+.g2{--ac:#d9670c;--acl:#fff0e0}
+.g3{--ac:#7c3aed;--acl:#f0e9ff}
+.g4{--ac:#c2417a;--acl:#fde8f1}
+
+/* page header */
+.ph{display:flex;align-items:center;gap:4mm;background:linear-gradient(100deg,var(--blue-d),var(--blue));color:#fff;border-radius:3mm;padding:1.8mm 4.5mm;flex:none}
+.ph .num{width:10mm;height:10mm;border-radius:50%;background:#fff;color:var(--ac);display:grid;place-items:center;font-weight:700;font-size:16pt;line-height:1;flex:none;border:1.2mm solid var(--ac)}
+.ph h1{font-size:14pt;line-height:1.35;font-weight:700}
+.ph .sub{font-size:9pt;opacity:.92;display:block}
+.ph .tag{margin-inline-start:auto;background:var(--ac);border:.4mm solid #fff;border-radius:5mm;padding:.6mm 3.4mm;font-size:8.6pt;font-weight:700;flex:none}
+
+/* boxes */
+.rule{background:var(--acl);border-inline-start:1.8mm solid var(--ac);border-radius:2.5mm;padding:1.6mm 3.6mm;font-weight:700;font-size:9.8pt;line-height:1.65;flex:none}
+.h4{font-weight:700;color:var(--ac);font-size:10pt;margin-bottom:.9mm;display:flex;align-items:center;gap:2mm}
+.h4::before{content:"";width:2.6mm;height:2.6mm;border-radius:50%;background:var(--ac);flex:none}
+.card{border:.35mm solid #b6d9d4;border-radius:3mm;padding:1.8mm 3.6mm;background:#fff;flex:none}
+.exs{display:grid;grid-template-columns:1fr 1fr;gap:0 6mm}
+.ex{padding:.8mm 0;border-bottom:.3mm dashed #b6d9d4;break-inside:avoid}
+.ex .d{display:block;text-align:left;font-weight:700;font-size:9.8pt;line-height:1.45}
+.ex .f{display:block;text-align:right;color:var(--muted);font-size:8.8pt;line-height:1.5}
+.mist{border:.35mm solid #f1c2c9;background:#fff7f8;border-radius:3mm;padding:1.6mm 3.6mm;flex:none}
+.mist .h4{color:#b4232f}.mist .h4::before{background:#b4232f}
+.mrow{display:grid;grid-template-columns:1fr 1fr;gap:.4mm 5mm;padding:.9mm 0;border-bottom:.3mm dashed #efcdd1}
+.mrow:last-child{border-bottom:0}
+.bad,.good{display:flex;gap:2mm;align-items:flex-start}
+.bad .t,.good .t{display:block;text-align:left;font-weight:700;font-size:9.6pt;line-height:1.45}
+.bad .t{color:#b4232f}.good .t{color:#16784a}
+.why{grid-column:1/-1;font-size:8.6pt;color:var(--muted);line-height:1.5}
+.ic{display:inline-block;width:4.4mm;height:4.4mm;border-radius:50%;position:relative;flex:none;margin-top:.5mm}
+.ic.no{background:#d6293e}
+.ic.no::before,.ic.no::after{content:"";position:absolute;left:50%;top:50%;width:2.5mm;height:.55mm;background:#fff;border-radius:1mm}
+.ic.no::before{transform:translate(-50%,-50%) rotate(45deg)}
+.ic.no::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.ic.ok{background:#1f9d55}
+.ic.ok::before{content:"";position:absolute;left:1.5mm;top:.7mm;width:1.1mm;height:2.2mm;border:solid #fff;border-width:0 .55mm .55mm 0;transform:rotate(40deg)}
+.tip{display:flex;gap:3mm;align-items:center;background:#fffbe6;border:.35mm solid #f0dd8c;border-radius:3mm;padding:1.4mm 3.6mm;flex:none}
+.tip svg{flex:none;width:8mm;height:8mm}
+.tip p{font-size:8.8pt;line-height:1.55}
+.cols{display:grid;gap:3mm;flex:none}
+.cols.c2{grid-template-columns:1fr 1fr}
+
+/* dativ */
+.pt{border-collapse:separate;border-spacing:0 1mm;width:100%}
+.pt th{font-size:8.6pt;color:var(--muted);font-weight:700;padding:0 2mm .4mm;text-align:right}
+.pt td{padding:.6mm 2.2mm;background:var(--cl);vertical-align:middle;line-height:1.4}
+.pt td:first-child{border-inline-start:1.8mm solid var(--c);border-radius:0 2mm 2mm 0;font-weight:700;color:var(--c);font-size:10pt}
+.pt td:last-child{border-radius:2mm 0 0 2mm;font-size:8.2pt;line-height:1.35}
+.pt td.dat{font-weight:700;font-size:10pt;color:#fff;background:var(--c);text-align:center}
+.pt td.ar{background:transparent;width:8mm;padding:0;text-align:center}
+.arr{display:inline-block;width:6mm;height:.6mm;background:#8a97b3;position:relative;vertical-align:middle}
+.arr::after{content:"";position:absolute;left:-.6mm;top:-1.1mm;border:1.4mm solid transparent;border-right:2mm solid #8a97b3;border-left:0}
+.p1{--c:#1d4ed8;--cl:#e8efff}.p2{--c:#0d9488;--cl:#e0f5f2}.p3{--c:#7c3aed;--cl:#f0e9ff}.p4{--c:#9a6bf0;--cl:#f4eefe}.p5{--c:#c2417a;--cl:#fde8f1}.p6{--c:#d9670c;--cl:#fff0e0}.p7{--c:#6b8e00;--cl:#f1f7da}.p8{--c:#0e7490;--cl:#e0f4f8}.p9{--c:#334155;--cl:#e8ecf2}
+.sent{display:flex;direction:ltr;gap:1.6mm;align-items:stretch;justify-content:center;margin:1.2mm 0}
+.chip{border-radius:2mm;padding:1.2mm 3mm;text-align:center;min-width:14mm;border:.4mm solid var(--c);background:var(--cl)}
+.chip .w{display:block;font-weight:700;font-size:11pt;color:var(--c);line-height:1.3}
+.chip .l{display:block;font-size:7.6pt;color:var(--muted);line-height:1.35;direction:rtl}
+.chip.solid{background:var(--c)}.chip.solid .w{color:#fff}.chip.solid .l{color:#e9f0ff}
+.chip.sm{padding:1mm 2mm;min-width:0}
+.plus{align-self:center;font-weight:700;color:var(--muted)}
+.c-blue{--c:#1d4ed8;--cl:#e8efff}.c-teal{--c:#0d9488;--cl:#e0f5f2}.c-or{--c:#d9670c;--cl:#fff0e0}.c-red{--c:#d6293e;--cl:#ffe9ec}.c-pur{--c:#7c3aed;--cl:#f0e9ff}.c-green{--c:#1f9d55;--cl:#e3f6ea}.c-pink{--c:#c2417a;--cl:#fde8f1}.c-grey{--c:#475569;--cl:#eef1f6}
+
+/* cover */
+.cover{gap:4mm;justify-content:space-between}
+.cv-top{background:linear-gradient(135deg,var(--blue-d) 0%,var(--blue) 62%,#1fa89a 100%);color:#fff;border-radius:5mm;padding:8mm 9mm 7mm;position:relative;overflow:hidden;flex:none}
+.cv-top::before{content:"";position:absolute;width:70mm;height:70mm;border-radius:50%;left:-18mm;top:-24mm;background:rgba(255,255,255,.08)}
+.cv-top::after{content:"";position:absolute;width:44mm;height:44mm;border-radius:50%;left:30mm;bottom:-26mm;background:rgba(255,255,255,.07)}
+.cv-kick{display:inline-block;background:#fff;color:var(--blue-d);border-radius:5mm;padding:.8mm 4.5mm;font-weight:700;font-size:10pt;margin-bottom:3.5mm}
+.cv-top h1{font-size:26pt;line-height:1.35;font-weight:700;position:relative}
+.cv-top .sub{font-size:11pt;line-height:1.75;margin-top:3mm;position:relative;color:#dcfaf5}
+.cv-top .sub .de{font-weight:700;color:#fff}
+.cv-top .theme{margin-top:3.5mm;font-size:10pt;color:#bff0e8;position:relative}
+.map{width:100%;height:auto;display:block}
+.cvh{font-weight:700;font-size:11.4pt;color:var(--blue-d);display:flex;align-items:center;gap:2mm;margin-bottom:1.6mm}
+.cvh::before{content:"";width:3mm;height:3mm;border-radius:50%;background:var(--blue)}
+.cando{display:grid;grid-template-columns:1fr 1fr;gap:2.4mm}
+.cando .c{border:.35mm solid #b6d9d4;background:var(--blue-l);border-radius:3mm;padding:2mm 3.4mm;font-size:9.2pt;line-height:1.6;display:flex;gap:2.6mm;align-items:flex-start}
+.cando .c .ic{margin-top:.8mm}
+.cando .c .de{font-weight:700;color:var(--blue-d)}
+.legend{display:flex;gap:4mm;align-items:center;flex-wrap:wrap;font-size:8.8pt;border:.35mm solid #b6d9d4;border-radius:3mm;padding:1.8mm 4mm}
+.art{font-weight:700}.art.der{color:var(--der)}.art.die{color:var(--die)}.art.das{color:var(--das)}
+.lg{display:inline-flex;gap:1.6mm;align-items:center}
+.sw{width:3.2mm;height:3.2mm;border-radius:50%;display:inline-block}
+
+/* vocab */
+.flow{break-before:page;page-break-before:always;break-after:page;page-break-after:always}
+.vhead{display:flex;flex-direction:column;gap:2mm;margin-bottom:2.4mm}
+table.vt2{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;margin-bottom:3mm}
+table.vt2 th{background:#eaf5f3;color:var(--muted);font-size:8pt;font-weight:700;padding:.8mm 1.6mm;text-align:right;border-bottom:.35mm solid #b6d9d4}
+table.vt2 tr.grp th{font-size:10.4pt;color:#fff;padding:1.4mm 3mm;border-radius:2mm 2mm 0 0;border:0;text-align:right}
+table.vt2 tr.grp .gde{font-weight:700;margin-inline-end:2mm}
+table.vt2 tr.grp .gfa{font-size:8.8pt;opacity:.95;margin-inline-start:3mm}
+table.vt2 tr.grp .gfa::before{content:"· "}
+table.vt2 tr{break-inside:avoid;page-break-inside:avoid}
+table.vt2 td{padding:.5mm 1.8mm;vertical-align:middle;font-size:8.4pt;line-height:1.35;border-bottom:.25mm solid #dcebe9}
+table.vt2 tbody tr:nth-child(even) td{background:#f4faf9}
+table.vt2 td.c-de{white-space:nowrap}
+table.vt2 td.c-de .de{font-weight:700;font-size:9pt}
+table.vt2 td.c-en{color:#33415c;font-size:8pt}
+table.vt2 td.c-en .en{display:block;text-align:left}
+table.vt2 td.c-fa{font-weight:500;font-size:8.6pt}
+table.vt2 td.c-ex .xd{display:block;text-align:left;font-weight:700;font-size:8.3pt;line-height:1.3}
+table.vt2 td.c-ex .xf{display:block;text-align:right;color:var(--muted);font-size:7.9pt;line-height:1.35}
+table.vt2 td.c-lv{text-align:center}
+.dots{display:inline-flex;gap:.7mm;direction:ltr}
+.dots i{width:1.9mm;height:1.9mm;border-radius:50%;border:.3mm solid var(--g);display:block}
+.dots i.on{background:var(--g)}
+.out{display:inline-block;background:#fff3c4;color:#7a5a00;border:.3mm solid #e6c85a;border-radius:1.4mm;font-size:6.8pt;padding:0 1.2mm;margin-inline-start:1.4mm;font-weight:700;vertical-align:middle;white-space:nowrap}
+
+/* quiz */
+.qz{display:flex;flex-direction:column;gap:0}
+.qi{display:grid;grid-template-columns:7mm 1fr 34mm;gap:0 2.4mm;align-items:start;padding:1.4mm 0 0;min-height:12mm;break-inside:avoid}
+.qi .no{width:6.4mm;height:6.4mm;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:8.6pt;display:grid;place-items:center;line-height:1;margin-top:0}
+.qi .qt{display:block;text-align:left;font-weight:700;font-size:9.4pt;line-height:1.4}
+.qi .ty{font-size:7.2pt;color:#fff;border-radius:1.6mm;padding:0 1.6mm;font-weight:700;margin-inline-end:1.6mm;vertical-align:middle;background:var(--blue-m)}
+.qi .ty.short{background:#7c3aed}
+.qi .hn{font-size:7.8pt;color:var(--muted);line-height:1.4;text-align:right;padding-top:.4mm}
+.qi .ln{grid-column:2 / 4;border-bottom:.4mm solid #7fbab3;height:4.2mm;margin-bottom:.4mm}
+.ans{display:grid;grid-template-columns:6.4mm 1fr;gap:0 2.4mm;padding:.85mm 0;border-bottom:.25mm solid #dcebe9;break-inside:avoid}
+.ans .no{width:5.4mm;height:5.4mm;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:7.8pt;display:grid;place-items:center;line-height:1;margin-top:.4mm}
+.ans .aa{display:block;text-align:right;font-weight:700;font-size:8.8pt;color:#0f6a3c;line-height:1.4}
+.ans .ee{display:block;font-size:7.8pt;color:var(--muted);line-height:1.4}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:2mm 3mm}
+.chk .k{border-radius:2.4mm;border:.4mm solid var(--c);background:var(--cl);padding:1mm 2.6mm;font-size:7.8pt;line-height:1.45}
+.chk .k b{color:var(--c);display:block;font-size:8.8pt}
+.chk .k .de{font-weight:700;color:var(--ink)}
+.cb{display:inline-block;width:3mm;height:3mm;border:.4mm solid var(--c);border-radius:.8mm;margin-inline-end:1.6mm;vertical-align:-.4mm;background:#fff}
+
+/* ===== L02 additions ===== */
+.r-m{--c:#1d4ed8;--cl:#e8efff}.r-n{--c:#1f9d55;--cl:#e3f6ea}.r-f{--c:#d6293e;--cl:#ffe9ec}.r-p{--c:#d9670c;--cl:#fff0e0}
+.steps{display:flex;gap:2.4mm;flex:none}
+.steps .s{flex:1;border-radius:3mm;border:.35mm solid var(--ac);background:var(--acl);padding:1.6mm 3mm;font-size:8.8pt;line-height:1.55}
+.steps .s .n{display:inline-grid;place-items:center;width:5.4mm;height:5.4mm;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:8.6pt;margin-inline-end:1.5mm;line-height:1}
+.dt{width:100%;border-collapse:separate;border-spacing:0 1.2mm}
+.dt th{font-size:8.6pt;color:var(--muted);font-weight:700;padding:0 2mm .3mm;text-align:center}
+.dt td{padding:1.2mm 2mm;background:var(--cl);text-align:center;vertical-align:middle;line-height:1.35}
+.dt td.k{border-inline-start:1.8mm solid var(--c);border-radius:0 2mm 2mm 0;text-align:right;font-weight:700;color:var(--c);font-size:9.4pt;width:25%}
+.dt td.fm{font-size:11pt;font-weight:700;color:var(--ink);width:25%}
+.dt td.chg{background:var(--c);color:#fff;position:relative}
+.dt td.nt{border-radius:2mm 0 0 2mm;font-size:8.2pt;text-align:right;color:var(--muted)}
+.dt .end{background:var(--c);color:#fff;border-radius:1mm;padding:0 .9mm}
+.dt td.chg .end{background:#fff;color:var(--c)}
+.lk4{display:grid;grid-template-columns:repeat(4,1fr);gap:2.4mm;direction:ltr}
+.lk{display:flex;flex-direction:column;align-items:center;gap:0;border-radius:2.6mm;background:var(--cl);border:.4mm solid var(--c);padding:1mm 1mm 1.2mm;position:relative}
+.lk .t{font-weight:700;font-size:11pt;color:var(--c);line-height:1.3}
+.lk .v{width:.6mm;height:3.4mm;background:#8a97b3;position:relative;margin:.6mm 0 1.4mm}
+.lk .v::after{content:"";position:absolute;left:50%;bottom:-1.3mm;transform:translateX(-50%);border:1.4mm solid transparent;border-top:2mm solid #8a97b3;border-bottom:0}
+.lk .b{font-weight:700;font-size:11pt;color:#fff;background:var(--c);border-radius:1.6mm;padding:.3mm 2.6mm;line-height:1.35}
+.lk .b i{font-style:normal;background:#fff;color:var(--c);border-radius:.8mm;padding:0 .7mm;margin-left:.3mm}
+.lk .tg{position:absolute;top:-2.4mm;right:-1.2mm;background:#ffd24a;color:#5a3d00;font-size:7pt;font-weight:700;border-radius:3mm;padding:0 1.8mm;line-height:1.5;direction:rtl}
+.pair{direction:ltr;display:grid;grid-template-columns:1fr 7mm 1fr;gap:1.4mm 0;align-items:center}
+.pair .pq,.pair .pa{border-radius:2mm;padding:1mm 1.6mm;text-align:center;font-weight:700;font-size:9.8pt;line-height:1.35}
+.pair .pq{background:var(--cl);border:.4mm solid var(--c);color:var(--ink)}
+.pair .pa{background:var(--c);color:#fff}
+.pair .end{background:var(--c);color:#fff;border-radius:1mm;padding:0 .7mm}
+.pair .pa .end{background:#fff;color:var(--c)}
+.pair .ar{display:block;width:5mm;height:.6mm;background:#8a97b3;position:relative;margin:0 auto}
+.pair .ar::after{content:"";position:absolute;right:-.6mm;top:-1.1mm;border:1.4mm solid transparent;border-left:2mm solid #8a97b3;border-right:0}
+.pnl{border:.4mm solid #b6d9d4;border-radius:3mm;padding:1.4mm 2.6mm 1.6mm;background:#fff}
+.pnl .ttl{font-weight:700;font-size:9.6pt;color:var(--ac);text-align:center;margin-bottom:1.2mm}
+.stair{width:100%;height:auto;display:block}
+.gt{width:100%;border-collapse:separate;border-spacing:0 1mm}
+.gt th{font-size:8.4pt;color:var(--muted);font-weight:700;padding:0 2.5mm .3mm;text-align:center}
+.gt td{padding:.7mm 2.5mm;background:var(--cl);line-height:1.45;font-size:9pt;vertical-align:middle;text-align:center}
+.gt td:first-child{border-inline-start:1.8mm solid var(--c);border-radius:0 2mm 2mm 0}
+.gt td:last-child{border-radius:2mm 0 0 2mm;text-align:right;font-size:8.6pt}
+.gt .d{font-weight:700;font-size:10pt;display:inline-block}
+.gt .end{background:var(--c);color:#fff;border-radius:1mm;padding:0 .9mm}
+.lane{display:grid;grid-template-columns:36mm 1fr;direction:ltr;border:.4mm solid var(--c);border-radius:3mm;overflow:hidden;background:#fff}
+.lane .lb{background:var(--c);color:#fff;padding:2mm 2.6mm;direction:rtl;text-align:right;display:flex;flex-direction:column;justify-content:center;gap:.6mm}
+.lane .lb b{font-size:12pt;line-height:1.3}
+.lane .lb span{font-size:8.2pt;line-height:1.45}
+.lane .rows{padding:1.4mm 3mm;display:flex;flex-direction:column;gap:1.2mm;justify-content:center}
+.nr{display:grid;grid-template-columns:1fr 12mm 1fr;align-items:center;gap:0}
+.nc{display:flex;align-items:center;gap:2mm;border-radius:2.2mm;padding:.8mm 2.2mm;font-weight:700;font-size:10.4pt;line-height:1.4}
+.nc svg{width:5mm;height:6.4mm;flex:none}
+.nc.mm{background:#e8efff;border:.4mm solid #1d4ed8;color:#0f2c8a}
+.nc.ff{background:#fde8f1;border:.4mm solid #c2417a;color:#7a1745}
+.nc .hi{background:#c2417a;color:#fff;border-radius:1mm;padding:0 .8mm}
+.nc .del{text-decoration:line-through;text-decoration-thickness:.4mm;color:#8a97b3}
+.nr .ar{display:block;width:8mm;height:.6mm;background:#8a97b3;position:relative;margin:0 auto}
+.nr .ar::after{content:"";position:absolute;right:-.6mm;top:-1.1mm;border:1.4mm solid transparent;border-left:2mm solid #8a97b3;border-right:0}
+.nr .al{display:block;text-align:center;font-size:7.6pt;font-weight:700;color:#c2417a;line-height:1.1;margin-bottom:1.6mm;direction:ltr}
+.cvt{font-weight:700}
+.ext{display:flex;gap:2.4mm;align-items:center;background:#fffbe6;border:.35mm solid #f0dd8c;border-radius:3mm;padding:1.2mm 3.4mm;flex:none;font-size:8.8pt;line-height:1.55}
+.ext .d{font-weight:700;display:inline-block}
+
+.qi{min-height:10.6mm}
+.qi .ln{height:3.8mm}
+.out.b2{display:table;margin:.3mm 0 0}
+
+.af{background:rgba(15,118,110,.13);border-radius:1mm;padding:0 .9mm;font-weight:700}
+.rule [lang],.steps [lang],.tip [lang],.why [lang],.cando [lang],.ext [lang],.nt [lang],.cvh [lang],.legend [lang],.lane .lb [lang],.ans .ee [lang],.pnl+p [lang],.card>p [lang],.chk .k b [lang]{white-space:nowrap}
+.cv-top .lt{font-size:30pt;font-weight:700;line-height:1.3;margin-top:3mm;position:relative}
+.cv-top h1{font-size:24pt}
+
+</style>
+</head>
+<body>
+<!-- ====================== P1 COVER ====================== -->
+<section class="page cover" data-name="cover">
+ <div class="cv-top">
+  <div class="cv-kick"><span dir="ltr" lang="de">Lektion 2</span> · سطح <span dir="ltr" lang="de">A2</span></div>
+  <h1>جزوه‌ی مروری درس ۲ – <span dir="ltr" lang="de">Starten wir! A2</span></h1>
+  <p class="lt"><span dir="ltr" lang="de">Gut aussehen</span></p>
+  <p class="sub"><span class="cvt">یعنی «خوش‌تیپ بودن؛ ظاهر خوب داشتن»</span><br>
+   <span dir="ltr" lang="de">dieser, dieses, diese</span> · <span class="af" dir="ltr" lang="de">welch-</span> · <span dir="ltr" lang="de">Komparativ</span> و <span dir="ltr" lang="de">Superlativ</span> · ملیت‌ها: مرد و زن · واژه‌های درس · آزمون کوتاه</p>
+  <p class="theme">موضوع‌های درس: لباس و مد، خرید کردن، فیلم و ستاره‌ها، و حرف زدن درباره‌ی ظاهر و شخصیت.</p>
+ </div>
+ <div class="card" style="padding:3mm 4mm">
+  <div class="cvh">درون این جزوه چه خبر است؟</div>
+  <svg class="map" viewBox="0 0 760 340" role="img" aria-label="نقشه‌ی محتوا">
+<circle cx="380" cy="170" r="66" fill="#0f766e"/><circle cx="380" cy="170" r="76" fill="none" stroke="#7fd3c9" stroke-width="3" stroke-dasharray="3 7"/>
+<path d="M500,48 L441,170" stroke="#0f766e" stroke-width="3" fill="none" opacity=".55"/>
+<rect x="500" y="10" width="250" height="76" rx="14" fill="#e0f5f2" stroke="#0f766e" stroke-width="3"/>
+<text x="625" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#0f766e" dir="ltr" lang="de" style="direction:ltr">dieser</text>
+<text x="625" y="70" text-anchor="middle" font-size="14" fill="#14213d" direction="rtl" style="direction:rtl">«این» با پایانه‌ی حرف تعریف</text>
+<rect x="692" y="1" width="52" height="20" rx="10" fill="#0f766e"/>
+<text x="718.0" y="15.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" direction="rtl" style="direction:rtl">ص ۲</text>
+<path d="M260,48 L319,170" stroke="#d9670c" stroke-width="3" fill="none" opacity=".55"/>
+<rect x="10" y="10" width="250" height="76" rx="14" fill="#fff0e0" stroke="#d9670c" stroke-width="3"/>
+<text x="135" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#d9670c" dir="ltr" lang="de" style="direction:ltr">welch-</text>
+<text x="135" y="70" text-anchor="middle" font-size="14" fill="#14213d" direction="rtl" style="direction:rtl">پرسیدن «کدام؟»</text>
+<rect x="14" y="1" width="52" height="20" rx="10" fill="#d9670c"/>
+<text x="40.0" y="15.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" direction="rtl" style="direction:rtl">ص ۳</text>
+<path d="M500,170 L441,170" stroke="#7c3aed" stroke-width="3" fill="none" opacity=".55"/>
+<rect x="500" y="132" width="250" height="76" rx="14" fill="#f0e9ff" stroke="#7c3aed" stroke-width="3"/>
+<text x="625" y="168" text-anchor="middle" font-size="24" font-weight="700" fill="#7c3aed" dir="ltr" lang="de" style="direction:ltr">Komparativ</text>
+<text x="625" y="192" text-anchor="middle" font-size="14" fill="#14213d" direction="rtl" style="direction:rtl">بهتر، بیشتر، بهترین</text>
+<rect x="692" y="123" width="52" height="20" rx="10" fill="#7c3aed"/>
+<text x="718.0" y="137.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" direction="rtl" style="direction:rtl">ص ۴</text>
+<path d="M260,170 L319,170" stroke="#c2417a" stroke-width="3" fill="none" opacity=".55"/>
+<rect x="10" y="132" width="250" height="76" rx="14" fill="#fde8f1" stroke="#c2417a" stroke-width="3"/>
+<text x="135" y="168" text-anchor="middle" font-size="24" font-weight="700" fill="#c2417a" dir="ltr" lang="de" style="direction:ltr">Nationalitäten</text>
+<text x="135" y="192" text-anchor="middle" font-size="14" fill="#14213d" direction="rtl" style="direction:rtl">ملیت مرد و زن</text>
+<rect x="14" y="123" width="52" height="20" rx="10" fill="#c2417a"/>
+<text x="40.0" y="137.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" direction="rtl" style="direction:rtl">ص ۵</text>
+<path d="M500,292 L441,170" stroke="#0e7490" stroke-width="3" fill="none" opacity=".55"/>
+<rect x="500" y="254" width="250" height="76" rx="14" fill="#e0f4f8" stroke="#0e7490" stroke-width="3"/>
+<text x="625" y="290" text-anchor="middle" font-size="24" font-weight="700" fill="#0e7490" dir="ltr" lang="de" style="direction:ltr">Wortschatz</text>
+<text x="625" y="314" text-anchor="middle" font-size="14" fill="#14213d" direction="rtl" style="direction:rtl">واژه‌ها با مثال و سطح</text>
+<rect x="670" y="245" width="74" height="20" rx="10" fill="#0e7490"/>
+<text x="707.0" y="259.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" direction="rtl" style="direction:rtl">ص ۶ تا ۹</text>
+<path d="M260,292 L319,170" stroke="#0a4a45" stroke-width="3" fill="none" opacity=".55"/>
+<rect x="10" y="254" width="250" height="76" rx="14" fill="#d7ece9" stroke="#0a4a45" stroke-width="3"/>
+<text x="135" y="290" text-anchor="middle" font-size="24" font-weight="700" fill="#0a4a45" dir="ltr" lang="de" style="direction:ltr">Quiz &amp; Lösungen</text>
+<text x="135" y="314" text-anchor="middle" font-size="14" fill="#14213d" direction="rtl" style="direction:rtl">۲۰ سؤال و پاسخ</text>
+<rect x="14" y="245" width="74" height="20" rx="10" fill="#0a4a45"/>
+<text x="51.0" y="259.5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff" direction="rtl" style="direction:rtl">ص ۱۰ و ۱۱</text>
+<text x="380" y="166" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" dir="ltr" lang="de" style="direction:ltr">Lektion 2</text>
+<text x="380" y="192" text-anchor="middle" font-size="16" fill="#d5f5f0" direction="rtl" style="direction:rtl">درس ۲</text></svg>
+ </div>
+ <div class="card">
+  <div class="cvh">بعد از این جزوه می‌توانی …</div>
+  <div class="cando">
+   <div class="c"><i class="ic ok"></i><div>بپرسی «کدام؟» و جواب بدهی: <span dir="ltr" lang="de">Welche Jacke gefällt dir? – Diese Jacke hier.</span></div></div>
+   <div class="c"><i class="ic ok"></i><div>درباره‌ی لباس حرف بزنی: <span dir="ltr" lang="de">Das Kleid steht dir gut. Es passt mir nicht!</span></div></div>
+   <div class="c"><i class="ic ok"></i><div>مقایسه کنی: <span dir="ltr" lang="de">München ist schöner. Am liebsten …</span></div></div>
+   <div class="c"><i class="ic ok"></i><div>ملیت را بگویی: <span dir="ltr" lang="de">Er ist Franzose. Sie ist Französin.</span></div></div>
+  </div>
+ </div>
+ <div class="card">
+  <div class="cvh">سه قدم برای یادگیری آسان</div>
+  <div class="cando" style="grid-template-columns:1fr 1fr 1fr">
+   <div class="c"><b style="color:var(--blue)">۱</b><div>هر قاعده را با نمودار و مثال‌ها بخوان (صفحه‌های ۲ تا ۵).</div></div>
+   <div class="c"><b style="color:var(--blue)">۲</b><div>واژه‌ها را با رنگ حرف تعریف مرور کن (صفحه‌های ۶ تا ۹).</div></div>
+   <div class="c"><b style="color:var(--blue)">۳</b><div>آزمون را بدون نگاه کردن حل کن و با صفحه‌ی ۱۱ بسنج.</div></div>
+  </div>
+ </div>
+ <div class="legend" style="margin-top:auto">
+  <span><b>رنگ حرف تعریف:</b></span>
+  <span class="lg"><i class="sw" style="background:var(--der)"></i><span dir="ltr" lang="de"><span class="art der">der</span></span> مذکر</span>
+  <span class="lg"><i class="sw" style="background:var(--die)"></i><span dir="ltr" lang="de"><span class="art die">die</span></span> مؤنث و جمع</span>
+  <span class="lg"><i class="sw" style="background:var(--das)"></i><span dir="ltr" lang="de"><span class="art das">das</span></span> خنثی</span>
+ </div>
+</section>
+
+<!-- ====================== P2 DIESER ====================== -->
+<section class="page g1" data-name="dieser">
+ <div class="ph"><span class="num">۱</span><div><h1><span dir="ltr" lang="de">dieser, dieses, diese</span></h1><span class="sub">اشاره‌ی «این» · <span dir="ltr" lang="de">Demonstrativ</span></span></div><span class="tag">قاعده‌ی ۱ از ۴</span></div>
+ <div class="rule"><span dir="ltr" lang="de">dieser, dieses, diese</span> یعنی «این». پایانه‌ی آن مثل حرف تعریف عوض می‌شود. در <span dir="ltr" lang="de">Akkusativ</span> فقط مذکر تغییر می‌کند: <span dir="ltr" lang="de">dieser → diesen</span>.</div>
+ <div class="card">
+  <div class="h4">قدم به قدم: پایانه را چطور انتخاب کنم؟</div>
+  <div class="steps">
+   <div class="s"><span class="n">۱</span>جنس اسم را پیدا کن: <span dir="ltr" lang="de">der / das / die</span> یا جمع؟</div>
+   <div class="s"><span class="n">۲</span>حالت را ببین: فاعل (<span dir="ltr" lang="de">Nominativ</span>) یا مفعول (<span dir="ltr" lang="de">Akkusativ</span>)؟</div>
+   <div class="s"><span class="n">۳</span>همان پایانه‌ی حرف تعریف را بگذار: <span dir="ltr" lang="de">-er, -es, -e, -e</span>. فقط مذکر در <span dir="ltr" lang="de">Akkusativ</span> می‌شود <span class="af" dir="ltr" lang="de">-en</span>.</div>
+  </div>
+ </div>
+ <div class="card">
+  <div class="h4">جدول: <span dir="ltr" lang="de">Nominativ</span> و <span dir="ltr" lang="de">Akkusativ</span> (رنگ‌ها = رنگ حرف تعریف)</div>
+  <table class="dt"><thead><tr><th>جنس</th><th><span dir="ltr" lang="de">Nominativ</span> (فاعل)</th><th><span dir="ltr" lang="de">Akkusativ</span> (مفعول)</th><th>توضیح</th></tr></thead><tbody>
+  <tr class="r-m"><td class="k"><span dir="ltr" lang="de"><span class="art der">der</span> Mantel</span></td><td class="fm"><span dir="ltr" lang="de">dies<span class="end">er</span> Mantel</span></td><td class="fm chg"><span dir="ltr" lang="de">dies<span class="end">en</span> Mantel</span></td><td class="nt">مذکر: <b>تنها جنسی که عوض می‌شود!</b></td></tr>
+  <tr class="r-n"><td class="k"><span dir="ltr" lang="de"><span class="art das">das</span> T-Shirt</span></td><td class="fm"><span dir="ltr" lang="de">dies<span class="end">es</span> T-Shirt</span></td><td class="fm"><span dir="ltr" lang="de">dies<span class="end">es</span> T-Shirt</span></td><td class="nt">خنثی: تغییری نمی‌کند</td></tr>
+  <tr class="r-f"><td class="k"><span dir="ltr" lang="de"><span class="art die">die</span> Brille</span></td><td class="fm"><span dir="ltr" lang="de">dies<span class="end">e</span> Brille</span></td><td class="fm"><span dir="ltr" lang="de">dies<span class="end">e</span> Brille</span></td><td class="nt">مؤنث: تغییری نمی‌کند</td></tr>
+  <tr class="r-p"><td class="k"><span dir="ltr" lang="de"><span class="art die">die</span> Schuhe</span></td><td class="fm"><span dir="ltr" lang="de">dies<span class="end">e</span> Schuhe</span></td><td class="fm"><span dir="ltr" lang="de">dies<span class="end">e</span> Schuhe</span></td><td class="nt">جمع: تغییری نمی‌کند</td></tr>
+  </tbody></table>
+  <div class="h4" style="margin-top:1.4mm">پیوند با حرف تعریف: پایانه‌ها یکی هستند</div>
+  <div class="lk4">
+   <div class="lk r-m"><span class="t" dir="ltr" lang="de"><span class="art der">der</span></span><span class="v"></span><span class="b" dir="ltr" lang="de">dies<i>er</i></span></div>
+   <div class="lk r-m"><span class="tg">تغییر</span><span class="t" dir="ltr" lang="de"><span class="art der">den</span></span><span class="v"></span><span class="b" dir="ltr" lang="de">dies<i>en</i></span></div>
+   <div class="lk r-n"><span class="t" dir="ltr" lang="de"><span class="art das">das</span></span><span class="v"></span><span class="b" dir="ltr" lang="de">dies<i>es</i></span></div>
+   <div class="lk r-f"><span class="t" dir="ltr" lang="de"><span class="art die">die</span></span><span class="v"></span><span class="b" dir="ltr" lang="de">dies<i>e</i></span></div>
+  </div>
+ </div>
+ <div class="card">
+  <div class="h4">مثال‌ها</div>
+  <div class="exs">
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Dieser Mantel gefällt mir.</span></span><span class="f">این پالتو را می‌پسندم. (<span dir="ltr" lang="de">Nominativ</span>, مذکر)</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Ich nehme diesen Mantel.</span></span><span class="f">این پالتو را برمی‌دارم. (<span dir="ltr" lang="de">Akkusativ</span>, مذکر)</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Dieses T-Shirt kostet acht Euro.</span></span><span class="f">این تی‌شرت هشت یورو است. (خنثی)</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Er möchte dieses T-Shirt.</span></span><span class="f">او این تی‌شرت را می‌خواهد. (خنثی)</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Diese Brille sieht gut aus.</span></span><span class="f">این عینک قشنگ است. (مؤنث)</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Wir kaufen diese Schuhe.</span></span><span class="f">ما این کفش‌ها را می‌خریم. (جمع)</span></div>
+   <div class="ex" style="grid-column:1/-1"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Der Anzug ist ja wirklich schön! – Ja, den Anzug nehme ich auch.</span></span><span class="f">کت‌وشلوار واقعاً قشنگ است! – بله، کت‌وشلوار را من هم برمی‌دارم.</span></div>
+  </div>
+ </div>
+ <div class="mist">
+  <div class="h4">اشتباه‌های رایج</div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Ich nehme dieser Mantel.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Ich nehme diesen Mantel.</span></div><div class="why">مذکر در <span dir="ltr" lang="de">Akkusativ</span> پایانه‌ی <span class="af" dir="ltr" lang="de">-en</span> می‌گیرد (مثل <span dir="ltr" lang="de">der → den</span>).</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Ich nehme diesen Brille.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Ich nehme diese Brille.</span></div><div class="why">مؤنث، خنثی و جمع در <span dir="ltr" lang="de">Akkusativ</span> عوض نمی‌شوند.</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Diese Mantel gefällt mir.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Dieser Mantel gefällt mir.</span></div><div class="why">پایانه باید با جنس اسم بخواند: <span dir="ltr" lang="de">Mantel</span> مذکر است.</div></div>
+ </div>
+ <div class="tip"><svg viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="6.5" fill="#f7c948" stroke="#c99a10" stroke-width="1.2"/><rect x="9" y="16.5" width="6" height="3.6" rx="1.2" fill="#8a97b3"/><rect x="10" y="20.6" width="4" height="1.8" rx=".9" fill="#51607a"/></svg><p><b>نکته‌ی حافظه:</b> <span dir="ltr" lang="de">den = diesen</span>. هر جا <span dir="ltr" lang="de">der</span> در <span dir="ltr" lang="de">Akkusativ</span> می‌شود <span dir="ltr" lang="de">den</span>، <span dir="ltr" lang="de">dieser</span> هم می‌شود <span dir="ltr" lang="de">diesen</span>. بقیه (خنثی، مؤنث، جمع) بدون تغییر می‌مانند.</p></div>
+</section>
+
+<!-- ====================== P3 WELCH ====================== -->
+<section class="page g2" data-name="welch">
+ <div class="ph"><span class="num">۲</span><div><h1><span dir="ltr" lang="de">welch-? und dies-</span></h1><span class="sub">سؤال «کدام؟» و جواب «این»</span></div><span class="tag">قاعده‌ی ۲ از ۴</span></div>
+ <div class="rule">برای سؤال «کدام؟» از <span class="af" dir="ltr" lang="de">welch-</span> و برای جواب از <span class="af" dir="ltr" lang="de">dies-</span> استفاده کن. هر دو پایانه‌ی یکسان دارند: <span dir="ltr" lang="de">Welcher Mantel? – Dieser Mantel.</span> در <span dir="ltr" lang="de">Akkusativ</span> باز هم فقط مذکر عوض می‌شود: <span dir="ltr" lang="de">Welchen? – Diesen.</span></div>
+ <div class="card">
+  <div class="h4">قدم به قدم: سؤال و جواب مثل آینه‌اند</div>
+  <div class="steps">
+   <div class="s"><span class="n">۱</span>اسم را بشناس: <span dir="ltr" lang="de">Mantel</span> مذکر، <span dir="ltr" lang="de">T-Shirt</span> خنثی، <span dir="ltr" lang="de">Jacke</span> مؤنث، <span dir="ltr" lang="de">Schuhe</span> جمع.</div>
+   <div class="s"><span class="n">۲</span>بپرس: <span dir="ltr" lang="de">Welch…</span> + پایانه‌ی درست + اسم.</div>
+   <div class="s"><span class="n">۳</span>جواب بده: <span dir="ltr" lang="de">Dies…</span> با <b>همان پایانه</b> + همان اسم.</div>
+  </div>
+ </div>
+ <div class="card">
+  <div class="h4">نمودار: سؤال ← جواب (پایانه‌ها رنگی‌اند)</div>
+  <div class="cols c2" style="gap:4mm">
+   <div class="pnl"><div class="ttl"><span dir="ltr" lang="de">Nominativ</span> · فاعل</div><div class="pair"><div class="pr r-m" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">er</span> Mantel?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">er</span> Mantel.</span></div></div><div class="pr r-n" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">es</span> T-Shirt?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">es</span> T-Shirt.</span></div></div><div class="pr r-f" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">e</span> Jacke?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">e</span> Jacke.</span></div></div><div class="pr r-p" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">e</span> Schuhe?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">e</span> Schuhe.</span></div></div></div></div>
+   <div class="pnl"><div class="ttl"><span dir="ltr" lang="de">Akkusativ</span> · مفعول</div><div class="pair"><div class="pr r-m" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">en</span> Mantel?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">en</span> Mantel.</span></div></div><div class="pr r-n" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">es</span> T-Shirt?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">es</span> T-Shirt.</span></div></div><div class="pr r-f" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">e</span> Jacke?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">e</span> Jacke.</span></div></div><div class="pr r-p" style="display:contents"><div class="pq"><span dir="ltr" lang="de">Welch<span class="end">e</span> Schuhe?</span></div><span class="ar"></span><div class="pa"><span dir="ltr" lang="de">Dies<span class="end">e</span> Schuhe.</span></div></div></div></div>
+  </div>
+  <p style="font-size:8.4pt;color:var(--muted);margin-top:1.2mm;text-align:center">فقط یک تفاوت بین دو جدول هست: مذکر (<span dir="ltr" lang="de">Mantel</span>) در <span dir="ltr" lang="de">Akkusativ</span> می‌شود <span dir="ltr" lang="de">Welchen / Diesen</span>.</p>
+ </div>
+ <div class="card">
+  <div class="h4">مثال‌ها</div>
+  <div class="exs">
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Welcher Kühlschrank ist am besten? – Dieser Kühlschrank hier.</span></span><span class="f">کدام یخچال از همه بهتر است؟ – همین یخچال اینجا.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Welche Brille nehmen Sie? – Diese Brille hier gefällt mir sehr.</span></span><span class="f">کدام عینک را برمی‌دارید؟ – این عینک اینجا را خیلی می‌پسندم.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Welchen Mantel nimmst du? – Diesen Mantel.</span></span><span class="f">کدام پالتو را برمی‌داری؟ – همین پالتو را.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Welches T-Shirt gefällt dir? – Dieses T-Shirt.</span></span><span class="f">کدام تی‌شرت را می‌پسندی؟ – همین تی‌شرت را.</span></div>
+   <div class="ex" style="grid-column:1/-1"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Wie finden Sie denn die Jacken? – Also, diese Jacke hier gefällt mir.</span></span><span class="f">این کاپشن‌ها را چطور می‌بینید؟ – خب، این کاپشن اینجا را می‌پسندم.</span></div>
+  </div>
+ </div>
+ <div class="mist">
+  <div class="h4">اشتباه‌های رایج</div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Welcher Brille nehmen Sie?</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Welche Brille nehmen Sie?</span></div><div class="why"><span dir="ltr" lang="de">Brille</span> مؤنث است؛ پایانه‌ی <span class="af" dir="ltr" lang="de">-er</span> فقط برای مذکر در <span dir="ltr" lang="de">Nominativ</span> است.</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Welcher Mantel nimmst du?</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Welchen Mantel nimmst du?</span></div><div class="why">مذکر در <span dir="ltr" lang="de">Akkusativ</span> می‌شود <span dir="ltr" lang="de">Welchen</span> (فاعل جمله <span dir="ltr" lang="de">du</span> است، <span dir="ltr" lang="de">Mantel</span> مفعول است).</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Welches Schuhe gefallen dir?</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Welche Schuhe gefallen dir?</span></div><div class="why">جمع همیشه <span dir="ltr" lang="de">welche</span> می‌گیرد (و جوابش <span dir="ltr" lang="de">diese</span> است).</div></div>
+ </div>
+ <div class="tip"><svg viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="6.5" fill="#f7c948" stroke="#c99a10" stroke-width="1.2"/><rect x="9" y="16.5" width="6" height="3.6" rx="1.2" fill="#8a97b3"/><rect x="10" y="20.6" width="4" height="1.8" rx=".9" fill="#51607a"/></svg><p><b>نکته‌ی حافظه:</b> پایانه‌ی <span class="af" dir="ltr" lang="de">welch-</span> و <span class="af" dir="ltr" lang="de">dies-</span> همیشه یکی است: <span dir="ltr" lang="de">Welcher ↔ Dieser</span>، <span dir="ltr" lang="de">Welchen ↔ Diesen</span>، <span dir="ltr" lang="de">Welches ↔ Dieses</span>، <span dir="ltr" lang="de">Welche ↔ Diese</span>. اگر پایانه‌ی سؤال را بدانی، جواب را هم می‌دانی.</p></div>
+</section>
+
+<!-- ====================== P4 KOMPARATIV ====================== -->
+<section class="page g3" data-name="komparativ">
+ <div class="ph"><span class="num">۳</span><div><h1><span dir="ltr" lang="de">Komparativ und Superlativ</span></h1><span class="sub">مقایسه: بهتر و بهترین</span></div><span class="tag">قاعده‌ی ۳ از ۴</span></div>
+ <div class="rule">برای مقایسه سه پله داریم: <span dir="ltr" lang="de">+</span> پایه (<span dir="ltr" lang="de">schön</span>)، <span dir="ltr" lang="de">++</span> <span dir="ltr" lang="de">Komparativ</span> با <span class="af" dir="ltr" lang="de">-er</span> (<span dir="ltr" lang="de">schöner</span>)، <span dir="ltr" lang="de">+++</span> <span dir="ltr" lang="de">Superlativ</span> با <span dir="ltr" lang="de">am … -sten</span> (<span dir="ltr" lang="de">am schönsten</span>). سه کلمه بی‌قاعده‌اند: <span dir="ltr" lang="de">gut, viel, gern</span>.</div>
+ <div class="card">
+  <div class="h4">سه پله‌ی بی‌قاعده: این‌ها را حفظ کن</div>
+  <svg class="stair" viewBox="0 0 850 196" role="img" aria-label="پله‌های مقایسه"><rect x="6" y="100" width="84" height="52" rx="9" fill="#cfc0fb"/>
+<text x="48" y="127" text-anchor="middle" font-size="24" font-weight="700" fill="#3b1d85" dir="ltr" style="direction:ltr">+</text>
+<text x="48" y="144" text-anchor="middle" font-size="11" fill="#3b1d85" dir="ltr" lang="de" style="direction:ltr">Positiv</text>
+<text x="48" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">gut</text>
+<text x="48" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">خوب</text>
+<rect x="94" y="66" width="84" height="86" rx="9" fill="#9f7bf3"/>
+<text x="136" y="93" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" dir="ltr" style="direction:ltr">++</text>
+<text x="136" y="110" text-anchor="middle" font-size="11" fill="#fff" dir="ltr" lang="de" style="direction:ltr">Komparativ</text>
+<text x="136" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">besser</text>
+<text x="136" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">بهتر</text>
+<rect x="182" y="32" width="84" height="120" rx="9" fill="#5b21b6"/>
+<text x="224" y="59" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" dir="ltr" style="direction:ltr">+++</text>
+<text x="224" y="76" text-anchor="middle" font-size="11" fill="#fff" dir="ltr" lang="de" style="direction:ltr">Superlativ</text>
+<text x="224" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">am besten</text>
+<text x="224" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">بهترین</text>
+<line x1="2" y1="152" x2="274" y2="152" stroke="#8a97b3" stroke-width="2"/><rect x="292" y="100" width="84" height="52" rx="9" fill="#cfc0fb"/>
+<text x="334" y="127" text-anchor="middle" font-size="24" font-weight="700" fill="#3b1d85" dir="ltr" style="direction:ltr">+</text>
+<text x="334" y="144" text-anchor="middle" font-size="11" fill="#3b1d85" dir="ltr" lang="de" style="direction:ltr">Positiv</text>
+<text x="334" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">viel</text>
+<text x="334" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">زیاد</text>
+<rect x="380" y="66" width="84" height="86" rx="9" fill="#9f7bf3"/>
+<text x="422" y="93" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" dir="ltr" style="direction:ltr">++</text>
+<text x="422" y="110" text-anchor="middle" font-size="11" fill="#fff" dir="ltr" lang="de" style="direction:ltr">Komparativ</text>
+<text x="422" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">mehr</text>
+<text x="422" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">بیشتر</text>
+<rect x="468" y="32" width="84" height="120" rx="9" fill="#5b21b6"/>
+<text x="510" y="59" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" dir="ltr" style="direction:ltr">+++</text>
+<text x="510" y="76" text-anchor="middle" font-size="11" fill="#fff" dir="ltr" lang="de" style="direction:ltr">Superlativ</text>
+<text x="510" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">am meisten</text>
+<text x="510" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">از همه بیشتر</text>
+<line x1="288" y1="152" x2="560" y2="152" stroke="#8a97b3" stroke-width="2"/><rect x="578" y="100" width="84" height="52" rx="9" fill="#cfc0fb"/>
+<text x="620" y="127" text-anchor="middle" font-size="24" font-weight="700" fill="#3b1d85" dir="ltr" style="direction:ltr">+</text>
+<text x="620" y="144" text-anchor="middle" font-size="11" fill="#3b1d85" dir="ltr" lang="de" style="direction:ltr">Positiv</text>
+<text x="620" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">gern(e)</text>
+<text x="620" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">با میل</text>
+<rect x="666" y="66" width="84" height="86" rx="9" fill="#9f7bf3"/>
+<text x="708" y="93" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" dir="ltr" style="direction:ltr">++</text>
+<text x="708" y="110" text-anchor="middle" font-size="11" fill="#fff" dir="ltr" lang="de" style="direction:ltr">Komparativ</text>
+<text x="708" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">lieber</text>
+<text x="708" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">ترجیحاً</text>
+<rect x="754" y="32" width="84" height="120" rx="9" fill="#5b21b6"/>
+<text x="796" y="59" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" dir="ltr" style="direction:ltr">+++</text>
+<text x="796" y="76" text-anchor="middle" font-size="11" fill="#fff" dir="ltr" lang="de" style="direction:ltr">Superlativ</text>
+<text x="796" y="173" text-anchor="middle" font-size="16.5" font-weight="700" fill="#2b1466" dir="ltr" lang="de" style="direction:ltr">am liebsten</text>
+<text x="796" y="191" text-anchor="middle" font-size="12" fill="#51607a" direction="rtl" style="direction:rtl">از همه بیشتر</text>
+<line x1="574" y1="152" x2="846" y2="152" stroke="#8a97b3" stroke-width="2"/></svg>
+ </div>
+ <div class="card">
+  <div class="h4">کلمه‌های باقاعده</div>
+  <table class="gt r-m" style="--c:#7c3aed;--cl:#f0e9ff"><thead><tr><th><span dir="ltr" lang="de">+</span> <span dir="ltr" lang="de">Positiv</span></th><th><span dir="ltr" lang="de">++</span> <span dir="ltr" lang="de">Komparativ</span></th><th><span dir="ltr" lang="de">+++</span> <span dir="ltr" lang="de">Superlativ</span></th><th>قاعده</th></tr></thead><tbody>
+   <tr><td><span class="d" dir="ltr" lang="de">schön</span></td><td><span class="d" dir="ltr" lang="de">schön<span class="end">er</span></span></td><td><span class="d" dir="ltr" lang="de">am schön<span class="end">sten</span></span></td><td>فقط <span class="af" dir="ltr" lang="de">-er</span> و <span dir="ltr" lang="de">am … -sten</span></td></tr>
+   <tr><td><span class="d" dir="ltr" lang="de">groß</span></td><td><span class="d" dir="ltr" lang="de">gr<span class="end">ö</span>ß<span class="end">er</span></span></td><td><span class="d" dir="ltr" lang="de">am gr<span class="end">ö</span>ß<span class="end">ten</span></span></td><td><span dir="ltr" lang="de">a, o, u</span> ← <span dir="ltr" lang="de">ä, ö, ü</span> (<b><span dir="ltr" lang="de">umlaut</span></b>) + <span class="af" dir="ltr" lang="de">-er</span></td></tr>
+  </tbody></table>
+ </div>
+ <div class="card">
+  <div class="h4">مثال‌ها</div>
+  <div class="exs">
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Berlin ist wirklich schön. – Ja, stimmt. Aber ich finde, München ist schöner.</span></span><span class="f">برلین واقعاً قشنگ است. – بله، درست است. اما به نظر من مونیخ قشنگ‌تر است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Berlin ist sehr groß. – Ja, klar, aber ich glaube, London ist viel größer.</span></span><span class="f">برلین خیلی بزرگ است. – بله، البته، اما فکر می‌کنم لندن خیلی بزرگ‌تر است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Blau finde ich gut. Aber Rot gefällt mir besser.</span></span><span class="f">آبی را خوب می‌دانم. اما قرمز را بیشتر می‌پسندم.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Die Hosen von Kim Fischer kosten viel. Aber die Hosen von Robbie Dolde kosten mehr.</span></span><span class="f">شلوارهای کیم فیشر گران است. اما شلوارهای رابی دُلده گران‌تر است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Ich arbeite gern in Berlin. Aber am liebsten habe ich in Wien gearbeitet.</span></span><span class="f">من با میل در برلین کار می‌کنم. اما از همه بیشتر دوست داشتم در وین کار کنم.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Wir sind lieber in Zürich, denn das ist für uns am besten.</span></span><span class="f">ما ترجیح می‌دهیم در زوریخ باشیم، چون برای ما از همه بهتر است.</span></div>
+  </div>
+ </div>
+ <div class="ext"><span class="out">خارج از درس</span><span>برای «از» در مقایسه، <span dir="ltr" lang="de">als</span> می‌آید: <span dir="ltr" lang="de">München ist schöner als Berlin.</span> (مونیخ از برلین قشنگ‌تر است.)</span></div>
+ <div class="mist">
+  <div class="h4">اشتباه‌های رایج</div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">München ist mehr schön.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">München ist schöner.</span></div><div class="why">برای صفت‌های باقاعده <span dir="ltr" lang="de">mehr</span> نمی‌آید؛ فقط <span class="af" dir="ltr" lang="de">-er</span> اضافه می‌شود.</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Rot gefällt mir guter.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Rot gefällt mir besser.</span></div><div class="why"><span dir="ltr" lang="de">gut</span> بی‌قاعده است: <span dir="ltr" lang="de">gut → besser → am besten</span>.</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Ich arbeite am gernsten in Wien.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Ich arbeite am liebsten in Wien.</span></div><div class="why"><span dir="ltr" lang="de">gern</span> هم بی‌قاعده است: <span dir="ltr" lang="de">gern → lieber → am liebsten</span>.</div></div>
+ </div>
+ <div class="tip"><svg viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="6.5" fill="#f7c948" stroke="#c99a10" stroke-width="1.2"/><rect x="9" y="16.5" width="6" height="3.6" rx="1.2" fill="#8a97b3"/><rect x="10" y="20.6" width="4" height="1.8" rx=".9" fill="#51607a"/></svg><p><b>نکته‌ی حافظه:</b> سه ردیف را مثل شعر بخوان: <span dir="ltr" lang="de">gut – besser – am besten</span>، <span dir="ltr" lang="de">viel – mehr – am meisten</span>، <span dir="ltr" lang="de">gern – lieber – am liebsten</span>. برای بقیه: <span class="af" dir="ltr" lang="de">-er</span> و <span dir="ltr" lang="de">am … -sten</span>؛ اگر <span dir="ltr" lang="de">a, o, u</span> دارد، <span dir="ltr" lang="de">umlaut</span> بگیر (<span dir="ltr" lang="de">groß → größer</span>).</p></div>
+</section>
+
+<!-- ====================== P5 NATIONALITAETEN ====================== -->
+<section class="page g4" data-name="nationalitaet">
+ <div class="ph"><span class="num">۴</span><div><h1><span dir="ltr" lang="de">Wortbildung: Nationalitäten</span></h1><span class="sub">ملیت: از مرد به زن</span></div><span class="tag">قاعده‌ی ۴ از ۴</span></div>
+ <div class="rule">برای ساختن شکل زنانه، معمولاً <span class="af" dir="ltr" lang="de">-in</span> به اسم مرد اضافه می‌شود: <span dir="ltr" lang="de">Amerikaner → Amerikanerin</span>. اگر اسم مرد به <span class="af" dir="ltr" lang="de">-e</span> ختم شود، <span class="af" dir="ltr" lang="de">-e</span> می‌افتد و <span class="af" dir="ltr" lang="de">-in</span> می‌آید: <span dir="ltr" lang="de">Ire → Irin</span>. فقط <span dir="ltr" lang="de">Deutscher → Deutsche</span> حالت ویژه دارد.</div>
+ <div class="card">
+  <div class="h4">نمودار: از مرد به زن (آبی = مرد، صورتی = زن)</div>
+  <div style="display:flex;flex-direction:column;gap:2.6mm">
+   <div class="lane" style="--c:#1d4ed8"><div class="lb"><b>۱ · <span dir="ltr" lang="de">+ in</span></b><span>به آخر اسم مرد <span class="af" dir="ltr" lang="de">-in</span> اضافه کن.</span></div>
+    <div class="rows"><div class="nr"><div class="nc mm"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#1d4ed8"/><path d="M2.5,25 V15 a7.5,7.5 0 0 1 15,0 V25 Z" fill="#1d4ed8"/></svg><span dir="ltr" lang="de">Amerikaner</span></div><div><span class="al" dir="ltr" lang="de">+ in</span><span class="ar"></span></div><div class="nc ff"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#c2417a"/><path d="M10,12 c-3.2,0 -5,2 -5.6,5 L2,25 H18 L15.6,17 c-.6,-3 -2.4,-5 -5.6,-5 Z" fill="#c2417a"/></svg><span dir="ltr" lang="de">Amerikaner<span class="hi">in</span></span></div></div><div class="nr"><div class="nc mm"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#1d4ed8"/><path d="M2.5,25 V15 a7.5,7.5 0 0 1 15,0 V25 Z" fill="#1d4ed8"/></svg><span dir="ltr" lang="de">Österreicher</span></div><div><span class="al" dir="ltr" lang="de">+ in</span><span class="ar"></span></div><div class="nc ff"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#c2417a"/><path d="M10,12 c-3.2,0 -5,2 -5.6,5 L2,25 H18 L15.6,17 c-.6,-3 -2.4,-5 -5.6,-5 Z" fill="#c2417a"/></svg><span dir="ltr" lang="de">Österreicher<span class="hi">in</span></span></div></div><div class="nr"><div class="nc mm"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#1d4ed8"/><path d="M2.5,25 V15 a7.5,7.5 0 0 1 15,0 V25 Z" fill="#1d4ed8"/></svg><span dir="ltr" lang="de">Schweizer</span></div><div><span class="al" dir="ltr" lang="de">+ in</span><span class="ar"></span></div><div class="nc ff"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#c2417a"/><path d="M10,12 c-3.2,0 -5,2 -5.6,5 L2,25 H18 L15.6,17 c-.6,-3 -2.4,-5 -5.6,-5 Z" fill="#c2417a"/></svg><span dir="ltr" lang="de">Schweizer<span class="hi">in</span></span></div></div></div></div>
+   <div class="lane" style="--c:#0f766e"><div class="lb"><b>۲ · <span dir="ltr" lang="de">-e → -in</span></b><span><span class="af" dir="ltr" lang="de">-e</span> می‌افتد، <span class="af" dir="ltr" lang="de">-in</span> می‌آید. گاهی <span dir="ltr" lang="de">umlaut</span> هم می‌آید.</span></div>
+    <div class="rows"><div class="nr"><div class="nc mm"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#1d4ed8"/><path d="M2.5,25 V15 a7.5,7.5 0 0 1 15,0 V25 Z" fill="#1d4ed8"/></svg><span dir="ltr" lang="de">Franzose</span></div><div><span class="al" dir="ltr" lang="de">- e + in</span><span class="ar"></span></div><div class="nc ff"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#c2417a"/><path d="M10,12 c-3.2,0 -5,2 -5.6,5 L2,25 H18 L15.6,17 c-.6,-3 -2.4,-5 -5.6,-5 Z" fill="#c2417a"/></svg><span dir="ltr" lang="de">Franz<span class="hi">ö</span>s<span class="hi">in</span></span></div></div><div class="nr"><div class="nc mm"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#1d4ed8"/><path d="M2.5,25 V15 a7.5,7.5 0 0 1 15,0 V25 Z" fill="#1d4ed8"/></svg><span dir="ltr" lang="de">Ire</span></div><div><span class="al" dir="ltr" lang="de">- e + in</span><span class="ar"></span></div><div class="nc ff"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#c2417a"/><path d="M10,12 c-3.2,0 -5,2 -5.6,5 L2,25 H18 L15.6,17 c-.6,-3 -2.4,-5 -5.6,-5 Z" fill="#c2417a"/></svg><span dir="ltr" lang="de">Ir<span class="hi">in</span></span></div></div></div></div>
+   <div class="lane" style="--c:#d9670c"><div class="lb"><b>۳ · حالت ویژه</b><span>مثل صفت؛ بدون <span class="af" dir="ltr" lang="de">-in</span>.</span></div>
+    <div class="rows"><div class="nr"><div class="nc mm"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#1d4ed8"/><path d="M2.5,25 V15 a7.5,7.5 0 0 1 15,0 V25 Z" fill="#1d4ed8"/></svg><span dir="ltr" lang="de">Deutscher</span></div><div><span class="al" dir="ltr" lang="de">- r</span><span class="ar"></span></div><div class="nc ff"><svg viewBox="0 0 20 26"><circle cx="10" cy="6" r="4.6" fill="#c2417a"/><path d="M10,12 c-3.2,0 -5,2 -5.6,5 L2,25 H18 L15.6,17 c-.6,-3 -2.4,-5 -5.6,-5 Z" fill="#c2417a"/></svg><span dir="ltr" lang="de">Deutsch<span class="hi">e</span></span></div></div></div></div>
+  </div>
+  <p style="font-size:8.4pt;color:var(--muted);margin-top:1.4mm">در کتاب: فهرست کشورها و ملیت‌ها در صفحه‌ی ۱۵۲ (<span dir="ltr" lang="de">Seite 152</span>) آمده است. جمع: <span dir="ltr" lang="de">Deutsche</span> یعنی «آلمانی‌ها» (<span dir="ltr" lang="de">Wir sind Deutsche.</span>).</p>
+ </div>
+ <div class="card">
+  <div class="h4">مثال‌ها</div>
+  <div class="exs">
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Er ist Franzose. – Sie ist Französin.</span></span><span class="f">او (مرد) فرانسوی است. – او (زن) فرانسوی است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Er ist Amerikaner. – Sie ist Amerikanerin.</span></span><span class="f">او (مرد) آمریکایی است. – او (زن) آمریکایی است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Er ist Ire. – Sie ist Irin.</span></span><span class="f">او (مرد) ایرلندی است. – او (زن) ایرلندی است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Er ist Österreicher. – Sie ist Österreicherin.</span></span><span class="f">او (مرد) اتریشی است. – او (زن) اتریشی است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Er ist Schweizer. – Sie ist Schweizerin.</span></span><span class="f">او (مرد) سوئیسی است. – او (زن) سوئیسی است.</span></div>
+   <div class="ex"><span class="d" dir="ltr" lang="de"><span dir="ltr" lang="de">Er ist Deutscher. – Sie ist Deutsche.</span></span><span class="f">او (مرد) آلمانی است. – او (زن) آلمانی است.</span></div>
+  </div>
+ </div>
+ <div class="mist">
+  <div class="h4">اشتباه‌های رایج</div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Sie ist Franzosin.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Sie ist Französin.</span></div><div class="why"><span dir="ltr" lang="de">Franzose</span> علاوه بر افتادن <span class="af" dir="ltr" lang="de">-e</span>، یک <span dir="ltr" lang="de">ö</span> هم می‌گیرد: <span dir="ltr" lang="de">Französin</span>.</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Sie ist Irein.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Sie ist Irin.</span></div><div class="why">وقتی اسم مرد به <span class="af" dir="ltr" lang="de">-e</span> ختم می‌شود، <span class="af" dir="ltr" lang="de">-e</span> می‌افتد؛ <span class="af" dir="ltr" lang="de">-ein</span> نیست.</div></div>
+  <div class="mrow"><div class="bad"><i class="ic no"></i><span class="t" dir="ltr" lang="de">Sie ist Deutscherin.</span></div><div class="good"><i class="ic ok"></i><span class="t" dir="ltr" lang="de">Sie ist Deutsche.</span></div><div class="why">برای زن آلمانی <span class="af" dir="ltr" lang="de">-in</span> نمی‌آید؛ فقط <span dir="ltr" lang="de">Deutscher → Deutsche</span>.</div></div>
+ </div>
+ <div class="tip"><svg viewBox="0 0 24 24"><circle cx="12" cy="9.5" r="6.5" fill="#f7c948" stroke="#c99a10" stroke-width="1.2"/><rect x="9" y="16.5" width="6" height="3.6" rx="1.2" fill="#8a97b3"/><rect x="10" y="20.6" width="4" height="1.8" rx=".9" fill="#51607a"/></svg><p><b>نکته‌ی حافظه:</b> مرد + <span dir="ltr" lang="de">in</span> = زن (<span dir="ltr" lang="de">Amerikaner → Amerikanerin</span>). اگر <span dir="ltr" lang="de">e</span> آخر دارد، اول <span dir="ltr" lang="de">e</span> را بینداز (<span dir="ltr" lang="de">Ire → Irin</span>). فقط یک استثنا داریم: <span dir="ltr" lang="de">Deutscher → Deutsche</span>.</p></div>
+</section>
+
+<!-- ====================== VOCAB ====================== -->
+<section class="flow" data-name="vocab">
+ <div class="vhead">
+  <div class="ph" style="--ac:#0f766e"><span class="num" style="font-size:12pt">واژه</span><div><h1>واژه‌های درس ۲ با مثال</h1><span class="sub"><span dir="ltr" lang="de">Lernwortschatz</span> · آلمانی، <span dir="ltr" lang="en">English</span>، فارسی، جمله‌ی مثال و سطح دشواری</span></div></div>
+  <div class="legend">
+   <span class="lg"><b>حرف تعریف:</b></span>
+   <span class="lg"><i class="sw" style="background:var(--der)"></i><span dir="ltr" lang="de"><span class="art der">der</span></span></span>
+   <span class="lg"><i class="sw" style="background:var(--die)"></i><span dir="ltr" lang="de"><span class="art die">die</span></span></span>
+   <span class="lg"><i class="sw" style="background:var(--das)"></i><span dir="ltr" lang="de"><span class="art das">das</span></span></span>
+   <span class="lg"><b>سطح دشواری:</b> <span class="dots" style="--g:#0f766e"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> یعنی ۳ از ۵</span>
+   <span class="lg"><span class="out">خارج از درس</span> واژه‌ی اضافه</span>
+  </div>
+ </div>
+ {{VOCAB}}
+</section>
+
+<!-- ====================== QUIZ ====================== -->
+<section class="page" data-name="quiz">
+ <div class="ph"><span class="num" style="font-size:11pt;--ac:#0f766e">آزمون</span><div><h1>آزمون کوتاه: ۲۰ سؤال</h1><span class="sub"><span dir="ltr" lang="de">Quiz</span> · جای خالی (<span dir="ltr" lang="de">____</span>) را پر کن یا جواب کوتاه بنویس. بعد با صفحه‌ی ۱۱ بسنج.</span></div></div>
+ <div class="qz">
+  {{QUIZ}}
+ </div>
+</section>
+
+<!-- ====================== ANSWERS ====================== -->
+<section class="page last" data-name="answers">
+ <div class="ph"><span class="num" style="font-size:10pt;--ac:#0f766e">پاسخ</span><div><h1>پاسخ‌ها و توضیح کوتاه</h1><span class="sub"><span dir="ltr" lang="de">Lösungen</span> · اگر دو جواب درست است، با «/» جدا شده‌اند.</span></div></div>
+ <div>
+  {{ANSWERS}}
+ </div>
+ <div class="card" style="margin-top:auto">
+  <div class="cvh" style="margin-bottom:1.4mm">فهرست آمادگی برای امتحان</div>
+  <div class="chk">
+   <div class="k" style="--c:#0f766e;--cl:#e0f5f2"><b><i class="cb"></i><span dir="ltr" lang="de">dieser</span></b><span dir="ltr" lang="de">der → dieser · den → diesen · das → dieses · die → diese</span> · فقط مذکر در <span dir="ltr" lang="de">Akkusativ</span> عوض می‌شود.</div>
+   <div class="k" style="--c:#d9670c;--cl:#fff0e0"><b><i class="cb"></i><span class="af" dir="ltr" lang="de">welch-</span></b>سؤال <span dir="ltr" lang="de">Welcher/Welchen/Welches/Welche</span> ← جواب <span dir="ltr" lang="de">Dieser/Diesen/Dieses/Diese</span>؛ پایانه یکی است.</div>
+   <div class="k" style="--c:#7c3aed;--cl:#f0e9ff"><b><i class="cb"></i><span dir="ltr" lang="de">Komparativ / Superlativ</span></b><span dir="ltr" lang="de">gut – besser – am besten · viel – mehr – am meisten · gern – lieber – am liebsten · schön – schöner · groß – größer</span></div>
+   <div class="k" style="--c:#c2417a;--cl:#fde8f1"><b><i class="cb"></i><span dir="ltr" lang="de">Nationalitäten</span></b><span dir="ltr" lang="de">Amerikaner → Amerikanerin · Franzose → Französin · Ire → Irin · Deutscher → Deutsche</span></div>
+  </div>
+ </div>
+</section>
+
+<template id="expl">
+<p data-n="1">مذکر در <span dir="ltr" lang="de">Akkusativ</span>: <span dir="ltr" lang="de">dieser → diesen</span> (مثل <span dir="ltr" lang="de">der → den</span>).</p>
+<p data-n="2"><span dir="ltr" lang="de">die Hose</span> مؤنث است؛ در <span dir="ltr" lang="de">Nominativ</span> می‌شود <span dir="ltr" lang="de">Diese</span>.</p>
+<p data-n="3"><span dir="ltr" lang="de">das Kleid</span> خنثی است؛ در <span dir="ltr" lang="de">Nominativ</span> می‌شود <span dir="ltr" lang="de">Dieses</span>.</p>
+<p data-n="4"><span dir="ltr" lang="de">Anzug</span> مذکر است؛ در <span dir="ltr" lang="de">Akkusativ</span> <span dir="ltr" lang="de">dieser</span> به <span dir="ltr" lang="de">diesen</span> تبدیل می‌شود.</p>
+<p data-n="5">مؤنث در <span dir="ltr" lang="de">Akkusativ</span> تغییر نمی‌کند: همان <span dir="ltr" lang="de">diese</span>.</p>
+<p data-n="6"><span dir="ltr" lang="de">Schuhe</span> جمع است؛ جمع در <span dir="ltr" lang="de">Akkusativ</span> همان <span dir="ltr" lang="de">diese</span> می‌ماند.</p>
+<p data-n="7"><span dir="ltr" lang="de">Brille</span> مؤنث است؛ <span class="af" dir="ltr" lang="de">welch-</span> هم می‌شود <span dir="ltr" lang="de">Welche</span> (مؤنث عوض نمی‌شود).</p>
+<p data-n="8"><span dir="ltr" lang="de">Pullover</span> مذکر و فاعل جمله است (<span dir="ltr" lang="de">Nominativ</span>)؛ پس <span dir="ltr" lang="de">Welcher</span>.</p>
+<p data-n="9">سؤال <span dir="ltr" lang="de">Welchen</span> (مذکر، <span dir="ltr" lang="de">Akkusativ</span>) جوابش <span dir="ltr" lang="de">Diesen</span> است؛ پایانه یکی است.</p>
+<p data-n="10"><span dir="ltr" lang="de">T-Shirt</span> خنثی است؛ <span dir="ltr" lang="de">Welches</span> ↔ <span dir="ltr" lang="de">Dieses</span> و در <span dir="ltr" lang="de">Akkusativ</span> هم همان می‌ماند.</p>
+<p data-n="11"><span dir="ltr" lang="de">Franzose → Französin</span>: <span class="af" dir="ltr" lang="de">-e</span> می‌افتد، <span dir="ltr" lang="de">o</span> هم <span dir="ltr" lang="de">ö</span> می‌شود و <span class="af" dir="ltr" lang="de">-in</span> اضافه می‌شود.</p>
+<p data-n="12"><span dir="ltr" lang="de">Amerikaner</span> + <span dir="ltr" lang="de">in</span> = <span dir="ltr" lang="de">Amerikanerin</span>.</p>
+<p data-n="13"><span dir="ltr" lang="de">Ire → Irin</span>: <span class="af" dir="ltr" lang="de">-e</span> می‌افتد و <span class="af" dir="ltr" lang="de">-in</span> می‌آید.</p>
+<p data-n="14">حالت ویژه: <span dir="ltr" lang="de">Deutscher → Deutsche</span> (مثل صفت؛ نه <span dir="ltr" lang="de">Deutscherin</span>).</p>
+<p data-n="15"><span dir="ltr" lang="de">groß → größer</span>: <span dir="ltr" lang="de">umlaut</span> (<span dir="ltr" lang="de">o → ö</span>) و <span class="af" dir="ltr" lang="de">-er</span>.</p>
+<p data-n="16">بی‌قاعده: <span dir="ltr" lang="de">gut → besser → am besten</span>.</p>
+<p data-n="17">بی‌قاعده: <span dir="ltr" lang="de">viel → mehr → am meisten</span>.</p>
+<p data-n="18">بی‌قاعده: <span dir="ltr" lang="de">gern → lieber → am liebsten</span>؛ «<span dir="ltr" lang="de">Röcke trage ich lieber</span>» یعنی دامن پوشیدن را بیشتر دوست دارم.</p>
+<p data-n="19"><span dir="ltr" lang="de">Superlativ</span> از <span dir="ltr" lang="de">gut</span> می‌شود <span dir="ltr" lang="de">am besten</span> (پله‌ی <span dir="ltr" lang="de">+++</span>).</p>
+<p data-n="20"><span dir="ltr" lang="de">den Ring</span> مذکر در <span dir="ltr" lang="de">Akkusativ</span> است؛ پس <span dir="ltr" lang="de">diesen Ring</span>.</p>
+</template>
+</body>
+</html>

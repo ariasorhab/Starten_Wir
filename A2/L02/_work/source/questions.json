@@ -1,0 +1,224 @@
+[
+ {
+  "n": 1,
+  "type": "gap",
+  "question": "Ich nehme ____ Mantel hier. (dies-)",
+  "hint_fa": "مذکر در حالت Akkusativ",
+  "answer": "diesen",
+  "topics": [
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 2,
+  "type": "gap",
+  "question": "____ Hose passt mir nicht. (dies-)",
+  "hint_fa": "die Hose مؤنث است، Nominativ",
+  "answer": "Diese",
+  "topics": [
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 3,
+  "type": "gap",
+  "question": "____ Kleid steht dir gut. (dies-)",
+  "hint_fa": "das Kleid خنثی است، Nominativ",
+  "answer": "Dieses",
+  "topics": [
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 4,
+  "type": "short",
+  "question": "Wie heißt der Akkusativ von «dieser Anzug»?",
+  "hint_fa": "فقط مذکر عوض می‌شود",
+  "answer": "diesen Anzug",
+  "topics": [
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 5,
+  "type": "short",
+  "question": "Wie heißt der Akkusativ von «diese Krawatte»?",
+  "hint_fa": "آیا مؤنث در Akkusativ عوض می‌شود؟",
+  "answer": "diese Krawatte",
+  "topics": [
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 6,
+  "type": "gap",
+  "question": "Wir kaufen ____ Schuhe. (dies-)",
+  "hint_fa": "جمع در حالت Akkusativ",
+  "answer": "diese",
+  "topics": [
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 7,
+  "type": "gap",
+  "question": "____ Brille nehmen Sie? (welch-)",
+  "hint_fa": "سؤال «کدام؟»، مؤنث",
+  "answer": "Welche",
+  "topics": [
+   "welch",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 8,
+  "type": "gap",
+  "question": "____ Pullover gefällt dir besser? (welch-)",
+  "hint_fa": "سؤال «کدام؟»، مذکر، Nominativ",
+  "answer": "Welcher",
+  "topics": [
+   "welch",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 9,
+  "type": "short",
+  "question": "Antworten Sie im Akkusativ: Welchen Mantel nimmst du? (dies-)",
+  "hint_fa": "با dies- جواب بده",
+  "answer": "Diesen Mantel. / Ich nehme diesen Mantel.",
+  "topics": [
+   "welch",
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 10,
+  "type": "gap",
+  "question": "Welches T-Shirt nimmst du? – ____ T-Shirt hier.",
+  "hint_fa": "جواب با dies-، خنثی",
+  "answer": "Dieses",
+  "topics": [
+   "welch",
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 11,
+  "type": "short",
+  "question": "Er ist Franzose. Sie ist ...?",
+  "hint_fa": "مؤنث ملیت",
+  "answer": "Französin",
+  "topics": [
+   "nationalitaet",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 12,
+  "type": "short",
+  "question": "Er ist Amerikaner. Sie ist ...?",
+  "hint_fa": "مؤنث ملیت",
+  "answer": "Amerikanerin",
+  "topics": [
+   "nationalitaet",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 13,
+  "type": "short",
+  "question": "Er ist Ire. Sie ist ...?",
+  "hint_fa": "e می‌افتد",
+  "answer": "Irin",
+  "topics": [
+   "nationalitaet",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 14,
+  "type": "short",
+  "question": "Er ist Deutscher. Sie ist ...?",
+  "hint_fa": "حالت ویژه",
+  "answer": "Deutsche",
+  "topics": [
+   "nationalitaet",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 15,
+  "type": "short",
+  "question": "Wie heißt der Komparativ von «groß»?",
+  "hint_fa": "umlaut و -er",
+  "answer": "größer",
+  "topics": [
+   "komparativ"
+  ]
+ },
+ {
+  "n": 16,
+  "type": "short",
+  "question": "Wie heißt der Komparativ von «gut»?",
+  "hint_fa": "بی‌قاعده",
+  "answer": "besser",
+  "topics": [
+   "komparativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 17,
+  "type": "gap",
+  "question": "Diese Hose kostet viel, aber die Jacke kostet ____. (viel)",
+  "hint_fa": "بی‌قاعده: viel – mehr – am meisten",
+  "answer": "mehr",
+  "topics": [
+   "komparativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 18,
+  "type": "gap",
+  "question": "Ich trage gern Hosen, aber Röcke trage ich ____. (gern)",
+  "hint_fa": "بی‌قاعده: gern – lieber – am liebsten",
+  "answer": "lieber",
+  "topics": [
+   "komparativ",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 19,
+  "type": "gap",
+  "question": "Von allen Brillen gefällt mir diese ____. (gut, Superlativ)",
+  "hint_fa": "سه‌مین پله: +++",
+  "answer": "am besten",
+  "topics": [
+   "komparativ",
+   "dieser",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 20,
+  "type": "short",
+  "question": "Sagen Sie mit dies-: Ich nehme den Ring.",
+  "hint_fa": "der → den، پس dieser → ؟",
+  "answer": "Ich nehme diesen Ring.",
+  "topics": [
+   "dieser",
+   "wortschatz"
+  ]
+ }
+]

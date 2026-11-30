@@ -1,0 +1,992 @@
+[
+ {
+  "de": "die Kleidung",
+  "en": "clothes, clothing",
+  "fa": "لباس، پوشاک",
+  "example_de": "Welche Kleidung gefällt dir am besten?",
+  "example_fa": "کدام لباس را از همه بیشتر می‌پسندی؟",
+  "level": 2,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "das Kleidungsstück, -e",
+  "en": "piece of clothing, garment",
+  "fa": "یک تکه لباس",
+  "example_de": "Dieses Kleidungsstück ist sehr teuer.",
+  "example_fa": "این تکه لباس خیلی گران است.",
+  "level": 3,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "tragen, er trägt, hat getragen",
+  "en": "to wear; to carry",
+  "fa": "پوشیدن؛ حمل کردن",
+  "example_de": "Er trägt heute einen Anzug.",
+  "example_fa": "او امروز کت‌وشلوار پوشیده است.",
+  "level": 2,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "der Mantel, -¨",
+  "en": "coat",
+  "fa": "پالتو",
+  "example_de": "Dieser Mantel gefällt mir sehr.",
+  "example_fa": "این پالتو را خیلی می‌پسندم.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "die Mütze, -n",
+  "en": "cap, hat",
+  "fa": "کلاه (بافتنی یا نمدی)",
+  "example_de": "Im Winter trage ich immer eine Mütze.",
+  "example_fa": "در زمستان همیشه کلاه سرم می‌گذارم.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "der Anzug, -¨e",
+  "en": "suit",
+  "fa": "کت‌وشلوار",
+  "example_de": "Den Anzug nehme ich auch.",
+  "example_fa": "کت‌وشلوار را من هم برمی‌دارم.",
+  "level": 2,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "die Krawatte, -n",
+  "en": "tie",
+  "fa": "کراوات",
+  "example_de": "Diese Krawatte ist wirklich schön.",
+  "example_fa": "این کراوات واقعاً قشنگ است.",
+  "level": 2,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "das Hemd, -en",
+  "en": "shirt",
+  "fa": "پیراهن (مردانه)",
+  "example_de": "Dieses Hemd kostet zwanzig Euro.",
+  "example_fa": "این پیراهن بیست یورو قیمت دارد.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "die Hose, -n",
+  "en": "trousers, pants",
+  "fa": "شلوار",
+  "example_de": "Diese Hose passt mir nicht.",
+  "example_fa": "این شلوار اندازه‌ی من نیست.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "der Pullover, -",
+  "en": "sweater, pullover",
+  "fa": "پلیور، ژاکت بافتنی",
+  "example_de": "Welcher Pullover gefällt dir besser?",
+  "example_fa": "کدام پلیور را بیشتر می‌پسندی؟",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "das Kleid, -er",
+  "en": "dress",
+  "fa": "لباس زنانه، پیراهن زنانه",
+  "example_de": "Das Kleid steht dir gut.",
+  "example_fa": "این لباس به تو می‌آید.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "der Stiefel, -",
+  "en": "boot",
+  "fa": "چکمه",
+  "example_de": "Diese Stiefel gefallen mir.",
+  "example_fa": "این چکمه‌ها را می‌پسندم.",
+  "level": 2,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "der Rock, -¨e",
+  "en": "skirt",
+  "fa": "دامن",
+  "example_de": "Dieser Rock sieht richtig cool aus.",
+  "example_fa": "این دامن واقعاً باحال به نظر می‌رسد.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "grau",
+  "en": "grey",
+  "fa": "خاکستری",
+  "example_de": "Mein Pullover ist grau.",
+  "example_fa": "پلیور من خاکستری است.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "rosa",
+  "en": "pink",
+  "fa": "صورتی",
+  "example_de": "Das Kleid ist rosa.",
+  "example_fa": "این لباس صورتی است.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "die Mode, -n",
+  "en": "fashion",
+  "fa": "مد",
+  "example_de": "Mode ist mir sehr wichtig.",
+  "example_fa": "مد برای من خیلی مهم است.",
+  "level": 2,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "die Modemesse, -n",
+  "en": "fashion fair",
+  "fa": "نمایشگاه مد",
+  "example_de": "Wir fahren zur Modemesse nach Berlin.",
+  "example_fa": "ما برای نمایشگاه مد به برلین می‌رویم.",
+  "level": 3,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "die Modefirma, Modefirmen",
+  "en": "fashion company",
+  "fa": "شرکت مد، برند لباس",
+  "example_de": "Diese Modefirma produziert Hosen.",
+  "example_fa": "این شرکت مد شلوار تولید می‌کند.",
+  "level": 3,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "produzieren",
+  "en": "to produce",
+  "fa": "تولید کردن",
+  "example_de": "Die Firma produziert Schuhe in Italien.",
+  "example_fa": "این شرکت در ایتالیا کفش تولید می‌کند.",
+  "level": 3,
+  "group": "Kleidung und Mode",
+  "outside": false
+ },
+ {
+  "de": "das T-Shirt, -s",
+  "en": "T-shirt",
+  "fa": "تی‌شرت",
+  "example_de": "Dieses T-Shirt kostet acht Euro.",
+  "example_fa": "این تی‌شرت هشت یورو قیمت دارد.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": true
+ },
+ {
+  "de": "die Jacke, -n",
+  "en": "jacket",
+  "fa": "کاپشن، ژاکت",
+  "example_de": "Diese Jacke hier gefällt mir.",
+  "example_fa": "این کاپشن را می‌پسندم.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": true
+ },
+ {
+  "de": "der Schuh, -e",
+  "en": "shoe",
+  "fa": "کفش",
+  "example_de": "Diese Schuhe gefallen mir.",
+  "example_fa": "این کفش‌ها را می‌پسندم.",
+  "level": 1,
+  "group": "Kleidung und Mode",
+  "outside": true
+ },
+ {
+  "de": "einkaufen",
+  "en": "to shop",
+  "fa": "خرید کردن",
+  "example_de": "Wir kaufen samstags in der Stadt ein.",
+  "example_fa": "ما شنبه‌ها در شهر خرید می‌کنیم.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "die Boutique, -n",
+  "en": "boutique",
+  "fa": "بوتیک، مغازه‌ی لباس شیک",
+  "example_de": "Diese Boutique ist sehr teuer.",
+  "example_fa": "این بوتیک خیلی گران است.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "das Kaufhaus, -¨er",
+  "en": "department store",
+  "fa": "فروشگاه بزرگ",
+  "example_de": "Im Kaufhaus gibt es viele Mäntel.",
+  "example_fa": "در فروشگاه بزرگ پالتوی زیادی هست.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "das Outlet-Center, -",
+  "en": "outlet centre",
+  "fa": "مرکز فروش با تخفیف (اوتلت)",
+  "example_de": "Im Outlet-Center sind die Hosen billiger.",
+  "example_fa": "در اوتلت شلوارها ارزان‌ترند.",
+  "level": 3,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "der Laden, -¨",
+  "en": "shop",
+  "fa": "مغازه",
+  "example_de": "Dieser Laden hat schöne Kleider.",
+  "example_fa": "این مغازه لباس‌های قشنگی دارد.",
+  "level": 1,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "das Outfit, -s",
+  "en": "outfit",
+  "fa": "ست لباس، پوشش",
+  "example_de": "Dein Outfit gefällt mir!",
+  "example_fa": "ست لباست را دوست دارم!",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "empfehlen, er empfiehlt, hat empfohlen",
+  "en": "to recommend",
+  "fa": "توصیه کردن، پیشنهاد دادن",
+  "example_de": "Ich empfehle Ihnen diese Brille.",
+  "example_fa": "من این عینک را به شما پیشنهاد می‌کنم.",
+  "level": 3,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "die Kosmetik",
+  "en": "cosmetics",
+  "fa": "لوازم آرایشی",
+  "example_de": "Welche Kosmetik empfehlen Sie?",
+  "example_fa": "چه لوازم آرایشی‌ای توصیه می‌کنید؟",
+  "level": 3,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "die Creme, -s",
+  "en": "cream",
+  "fa": "کرم",
+  "example_de": "Die Creme kostet nur drei Euro.",
+  "example_fa": "این کرم فقط سه یورو است.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "das Parfüm, -s",
+  "en": "perfume",
+  "fa": "عطر",
+  "example_de": "Dieses Parfüm kostet fünfzig Euro.",
+  "example_fa": "این عطر پنجاه یورو قیمت دارد.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "der Schmuck",
+  "en": "jewellery",
+  "fa": "جواهرات، زیورآلات",
+  "example_de": "Schmuck ist ein schönes Geschenk.",
+  "example_fa": "جواهرات هدیه‌ی قشنگی است.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "der Ring, -e",
+  "en": "ring",
+  "fa": "انگشتر، حلقه",
+  "example_de": "Diesen Ring nehme ich.",
+  "example_fa": "این انگشتر را برمی‌دارم.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "der Ohrring, -e",
+  "en": "earring",
+  "fa": "گوشواره",
+  "example_de": "Diese Ohrringe sind sehr schön.",
+  "example_fa": "این گوشواره‌ها خیلی قشنگ‌اند.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "die Kette, -n",
+  "en": "necklace, chain",
+  "fa": "گردنبند، زنجیر",
+  "example_de": "Diese Kette gefällt mir besser.",
+  "example_fa": "این گردنبند را بیشتر می‌پسندم.",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "die Brille, -n",
+  "en": "glasses",
+  "fa": "عینک",
+  "example_de": "Diese Brille sieht gut aus.",
+  "example_fa": "این عینک قشنگ است.",
+  "level": 1,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "Kann ich Ihnen helfen?",
+  "en": "Can I help you?",
+  "fa": "می‌توانم کمکتان کنم؟",
+  "example_de": "Guten Tag! Kann ich Ihnen helfen?",
+  "example_fa": "روز بخیر! می‌توانم کمکتان کنم؟",
+  "level": 1,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "Wie gefällt Ihnen …?",
+  "en": "How do you like …?",
+  "fa": "از … چقدر خوشتان می‌آید؟",
+  "example_de": "Wie gefällt Ihnen der Mantel?",
+  "example_fa": "از این پالتو چقدر خوشتان می‌آید؟",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": false
+ },
+ {
+  "de": "kosten",
+  "en": "to cost",
+  "fa": "قیمت داشتن",
+  "example_de": "Wie viel kostet dieser Pullover?",
+  "example_fa": "این پلیور چند است؟",
+  "level": 1,
+  "group": "einkaufen",
+  "outside": true
+ },
+ {
+  "de": "der Kühlschrank, -¨e",
+  "en": "fridge",
+  "fa": "یخچال",
+  "example_de": "Welcher Kühlschrank ist am besten?",
+  "example_fa": "کدام یخچال از همه بهتر است؟",
+  "level": 2,
+  "group": "einkaufen",
+  "outside": true
+ },
+ {
+  "de": "der Oscar, -s",
+  "en": "Oscar (film award)",
+  "fa": "جایزه‌ی اسکار",
+  "example_de": "Dieser Film hat zwei Oscars.",
+  "example_fa": "این فیلم دو اسکار دارد.",
+  "level": 2,
+  "group": "Film",
+  "outside": false
+ },
+ {
+  "de": "der Filmstar, -s",
+  "en": "film star",
+  "fa": "ستاره‌ی سینما",
+  "example_de": "Dieser Filmstar ist sehr sympathisch.",
+  "example_fa": "این ستاره‌ی سینما خیلی دوست‌داشتنی است.",
+  "level": 2,
+  "group": "Film",
+  "outside": false
+ },
+ {
+  "de": "der Lieblingsstar, -s",
+  "en": "favourite star",
+  "fa": "ستاره‌ی مورد علاقه",
+  "example_de": "Mein Lieblingsstar kommt aus Frankreich.",
+  "example_fa": "ستاره‌ی مورد علاقه‌ام اهل فرانسه است.",
+  "level": 2,
+  "group": "Film",
+  "outside": false
+ },
+ {
+  "de": "der Künstler, -",
+  "en": "artist",
+  "fa": "هنرمند",
+  "example_de": "Welcher Künstler gefällt dir am besten?",
+  "example_fa": "از کدام هنرمند بیشتر از همه خوشت می‌آید؟",
+  "level": 2,
+  "group": "Film",
+  "outside": false
+ },
+ {
+  "de": "fotografieren",
+  "en": "to photograph, to take photos",
+  "fa": "عکس گرفتن",
+  "example_de": "Wir fotografieren den Filmstar.",
+  "example_fa": "ما از ستاره‌ی سینما عکس می‌گیریم.",
+  "level": 2,
+  "group": "Film",
+  "outside": false
+ },
+ {
+  "de": "dies- (dieser, dieses, diese)",
+  "en": "this, these",
+  "fa": "این، این‌ها",
+  "example_de": "Diese Hose gefällt mir.",
+  "example_fa": "این شلوار را می‌پسندم.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "die Größe, -n",
+  "en": "size; height",
+  "fa": "سایز، اندازه",
+  "example_de": "Welche Größe haben Sie?",
+  "example_fa": "چه سایزی دارید؟",
+  "level": 1,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "in Größe …",
+  "en": "in size …",
+  "fa": "در سایز …",
+  "example_de": "Haben Sie die Hose in Größe 38?",
+  "example_fa": "این شلوار را در سایز ۳۸ دارید؟",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "stehen, hat gestanden",
+  "en": "to stand; to suit (someone)",
+  "fa": "ایستادن؛ (لباس) به کسی آمدن",
+  "example_de": "Die Mütze steht ihm richtig gut.",
+  "example_fa": "کلاه واقعاً به او می‌آید.",
+  "level": 3,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "… steht dir gut.",
+  "en": "… suits you.",
+  "fa": "… به تو می‌آید.",
+  "example_de": "Der Anzug steht dir gut.",
+  "example_fa": "کت‌وشلوار به تو می‌آید.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "… steht Ihnen wirklich (richtig) gut.",
+  "en": "… really suits you. (formal)",
+  "fa": "… واقعاً به شما می‌آید.",
+  "example_de": "Dieses Kleid steht Ihnen wirklich gut.",
+  "example_fa": "این لباس واقعاً به شما می‌آید.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "passen",
+  "en": "to fit",
+  "fa": "اندازه بودن، جور بودن",
+  "example_de": "Die Stiefel passen ihr nicht.",
+  "example_fa": "این چکمه‌ها اندازه‌ی او نیستند.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "… passt mir.",
+  "en": "… fits me.",
+  "fa": "… اندازه‌ی من است.",
+  "example_de": "Dieser Rock passt mir.",
+  "example_fa": "این دامن اندازه‌ی من است.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "Es passt mir nicht!",
+  "en": "It doesn't fit me!",
+  "fa": "اندازه‌ی من نیست!",
+  "example_de": "Der Anzug ist eng. Er passt mir nicht!",
+  "example_fa": "این کت‌وشلوار تنگ است. اندازه‌ی من نیست!",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "zeigen",
+  "en": "to show",
+  "fa": "نشان دادن",
+  "example_de": "Können Sie mir die Brille zeigen?",
+  "example_fa": "می‌توانید عینک را به من نشان بدهید؟",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "eng",
+  "en": "tight, narrow",
+  "fa": "تنگ، چسبان",
+  "example_de": "Die Hose ist eng.",
+  "example_fa": "این شلوار تنگ است.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "… sieht richtig (wirklich) cool aus.",
+  "en": "… looks really cool.",
+  "fa": "… واقعاً باحال به نظر می‌رسد.",
+  "example_de": "Diese Mütze sieht richtig cool aus.",
+  "example_fa": "این کلاه واقعاً باحال به نظر می‌رسد.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": false
+ },
+ {
+  "de": "gefallen, er gefällt, hat gefallen",
+  "en": "to please; to like",
+  "fa": "خوش آمدن، پسندیده شدن",
+  "example_de": "Die Jacke gefällt mir.",
+  "example_fa": "از این کاپشن خوشم می‌آید.",
+  "level": 2,
+  "group": "über Kleidung sprechen",
+  "outside": true
+ },
+ {
+  "de": "der Franzose, -n",
+  "en": "Frenchman",
+  "fa": "مرد فرانسوی",
+  "example_de": "Mein Freund ist Franzose.",
+  "example_fa": "دوست من فرانسوی است.",
+  "level": 2,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "die Französin, -nen",
+  "en": "Frenchwoman",
+  "fa": "زن فرانسوی",
+  "example_de": "Meine Lehrerin ist Französin.",
+  "example_fa": "معلم من (زن) فرانسوی است.",
+  "level": 2,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "der Amerikaner, -",
+  "en": "American (man)",
+  "fa": "مرد آمریکایی",
+  "example_de": "Er ist Amerikaner und lebt in Berlin.",
+  "example_fa": "او آمریکایی است و در برلین زندگی می‌کند.",
+  "level": 2,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "die Amerikanerin, -nen",
+  "en": "American (woman)",
+  "fa": "زن آمریکایی",
+  "example_de": "Die Amerikanerin ist ein Filmstar.",
+  "example_fa": "این زن آمریکایی ستاره‌ی سینماست.",
+  "level": 2,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "der Ire, -n",
+  "en": "Irishman",
+  "fa": "مرد ایرلندی",
+  "example_de": "Er ist Ire und kommt aus Dublin.",
+  "example_fa": "او ایرلندی است و اهل دوبلین است.",
+  "level": 3,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "die Irin, -nen",
+  "en": "Irishwoman",
+  "fa": "زن ایرلندی",
+  "example_de": "Sie ist Irin und wohnt in Dublin.",
+  "example_fa": "او (زن) ایرلندی است و در دوبلین زندگی می‌کند.",
+  "level": 3,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "Deutscher, Deutsche",
+  "en": "German (man), German (woman)",
+  "fa": "مرد آلمانی، زن آلمانی",
+  "example_de": "Er ist Deutscher. Sie ist Deutsche.",
+  "example_fa": "او (مرد) آلمانی است. او (زن) آلمانی است.",
+  "level": 2,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "Deutsche, -",
+  "en": "Germans (plural)",
+  "fa": "آلمانی‌ها (جمع)",
+  "example_de": "Wir sind Deutsche.",
+  "example_fa": "ما آلمانی هستیم.",
+  "level": 2,
+  "group": "Nationalitäten",
+  "outside": false
+ },
+ {
+  "de": "der Österreicher, -",
+  "en": "Austrian (man)",
+  "fa": "مرد اتریشی",
+  "example_de": "Er ist Österreicher und wohnt in Wien.",
+  "example_fa": "او اتریشی است و در وین زندگی می‌کند.",
+  "level": 3,
+  "group": "Nationalitäten",
+  "outside": true
+ },
+ {
+  "de": "die Österreicherin, -nen",
+  "en": "Austrian (woman)",
+  "fa": "زن اتریشی",
+  "example_de": "Sie ist Österreicherin.",
+  "example_fa": "او (زن) اتریشی است.",
+  "level": 3,
+  "group": "Nationalitäten",
+  "outside": true
+ },
+ {
+  "de": "der Schweizer, -",
+  "en": "Swiss (man)",
+  "fa": "مرد سوئیسی",
+  "example_de": "Er ist Schweizer und wohnt in Zürich.",
+  "example_fa": "او سوئیسی است و در زوریخ زندگی می‌کند.",
+  "level": 3,
+  "group": "Nationalitäten",
+  "outside": true
+ },
+ {
+  "de": "die Schweizerin, -nen",
+  "en": "Swiss (woman)",
+  "fa": "زن سوئیسی",
+  "example_de": "Sie ist Schweizerin.",
+  "example_fa": "او (زن) سوئیسی است.",
+  "level": 3,
+  "group": "Nationalitäten",
+  "outside": true
+ },
+ {
+  "de": "ziemlich",
+  "en": "quite, rather",
+  "fa": "نسبتاً، تقریباً",
+  "example_de": "Das Kleid ist ziemlich teuer.",
+  "example_fa": "این لباس نسبتاً گران است.",
+  "level": 2,
+  "group": "Charakter",
+  "outside": false
+ },
+ {
+  "de": "schrecklich",
+  "en": "terrible, awful",
+  "fa": "وحشتناک، افتضاح",
+  "example_de": "Diese Krawatte sieht schrecklich aus.",
+  "example_fa": "این کراوات افتضاح به نظر می‌رسد.",
+  "level": 2,
+  "group": "Charakter",
+  "outside": false
+ },
+ {
+  "de": "nett",
+  "en": "nice, kind",
+  "fa": "مهربان، خوش‌برخورد",
+  "example_de": "Der Filmstar ist wirklich nett.",
+  "example_fa": "این ستاره‌ی سینما واقعاً مهربان است.",
+  "level": 1,
+  "group": "Charakter",
+  "outside": false
+ },
+ {
+  "de": "freundlich",
+  "en": "friendly",
+  "fa": "دوستانه، خوش‌رفتار",
+  "example_de": "Die Leute im Laden sind freundlich.",
+  "example_fa": "آدم‌های آن مغازه خوش‌رفتارند.",
+  "level": 2,
+  "group": "Charakter",
+  "outside": false
+ },
+ {
+  "de": "lustig",
+  "en": "funny",
+  "fa": "بامزه، شوخ‌طبع",
+  "example_de": "Mein Lieblingsstar ist ziemlich lustig.",
+  "example_fa": "ستاره‌ی مورد علاقه‌ام نسبتاً بامزه است.",
+  "level": 2,
+  "group": "Charakter",
+  "outside": false
+ },
+ {
+  "de": "sympathisch",
+  "en": "likeable, pleasant",
+  "fa": "دوست‌داشتنی، خوشایند",
+  "example_de": "Dieser Künstler ist sehr sympathisch.",
+  "example_fa": "این هنرمند خیلی دوست‌داشتنی است.",
+  "level": 2,
+  "group": "Charakter",
+  "outside": false
+ },
+ {
+  "de": "besser",
+  "en": "better",
+  "fa": "بهتر",
+  "example_de": "Rot gefällt mir besser.",
+  "example_fa": "قرمز را بیشتر می‌پسندم.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "am besten",
+  "en": "best",
+  "fa": "بهترین، از همه بهتر",
+  "example_de": "Das Outlet-Center ist für uns am besten.",
+  "example_fa": "اوتلت برای ما از همه بهتر است.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "am meisten",
+  "en": "most",
+  "fa": "بیشتر از همه",
+  "example_de": "Welche Hose kostet am meisten?",
+  "example_fa": "کدام شلوار از همه گران‌تر است؟",
+  "level": 3,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "lieber",
+  "en": "rather, preferably",
+  "fa": "ترجیحاً، بیشتر دوست داشتن",
+  "example_de": "Ich trage lieber Hosen.",
+  "example_fa": "من شلوار پوشیدن را بیشتر دوست دارم.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "am liebsten",
+  "en": "most of all, favourite",
+  "fa": "از همه بیشتر (دوست دارم)",
+  "example_de": "Am liebsten trage ich Pullover.",
+  "example_fa": "از همه بیشتر پلیور می‌پوشم.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "Was machst du am liebsten?",
+  "en": "What do you like doing most?",
+  "fa": "بیشتر از همه دوست داری چه کار کنی؟",
+  "example_de": "Was machst du am liebsten? – Fotografieren.",
+  "example_fa": "بیشتر از همه دوست داری چه کار کنی؟ – عکس گرفتن.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "bestimmt",
+  "en": "certainly, surely",
+  "fa": "حتماً، مطمئناً",
+  "example_de": "Der Anzug steht dir bestimmt gut.",
+  "example_fa": "مطمئنم کت‌وشلوار به تو می‌آید.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "beides",
+  "en": "both",
+  "fa": "هر دو",
+  "example_de": "Mantel oder Jacke? – Ich nehme beides.",
+  "example_fa": "پالتو یا کاپشن؟ – هر دو را برمی‌دارم.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "zusammen",
+  "en": "together",
+  "fa": "با هم",
+  "example_de": "Wir gehen zusammen einkaufen.",
+  "example_fa": "ما با هم برای خرید می‌رویم.",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "spazieren gehen",
+  "en": "to go for a walk",
+  "fa": "قدم زدن، پیاده‌روی رفتن",
+  "example_de": "Am Sonntag gehen wir spazieren.",
+  "example_fa": "یکشنبه برای قدم زدن می‌رویم.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "die Spaghetti (Pl.)",
+  "en": "spaghetti",
+  "fa": "اسپاگتی",
+  "example_de": "Ich esse am liebsten Spaghetti.",
+  "example_fa": "از همه بیشتر اسپاگتی می‌خورم.",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "blond",
+  "en": "blond",
+  "fa": "بور، مو طلایی",
+  "example_de": "Der Filmstar ist blond.",
+  "example_fa": "این ستاره‌ی سینما مو بور است.",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "das Lächeln",
+  "en": "smile",
+  "fa": "لبخند",
+  "example_de": "Sie hat ein schönes Lächeln.",
+  "example_fa": "او لبخند قشنگی دارد.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "in der Nähe von",
+  "en": "near, close to",
+  "fa": "نزدیکِ، در نزدیکی",
+  "example_de": "Die Boutique ist in der Nähe von meiner Schule.",
+  "example_fa": "این بوتیک نزدیک مدرسه‌ی من است.",
+  "level": 3,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "der Bart, -¨e",
+  "en": "beard",
+  "fa": "ریش",
+  "example_de": "Mein Lieblingsstar hat einen Bart.",
+  "example_fa": "ستاره‌ی مورد علاقه‌ام ریش دارد.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "viel Glück",
+  "en": "good luck",
+  "fa": "موفق باشی، برایت آرزوی موفقیت دارم",
+  "example_de": "Viel Glück bei der Prüfung!",
+  "example_fa": "در امتحان موفق باشی!",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "schön",
+  "en": "beautiful, nice",
+  "fa": "قشنگ، زیبا",
+  "example_de": "Berlin ist schön, aber München ist schöner.",
+  "example_fa": "برلین قشنگ است، اما مونیخ قشنگ‌تر است.",
+  "level": 1,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "groß",
+  "en": "big, tall",
+  "fa": "بزرگ، قدبلند",
+  "example_de": "London ist viel größer als Berlin.",
+  "example_fa": "لندن خیلی بزرگ‌تر از برلین است.",
+  "level": 1,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "teuer",
+  "en": "expensive",
+  "fa": "گران",
+  "example_de": "Die Hose ist teuer, aber die Jacke ist noch teurer.",
+  "example_fa": "شلوار گران است، اما کاپشن از آن هم گران‌تر است.",
+  "level": 2,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "gern(e)",
+  "en": "gladly, to like doing",
+  "fa": "با میل؛ دوست داشتن (انجام کاری)",
+  "example_de": "Ich trage gern Mützen.",
+  "example_fa": "من دوست دارم کلاه بپوشم.",
+  "level": 1,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "gut",
+  "en": "good",
+  "fa": "خوب",
+  "example_de": "Blau finde ich gut.",
+  "example_fa": "به نظرم آبی خوب است.",
+  "level": 1,
+  "group": "andere",
+  "outside": true
+ },
+ {
+  "de": "viel",
+  "en": "much, a lot",
+  "fa": "زیاد، خیلی",
+  "example_de": "Diese Hose kostet viel.",
+  "example_fa": "این شلوار خیلی گران است.",
+  "level": 1,
+  "group": "andere",
+  "outside": true
+ }
+]

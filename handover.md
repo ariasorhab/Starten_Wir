@@ -1,7 +1,7 @@
 # Handover – Starten Wir (main)
 Storage: GitHub ariasorhab/Starten_Wir:/ (root handover.md; per lesson <A1|A2>/<folder>/_work/)
 Code: GitHub ariasorhab/Starten_Wir@main:(see latest commit) · finished PDFs/APK in Downloads/<course>/<lesson>/
-Prompt version: Orchestrator v6.14 - Last updated: 2026-11-29 18:45 - Mode: Auto
+Prompt version: Orchestrator v6.14 - Last updated: 2026-11-30 19:05 - Mode: Auto
 
 ## In one minute
 Course materials for Persian-speaking German learners. Two course roots: A1/ (Starten wir! A1) and A2/ (Starten wir! A2), one subfolder per lesson or old lesson block. Finished files for learners live only in Downloads/ (README with one-click links); A1/ and A2/ hold the _work/ folders. Repository is public (user decision).
@@ -10,6 +10,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A1/L07-09: delivered (app 1.0.0 + 3 PDFs in Downloads/A1/L07-09). Details: A1/L07-09/_work/handover.md
 - A1/L10-12: delivered (4 PDFs in Downloads/A1/L10-12). Details: A1/L10-12/_work/handover.md
 - A2/L01: delivered 2026-11-29 – review booklet Downloads/A2/L01/Deutsch-A2-L01.pdf (10 pages: 4 grammar topics with diagrams, 68 words, 20 questions + answer key); user review pending. Details: A2/L01/_work/handover.md
+- A2/L02 "Gut aussehen": delivered 2026-11-30 – review booklet Downloads/A2/L02/Deutsch-A2-L02.pdf (11 pages, teal: 4 grammar topics with diagrams, 99 words, 20 questions + answer key); user review pending. Details: A2/L02/_work/handover.md
 
 ## Active decisions (2026-11-29)
 - D49 Repository is the base of operation; stays PUBLIC.
@@ -20,12 +21,13 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - D58 (closes F10) A2 file names: Deutsch-A2-L<nn>.pdf for the review booklet, e.g. Deutsch-A2-L01.pdf (user 18:24).
 - D59 (closes F8) A1 Lektion 10 title "Ab in den Urlaub" confirmed (user 18:24).
 - D55 A2 L01: one combined review booklet instead of the 4 standard PDFs (user 18:17).
+- D60 A2 L02 same format as L01 (Deutsch-A2-L02.pdf, teal) – user 2026-11-30 "same deal".
 
 ## Waiting on the user
 - nothing
 
 ## Next options
-A2 Lektion 2 when the user sends photos (same booklet format, colour teal); fixes after the user's review of A2 L01.
+A2 Lektion 3 when the user sends photos (same booklet format, colour orange); fixes after the user's review of A2 L01/L02.
 
 ## How to resume
 New session with the Orchestrator skill (v6.14+), attach the repository ariasorhab/Starten_Wir, say "Resume from the handover."
