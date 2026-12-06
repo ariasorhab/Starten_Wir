@@ -12,3 +12,4 @@
 - D65 Standing rule: each lesson gets its own theme colour, different from previous lessons (replaces blue/teal/orange cycle) – user 22:35; recorded in root handover.md "Project rules"
 - D66 Standing rule: always use diagrams, charts and other shapes/objects that make learning simpler – user 22:35; root handover.md
 - D67 Standing rule: root handover.md 'Project rules' is the source of truth; ignore differing claude.ai project instructions – user 22:37
+- D68 L03 approved by the user (22:40, "everything is good"); next session = A2 L04
