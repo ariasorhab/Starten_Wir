@@ -1,0 +1,215 @@
+[
+ {
+  "n": 1,
+  "type": "gap",
+  "question": "Gestern ____ ich keine Zeit. (haben, Präteritum)",
+  "hint_fa": "haben در گذشته‌ی ساده برای ich",
+  "answer": "hatte",
+  "topics": [
+   "praeteritum"
+  ]
+ },
+ {
+  "n": 2,
+  "type": "short",
+  "question": "Schreiben Sie im Präteritum: «Meine Tante ist schwanger.»",
+  "hint_fa": "sein → ؟",
+  "answer": "Meine Tante war schwanger.",
+  "topics": [
+   "praeteritum",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 3,
+  "type": "gap",
+  "question": "Die Kindergärtnerin ____ lange mit den Eltern. (reden, Präteritum)",
+  "hint_fa": "ستون reden به d ختم می‌شود",
+  "answer": "redete",
+  "topics": [
+   "praeteritum",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 4,
+  "type": "short",
+  "question": "Wie heißt das Präteritum von «arbeiten» (ich)?",
+  "hint_fa": "ستون به t ختم می‌شود",
+  "answer": "arbeitete",
+  "topics": [
+   "praeteritum"
+  ]
+ },
+ {
+  "n": 5,
+  "type": "gap",
+  "question": "Ich ____, mein Onkel kommt heute. (denken, Präteritum)",
+  "hint_fa": "ستون تازه: dach-",
+  "answer": "dachte",
+  "topics": [
+   "praeteritum",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 6,
+  "type": "short",
+  "question": "Schreiben Sie im Präteritum: «Der Enkel kommt heute.»",
+  "hint_fa": "kommen بی‌قاعده است",
+  "answer": "Der Enkel kam heute.",
+  "topics": [
+   "praeteritum",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 7,
+  "type": "short",
+  "question": "Wie heißt das Präteritum von «kennen» (ich)?",
+  "hint_fa": "ستون تازه: kann-",
+  "answer": "kannte",
+  "topics": [
+   "praeteritum"
+  ]
+ },
+ {
+  "n": 8,
+  "type": "gap",
+  "question": "Die Nachbarin ____ Indonesisch mit ihrer Mutter. (sprechen, Präteritum)",
+  "hint_fa": "بی‌قاعده، بدون پایانه",
+  "answer": "sprach",
+  "topics": [
+   "praeteritum",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 9,
+  "type": "gap",
+  "question": "Facebook ist super. Aber du ____ keine Fotos posten. (sollen)",
+  "hint_fa": "توصیه برای du",
+  "answer": "solltest",
+  "topics": [
+   "sollen",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 10,
+  "type": "gap",
+  "question": "Tina und Marco sind ein bisschen zu dick. Sie ____ mehr Sport machen. (sollen)",
+  "hint_fa": "sie (جمع)",
+  "answer": "sollten",
+  "topics": [
+   "sollen",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 11,
+  "type": "short",
+  "question": "Wie heißt «sollen» im Konjunktiv II für «ihr»?",
+  "hint_fa": "ihr → ؟",
+  "answer": "solltet",
+  "topics": [
+   "sollen"
+  ]
+ },
+ {
+  "n": 12,
+  "type": "short",
+  "question": "Wo steht der Infinitiv im Satz mit «sollte»: Position 2 oder am Ende?",
+  "hint_fa": "قفل جمله (Satzklammer)",
+  "answer": "am Ende / am Satzende",
+  "topics": [
+   "sollen"
+  ]
+ },
+ {
+  "n": 13,
+  "type": "gap",
+  "question": "Wir kennen ____ schon lange. (uns / euch / sich)",
+  "hint_fa": "wir → ؟",
+  "answer": "uns",
+  "topics": [
+   "reziprok"
+  ]
+ },
+ {
+  "n": 14,
+  "type": "gap",
+  "question": "Die Verwandten sehen ____ nur im Sommer. (uns / euch / sich)",
+  "hint_fa": "sie (جمع)",
+  "answer": "sich",
+  "topics": [
+   "reziprok",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 15,
+  "type": "gap",
+  "question": "Meine Cousine und ich treffen ____ fast jeden Tag. (uns / euch / sich)",
+  "hint_fa": "wir → ؟",
+  "answer": "uns",
+  "topics": [
+   "reziprok",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 16,
+  "type": "short",
+  "question": "Welches Pronomen passt zu «man»: uns, euch oder sich?",
+  "hint_fa": "",
+  "answer": "sich",
+  "topics": [
+   "reziprok"
+  ]
+ },
+ {
+  "n": 17,
+  "type": "gap",
+  "question": "Meine Kollegin hat Probleme mit ihrem Mann. Sie ist sehr ____ . (glücklich ↔)",
+  "hint_fa": "ضد با un-",
+  "answer": "unglücklich",
+  "topics": [
+   "un",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 18,
+  "type": "short",
+  "question": "Was ist das Gegenteil von «freundlich»?",
+  "hint_fa": "با un-",
+  "answer": "unfreundlich",
+  "topics": [
+   "un",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 19,
+  "type": "short",
+  "question": "Was ist das Gegenteil von «sympathisch»?",
+  "hint_fa": "با un-",
+  "answer": "unsympathisch",
+  "topics": [
+   "un",
+   "wortschatz"
+  ]
+ },
+ {
+  "n": 20,
+  "type": "short",
+  "question": "Was ist das Gegenteil von «faul»? (nicht mit un-!)",
+  "hint_fa": "ضد جدا دارد",
+  "answer": "fleißig",
+  "topics": [
+   "un",
+   "wortschatz"
+  ]
+ }
+]

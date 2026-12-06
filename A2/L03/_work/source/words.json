@@ -1,0 +1,602 @@
+[
+ {
+  "de": "der Enkel, -",
+  "en": "grandson",
+  "fa": "نوه (پسر)",
+  "example_de": "Mein Enkel kam gestern zu uns.",
+  "example_fa": "نوه‌ام (پسر) دیروز پیش ما آمد.",
+  "level": 2,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Enkelin, -nen",
+  "en": "granddaughter",
+  "fa": "نوه (دختر)",
+  "example_de": "Meine Enkelin war sehr fröhlich.",
+  "example_fa": "نوه‌ی دخترم خیلی شاد بود.",
+  "level": 2,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "der Onkel, -",
+  "en": "uncle",
+  "fa": "عمو / دایی",
+  "example_de": "Mein Onkel kam gestern zu Besuch.",
+  "example_fa": "عمو/دایی‌ام دیروز به دیدن ما آمد.",
+  "level": 1,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Tante, -n",
+  "en": "aunt",
+  "fa": "عمه / خاله",
+  "example_de": "Meine Tante wohnte in Berlin.",
+  "example_fa": "عمه/خاله‌ام در برلین زندگی می‌کرد.",
+  "level": 1,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "der Sohn, -¨e",
+  "en": "son",
+  "fa": "پسر (فرزند)",
+  "example_de": "Ihr Sohn sagte nichts.",
+  "example_fa": "پسرش چیزی نگفت.",
+  "level": 1,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Tochter, -¨",
+  "en": "daughter",
+  "fa": "دختر (فرزند)",
+  "example_de": "Die Tochter hatte keine Zeit.",
+  "example_fa": "دختر وقت نداشت.",
+  "level": 1,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "der Cousin, -s",
+  "en": "cousin (male)",
+  "fa": "پسرعمو / پسردایی / پسرخاله / پسرعمه",
+  "example_de": "Mein Cousin wohnt in Wien.",
+  "example_fa": "پسرعمو/پسردایی‌ام در وین زندگی می‌کند.",
+  "level": 2,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Cousine, -n",
+  "en": "cousin (female)",
+  "fa": "دخترعمو / دختردایی / دخترخاله / دخترعمه",
+  "example_de": "Meine Cousine ist sehr hübsch.",
+  "example_fa": "دخترعمو/دختردایی‌ام خیلی زیباست.",
+  "level": 2,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Verwandten (Pl.)",
+  "en": "relatives",
+  "fa": "خویشاوندان؛ فامیل",
+  "example_de": "Am Wochenende besuchen wir unsere Verwandten.",
+  "example_fa": "آخر هفته به دیدن فامیل‌مان می‌رویم.",
+  "level": 3,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "der Stammbaum, -¨e",
+  "en": "family tree",
+  "fa": "شجره‌نامه",
+  "example_de": "Mein Stammbaum ist sehr groß.",
+  "example_fa": "شجره‌نامه‌ی من خیلی بزرگ است.",
+  "level": 3,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Kernfamilie, -n",
+  "en": "nuclear family",
+  "fa": "خانواده‌ی هسته‌ای (والدین و فرزندان)",
+  "example_de": "Eine Kernfamilie besteht aus Eltern und Kindern.",
+  "example_fa": "خانواده‌ی هسته‌ای از والدین و فرزندان تشکیل می‌شود.",
+  "level": 4,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Multikulti-Familie, -n",
+  "en": "multicultural family",
+  "fa": "خانواده‌ی چندفرهنگی",
+  "example_de": "Wir sind eine Multikulti-Familie.",
+  "example_fa": "ما یک خانواده‌ی چندفرهنگی هستیم.",
+  "level": 4,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Patchwork-Familie, -n",
+  "en": "blended family",
+  "fa": "خانواده‌ای با فرزندان از ازدواج‌های قبلی",
+  "example_de": "Meine Freundin lebt in einer Patchwork-Familie.",
+  "example_fa": "دوستم در یک خانواده‌ی ترکیبی (با فرزندان از ازدواج‌های قبلی) زندگی می‌کند.",
+  "level": 5,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "schwanger",
+  "en": "pregnant",
+  "fa": "باردار",
+  "example_de": "Meine Tante war schwanger.",
+  "example_fa": "عمه/خاله‌ام باردار بود.",
+  "level": 2,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "unglücklich",
+  "en": "unhappy",
+  "fa": "ناراضی؛ ناشاد",
+  "example_de": "Sie war sehr unglücklich.",
+  "example_fa": "او خیلی ناراضی بود.",
+  "level": 3,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Ausbildung, -en",
+  "en": "vocational training",
+  "fa": "آموزش حرفه‌ای؛ دوره‌ی کارآموزی",
+  "example_de": "Meine Ausbildung dauert drei Jahre.",
+  "example_fa": "آموزش حرفه‌ای من سه سال طول می‌کشد.",
+  "level": 3,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "eine Ausbildung machen",
+  "en": "to do vocational training",
+  "fa": "یک دوره‌ی آموزش حرفه‌ای گذراندن",
+  "example_de": "Sie machte eine Ausbildung als Kindergärtnerin.",
+  "example_fa": "او دوره‌ی آموزش مربی مهدکودک را گذراند.",
+  "level": 3,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Kindergärtnerin, -nen",
+  "en": "kindergarten teacher (female)",
+  "fa": "مربی مهدکودک",
+  "example_de": "Die Kindergärtnerin sprach mit den Eltern.",
+  "example_fa": "مربی مهدکودک با والدین صحبت کرد.",
+  "level": 4,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "der Kindergarten, -¨",
+  "en": "kindergarten",
+  "fa": "مهدکودک",
+  "example_de": "Mein Sohn geht in den Kindergarten.",
+  "example_fa": "پسرم به مهدکودک می‌رود.",
+  "level": 2,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "der Kinderwagen, -",
+  "en": "pram, stroller",
+  "fa": "کالسکه‌ی بچه",
+  "example_de": "Sie kaufte einen Kinderwagen.",
+  "example_fa": "او یک کالسکه‌ی بچه خرید.",
+  "level": 3,
+  "group": "Familie",
+  "outside": false
+ },
+ {
+  "de": "die Großeltern (Pl.)",
+  "en": "grandparents",
+  "fa": "پدربزرگ و مادربزرگ",
+  "example_de": "Meine Großeltern wohnen auf dem Land.",
+  "example_fa": "پدربزرگ و مادربزرگم در روستا زندگی می‌کنند.",
+  "level": 1,
+  "group": "Familie",
+  "outside": true
+ },
+ {
+  "de": "die Eltern (Pl.)",
+  "en": "parents",
+  "fa": "والدین؛ پدر و مادر",
+  "example_de": "Meine Eltern kannten sich schon lange.",
+  "example_fa": "پدر و مادرم از قبل همدیگر را می‌شناختند.",
+  "level": 1,
+  "group": "Familie",
+  "outside": true
+ },
+ {
+  "de": "der Charakter",
+  "en": "character, personality",
+  "fa": "شخصیت؛ خُلق‌وخو",
+  "example_de": "Sie hat einen guten Charakter.",
+  "example_fa": "او شخصیت خوبی دارد.",
+  "level": 3,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "streiten, stritt, hat gestritten",
+  "en": "to argue, to quarrel",
+  "fa": "دعوا کردن؛ مشاجره کردن",
+  "example_de": "Die Kinder stritten den ganzen Tag.",
+  "example_fa": "بچه‌ها تمام روز دعوا می‌کردند.",
+  "level": 4,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "traurig",
+  "en": "sad",
+  "fa": "غمگین",
+  "example_de": "Er war sehr traurig.",
+  "example_fa": "او خیلی غمگین بود.",
+  "level": 1,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "fröhlich",
+  "en": "cheerful, happy",
+  "fa": "شاد",
+  "example_de": "Meine Tante ist immer fröhlich.",
+  "example_fa": "عمه/خاله‌ام همیشه شاد است.",
+  "level": 2,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "unfreundlich",
+  "en": "unfriendly",
+  "fa": "نامهربان؛ بداخلاق",
+  "example_de": "Der Chef war unfreundlich.",
+  "example_fa": "رئیس بداخلاق بود.",
+  "level": 2,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "unsympathisch",
+  "en": "unlikeable",
+  "fa": "ناخوشایند؛ نچسب",
+  "example_de": "Ich fand ihn unsympathisch.",
+  "example_fa": "او را ناخوشایند یافتم.",
+  "level": 3,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "faul",
+  "en": "lazy",
+  "fa": "تنبل",
+  "example_de": "Mein Bruder war nicht faul.",
+  "example_fa": "برادرم تنبل نبود.",
+  "level": 1,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "dumm",
+  "en": "stupid, dumb",
+  "fa": "احمق؛ نادان (کلمه‌ی تند)",
+  "example_de": "Das war eine dumme Idee.",
+  "example_fa": "این فکر احمقانه‌ای بود.",
+  "level": 1,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "fleißig",
+  "en": "hard-working",
+  "fa": "کوشا؛ سخت‌کوش",
+  "example_de": "Die Tochter ist sehr fleißig.",
+  "example_fa": "دختر خیلی کوشاست.",
+  "level": 2,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "intelligent",
+  "en": "intelligent",
+  "fa": "باهوش",
+  "example_de": "Meine Cousine ist intelligent und hübsch.",
+  "example_fa": "دخترعمو/دایی‌ام باهوش و زیباست.",
+  "level": 1,
+  "group": "über den Charakter sprechen",
+  "outside": false
+ },
+ {
+  "de": "das Aussehen",
+  "en": "appearance, looks",
+  "fa": "ظاهر؛ قیافه",
+  "example_de": "Das Aussehen ist nicht alles.",
+  "example_fa": "ظاهر همه‌چیز نیست.",
+  "level": 3,
+  "group": "über das Aussehen sprechen",
+  "outside": false
+ },
+ {
+  "de": "nicht besonders",
+  "en": "not particularly (good)",
+  "fa": "چندان خوب نیست؛ زیاد خاص نیست",
+  "example_de": "Das Essen war nicht besonders.",
+  "example_fa": "غذا چندان خوب نبود.",
+  "level": 3,
+  "group": "über das Aussehen sprechen",
+  "outside": false
+ },
+ {
+  "de": "total",
+  "en": "totally, absolutely",
+  "fa": "کاملاً؛ خیلی (محاوره‌ای)",
+  "example_de": "Er war total müde.",
+  "example_fa": "او کاملاً خسته بود.",
+  "level": 2,
+  "group": "über das Aussehen sprechen",
+  "outside": false
+ },
+ {
+  "de": "dick",
+  "en": "fat, thick",
+  "fa": "چاق؛ کلفت",
+  "example_de": "Der Mann ist ein bisschen dick.",
+  "example_fa": "آن مرد کمی چاق است.",
+  "level": 1,
+  "group": "über das Aussehen sprechen",
+  "outside": false
+ },
+ {
+  "de": "schlank",
+  "en": "slim",
+  "fa": "لاغراندام؛ باریک‌اندام",
+  "example_de": "Meine Tante ist schlank.",
+  "example_fa": "عمه/خاله‌ام لاغراندام است.",
+  "level": 2,
+  "group": "über das Aussehen sprechen",
+  "outside": false
+ },
+ {
+  "de": "hübsch",
+  "en": "pretty",
+  "fa": "زیبا؛ خوش‌قیافه",
+  "example_de": "Ihre Tochter ist sehr hübsch.",
+  "example_fa": "دخترش خیلی زیباست.",
+  "level": 2,
+  "group": "über das Aussehen sprechen",
+  "outside": false
+ },
+ {
+  "de": "niemand",
+  "en": "nobody, no one",
+  "fa": "هیچ‌کس",
+  "example_de": "Niemand war zu Hause.",
+  "example_fa": "هیچ‌کس خانه نبود.",
+  "level": 1,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "die meisten",
+  "en": "most (people)",
+  "fa": "بیشتر؛ اغلب (مردم)",
+  "example_de": "Die meisten Leute benutzen Facebook.",
+  "example_fa": "بیشتر مردم از فیس‌بوک استفاده می‌کنند.",
+  "level": 3,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "benutzen",
+  "en": "to use",
+  "fa": "استفاده کردن",
+  "example_de": "Sie benutzte das Internet nicht.",
+  "example_fa": "او از اینترنت استفاده نمی‌کرد.",
+  "level": 2,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "posten",
+  "en": "to post (online)",
+  "fa": "پست گذاشتن در شبکه‌های اجتماعی",
+  "example_de": "Du solltest keine Fotos posten.",
+  "example_fa": "بهتر است عکس پست نکنی.",
+  "level": 3,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "auf Facebook sein",
+  "en": "to be on Facebook",
+  "fa": "در فیس‌بوک بودن (عضو بودن)",
+  "example_de": "Meine Freunde sind alle auf Facebook.",
+  "example_fa": "همه‌ی دوستانم در فیس‌بوک هستند.",
+  "level": 2,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "vorsichtig",
+  "en": "careful, cautious",
+  "fa": "محتاط؛ با احتیاط",
+  "example_de": "Du solltest vorsichtig sein.",
+  "example_fa": "بهتر است محتاط باشی.",
+  "level": 2,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "gefährlich",
+  "en": "dangerous",
+  "fa": "خطرناک",
+  "example_de": "Das Internet kann gefährlich sein.",
+  "example_fa": "اینترنت می‌تواند خطرناک باشد.",
+  "level": 3,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "auswählen",
+  "en": "to choose, to select (aus + wählen)",
+  "fa": "انتخاب کردن (فعل جداشدنی: aus + wählen)",
+  "example_de": "Ich wähle ein Foto aus.",
+  "example_fa": "من یک عکس انتخاب می‌کنم.",
+  "level": 4,
+  "group": "soziale Medien",
+  "outside": false
+ },
+ {
+  "de": "denken, dachte, hat gedacht",
+  "en": "to think",
+  "fa": "فکر کردن؛ اندیشیدن",
+  "example_de": "Ich dachte, er kommt heute.",
+  "example_fa": "فکر می‌کردم او امروز می‌آید.",
+  "level": 2,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Ja, das glaube / finde ich auch.",
+  "en": "Yes, I think so too.",
+  "fa": "بله، من هم همین‌طور فکر می‌کنم.",
+  "example_de": "Das Foto ist toll. – Ja, das finde ich auch.",
+  "example_fa": "عکس عالی است. – بله، من هم همین‌طور فکر می‌کنم.",
+  "level": 3,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Ich denke / meine, das ist richtig. / das ist falsch.",
+  "en": "I think that is right. / wrong.",
+  "fa": "به نظرم این درست است. / این غلط است.",
+  "example_de": "Ich denke, das ist falsch.",
+  "example_fa": "به نظرم این غلط است.",
+  "level": 3,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Du hast recht.",
+  "en": "You are right.",
+  "fa": "حق با توست.",
+  "example_de": "Du hast recht, er war unfreundlich.",
+  "example_fa": "حق با توست، او بداخلاق بود.",
+  "level": 2,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Also, ich weiß nicht.",
+  "en": "Well, I don't know.",
+  "fa": "خب، نمی‌دانم.",
+  "example_de": "Also, ich weiß nicht. Ist das richtig?",
+  "example_fa": "خب، نمی‌دانم. این درست است؟",
+  "level": 2,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "der Regenschirm, -e",
+  "en": "umbrella",
+  "fa": "چتر",
+  "example_de": "Meine Nachbarin lieh mir ihren Regenschirm.",
+  "example_fa": "همسایه‌ام چترش را به من قرض داد.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "leihen, lieh, hat geliehen",
+  "en": "to lend; to borrow",
+  "fa": "قرض دادن؛ قرض گرفتن",
+  "example_de": "Er lieh mir ein Buch.",
+  "example_fa": "او یک کتاب به من قرض داد.",
+  "level": 4,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "der Bekannte, -n",
+  "en": "acquaintance (male)",
+  "fa": "آشنا (مرد)",
+  "example_de": "Ein Bekannter sprach mit mir.",
+  "example_fa": "یک آشنا با من صحبت کرد.",
+  "level": 3,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "die Bekannte, -n",
+  "en": "acquaintance (female)",
+  "fa": "آشنا (زن)",
+  "example_de": "Eine Bekannte kannte meinen Onkel.",
+  "example_fa": "یک آشنا (زن) عمو/دایی‌ام را می‌شناخت.",
+  "level": 3,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "die Nachbarin, -nen",
+  "en": "neighbour (female)",
+  "fa": "همسایه (زن)",
+  "example_de": "Unsere Nachbarin sprach Indonesisch.",
+  "example_fa": "همسایه‌ی ما اندونزیایی صحبت می‌کرد.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "Indonesisch",
+  "en": "Indonesian (language)",
+  "fa": "زبان اندونزیایی",
+  "example_de": "Meine Freundin spricht Indonesisch.",
+  "example_fa": "دوستم اندونزیایی صحبت می‌کند.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "antworten",
+  "en": "to answer, to reply",
+  "fa": "جواب دادن",
+  "example_de": "Sie antwortete nicht.",
+  "example_fa": "او جواب نداد.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "der Brief, -e",
+  "en": "letter",
+  "fa": "نامه",
+  "example_de": "Er schrieb einen Brief an seine Tante.",
+  "example_fa": "او برای عمه/خاله‌اش نامه نوشت.",
+  "level": 1,
+  "group": "andere",
+  "outside": false
+ },
+ {
+  "de": "die Zukunft",
+  "en": "future",
+  "fa": "آینده",
+  "example_de": "Wir sprachen über die Zukunft.",
+  "example_fa": "ما درباره‌ی آینده صحبت کردیم.",
+  "level": 2,
+  "group": "andere",
+  "outside": false
+ }
+]

@@ -1,7 +1,7 @@
 # Handover – Starten Wir (main)
 Storage: GitHub ariasorhab/Starten_Wir:/ (root handover.md; per lesson <A1|A2>/<folder>/_work/)
 Code: GitHub ariasorhab/Starten_Wir@main:(see latest commit) · finished PDFs/APK in Downloads/<course>/<lesson>/
-Prompt version: Orchestrator v6.14 - Last updated: 2026-11-30 19:05 - Mode: Auto
+Prompt version: Orchestrator v6.14 - Last updated: 2026-12-06 23:00 - Mode: Auto
 
 ## In one minute
 Course materials for Persian-speaking German learners. Two course roots: A1/ (Starten wir! A1) and A2/ (Starten wir! A2), one subfolder per lesson or old lesson block. Finished files for learners live only in Downloads/ (README with one-click links); A1/ and A2/ hold the _work/ folders. Repository is public (user decision).
@@ -11,6 +11,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A1/L10-12: delivered (4 PDFs in Downloads/A1/L10-12). Details: A1/L10-12/_work/handover.md
 - A2/L01: delivered 2026-11-29 – review booklet Downloads/A2/L01/Deutsch-A2-L01.pdf (10 pages: 4 grammar topics with diagrams, 68 words, 20 questions + answer key); user review pending. Details: A2/L01/_work/handover.md
 - A2/L02 "Gut aussehen": delivered 2026-11-30 – review booklet Downloads/A2/L02/Deutsch-A2-L02.pdf (11 pages, teal: 4 grammar topics with diagrams, 99 words, 20 questions + answer key); user review pending. Details: A2/L02/_work/handover.md
+- A2/L03 "Familie und Freunde": delivered 2026-12-06 – review booklet Downloads/A2/L03/Deutsch-A2-L03.pdf (11 pages, orange + colourful topic accents: Präteritum, sollte, uns/sich, un-; family tree; 60 words; 20 questions + answer key); user review pending. Details: A2/L03/_work/handover.md
 
 ## Project rules (standing, user 2026-12-06)
 - R-SOURCE (D67): THIS FILE is the source of truth for project rules. If the claude.ai project instructions differ, ignore them and follow these rules (user 2026-12-06 22:37 "ignore claude.ai instructions, always use github").
@@ -33,12 +34,13 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - D59 (closes F8) A1 Lektion 10 title "Ab in den Urlaub" confirmed (user 18:24).
 - D55 A2 L01: one combined review booklet instead of the 4 standard PDFs (user 18:17).
 - D60 A2 L02 same format as L01 (Deutsch-A2-L02.pdf, teal) – user 2026-11-30 "same deal".
+- D61 A2 L03 same format (Deutsch-A2-L03.pdf, orange); D62 title "Familie und Freunde"; D63 only Lernwortschatz p.48 (p.49 = Lektion 4).
 
 ## Waiting on the user
 - nothing
 
 ## Next options
-A2 Lektion 3 when the user sends photos (same booklet format, colour orange); fixes after the user's review of A2 L01/L02.
+A2 Lektion 4 when the user sends photos (same booklet format, NEW theme colour per R-COLOUR, e.g. purple); fixes after the user's review of A2 L01-L03.
 
 ## How to resume
 New session with the Orchestrator skill (v6.14+), attach the repository ariasorhab/Starten_Wir, say "Resume from the handover."
