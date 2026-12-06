@@ -12,6 +12,10 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A2/L01: delivered 2026-11-29 – review booklet Downloads/A2/L01/Deutsch-A2-L01.pdf (10 pages: 4 grammar topics with diagrams, 68 words, 20 questions + answer key); user review pending. Details: A2/L01/_work/handover.md
 - A2/L02 "Gut aussehen": delivered 2026-11-30 – review booklet Downloads/A2/L02/Deutsch-A2-L02.pdf (11 pages, teal: 4 grammar topics with diagrams, 99 words, 20 questions + answer key); user review pending. Details: A2/L02/_work/handover.md
 
+## Project rules (standing, user 2026-12-06)
+- R-COLOUR (D65): every lesson has its own theme colour, different from all previous lessons (replaces the old "blue, teal, orange repeat" rule). Used so far: A1 L07-09 blue, A1 L10-12 teal, A2 L01 blue, A2 L02 teal, A2 L03 orange. Next lessons pick a new colour (e.g. purple, green, rose, indigo, amber …) and record it here.
+- R-VISUAL (D66): always use diagrams, charts and any other shapes or objects that make the material simpler to learn; the theme colour leads, but pages stay colourful (own accent colour per grammar topic).
+
 ## Active decisions (2026-11-29)
 - D49 Repository is the base of operation; stays PUBLIC.
 - D52 PDFs/APK committed to the repository (no Releases); D57 location: Downloads/<course>/<lesson>/.
