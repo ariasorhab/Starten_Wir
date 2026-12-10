@@ -9,9 +9,9 @@ Content: cover + lesson map; Wechselpräpositionen (cube pictograms, Wo?/Wohin? 
 v1 (2026-12-10, 16 pages, built without photos) is replaced; it remains in git history (commit 9bfe317). v1 sources stay in source/ for reference; v2 sources in source/v2/.
 
 ## Where we are
-Delivered, user review pending.
+Delivered; flags F1–F4 confirmed (keep as is). Waiting only for the user's overall approval of the booklet.
 
-## Flags for the user (T2)
+## Flags (T2) – all confirmed by the user 2026-12-11 (D70: keep as is)
 - F1 Vocabulary and answer tables use 9–11 pt text (smaller than the 11.5 pt body) to keep the booklet at 20 pages.
 - F2 8 extra room words (e.g. das Bild, die Lampe) tagged «خارج از درس» on page 4.
 - F3 verstecken shown with Dativ ("im Küchenschrank verstecken") – normal usage.
