@@ -7,3 +7,4 @@ Use plum as the new lesson colour. Keep the established Persian-first, A4 combin
 - D69 v2 uses the approved L03 pipeline (Playwright + embedded Vazirmatn, data in JSON, acceptance check script).
 - T2 flags F1–F4 open for the user: see handover.md.
 - D70 (user 2026-12-11 00:53 "1a 2a 3a"): F1 keep smaller text on vocabulary/answer pages (20 pages); F2 keep the 8 «خارج از درس» room words; F3/F4 invented town names (Lindental) fine. All T2 flags confirmed → T2 Accepted.
+- D71 (user 2026-12-11 00:53 "Approved"): A2 L04 v2 booklet APPROVED – lesson closed.

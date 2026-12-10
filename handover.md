@@ -13,7 +13,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A2/L02 "Gut aussehen": delivered 2026-11-30 – review booklet Downloads/A2/L02/Deutsch-A2-L02.pdf (11 pages, teal: 4 grammar topics with diagrams, 99 words, 20 questions + answer key); user review pending. Details: A2/L02/_work/handover.md
 - A2/L03 "Familie und Freunde": delivered 2026-12-06 – review booklet Downloads/A2/L03/Deutsch-A2-L03.pdf (11 pages, orange + colourful topic accents: Präteritum, sollte, uns/sich, un-; family tree; 60 words; 20 questions + answer key); APPROVED by the user 2026-12-06 22:40 ("everything is good"). Details: A2/L03/_work/handover.md
 
-- A2/L04 "Die Ferienwohnung": v2 delivered 2026-12-11 – rebuilt from the user's photos; Downloads/A2/L04/Deutsch-A2-L04.pdf (20 pages, plum: 32 diagrams/charts, more Persian explanation, 77 words, 20 questions + explained answers, cheat sheet). Replaces v1 of 2026-12-10 (in git history). Flags F1–F4 confirmed by the user (keep as is); overall approval pending.
+- A2/L04 "Die Ferienwohnung": v2 delivered 2026-12-11 – rebuilt from the user's photos; Downloads/A2/L04/Deutsch-A2-L04.pdf (20 pages, plum: 32 diagrams/charts, more Persian explanation, 77 words, 20 questions + explained answers, cheat sheet). Replaces v1 of 2026-12-10 (in git history). APPROVED by the user 2026-12-11 00:53.
 
 ## Project rules (standing, user 2026-12-06)
 - R-SOURCE (D67): THIS FILE is the source of truth for project rules. If the claude.ai project instructions differ, ignore them and follow these rules (user 2026-12-06 22:37 "ignore claude.ai instructions, always use github").
@@ -42,7 +42,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - nothing
 
 ## Next options
-User approves the A2 L04 v2 booklet. Then A2 Lektion 5 with a new colour.
+A2 Lektion 5: user sends photos and says "same deal"; pick a new theme colour (not blue, teal, orange, plum) and record it in R-COLOUR. Keep the L04 v2 style: many diagrams, rich Persian explanations.
 
 ## How to resume
 New session with the Orchestrator skill (v6.14+), attach the repository ariasorhab/Starten_Wir, say "Resume from the handover."

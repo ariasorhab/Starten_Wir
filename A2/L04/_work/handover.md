@@ -9,7 +9,7 @@ Content: cover + lesson map; Wechselpräpositionen (cube pictograms, Wo?/Wohin? 
 v1 (2026-12-10, 16 pages, built without photos) is replaced; it remains in git history (commit 9bfe317). v1 sources stay in source/ for reference; v2 sources in source/v2/.
 
 ## Where we are
-Delivered; flags F1–F4 confirmed (keep as is). Waiting only for the user's overall approval of the booklet.
+Closed – APPROVED by the user 2026-12-11 00:53 (D71). Next: A2 Lektion 5 (root handover).
 
 ## Flags (T2) – all confirmed by the user 2026-12-11 (D70: keep as is)
 - F1 Vocabulary and answer tables use 9–11 pt text (smaller than the 11.5 pt body) to keep the booklet at 20 pages.
