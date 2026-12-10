@@ -40,5 +40,11 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 |---|---|---|---|---|
 | Deutsch-A2-L03.pdf | Review booklet "Familie und Freunde": 4 grammar topics with diagrams (Präteritum, sollte, uns/sich, un-), family tree, 60 words, 20 questions + answers – جزوه‌ی مروری: گرامر، لغات، ۲۰ سؤال و پاسخ‌نامه | 11 | 0.5 MB | [⬇ Download](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L03/Deutsch-A2-L03.pdf) |
 
+### Lektion 4 · [folder](A2/L04)
+
+| File | Contents | Pages | Download |
+|---|---|---:|---|
+| Deutsch-A2-L04.pdf | Die Ferienwohnung · مرور تصویری، واژگان سه‌زبانه و ۲۰ تمرین با پاسخ تشریحی | 16 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L04/Deutsch-A2-L04.pdf) |
+
 ---Android app: after downloading the APK, allow "install from unknown sources" on your phone.
 اپ اندروید: پس از دانلود فایل APK، نصب از «منابع ناشناس» را در گوشی فعال کنید.

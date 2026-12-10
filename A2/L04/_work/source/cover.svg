@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 330" aria-label="Illustration einer Ferienwohnung">
+  <path fill="#61325c" d="M475 0h215v330H222c0-117 66-212 153-228 54-10 100-40 100-102z"/>
+  <path fill="#764467" d="M550 8a98 98 0 1 0 0 196 98 98 0 0 0 0-196z"/>
+  <circle cx="556" cy="91" r="60" fill="#f0b985"/>
+  <path fill="#e39f79" d="m500 122 32-34 24 20 28-37 30 48a60 60 0 0 1-114 3z"/>
+  <path fill="#321a34" d="M0 289c130-41 208-68 348-58 151 11 223 23 342-5v104H0z"/>
+  <path fill="#8d5276" d="m230 287 84-61 147 14 229 49v41H100z"/>
+  <path fill="#a96e8d" d="m163 330 112-109m19 109 39-103m96 103-42-103m174 103-109-102" stroke="#8c4e73" stroke-width="2"/>
+  <path fill="#ecbfab" d="M237 93h245v137H237z"/>
+  <path fill="#f5d2bb" d="m237 93-51 28v135l51-26z"/>
+  <path fill="#c77991" d="M482 93l48 30v133l-48-26z"/>
+  <path fill="#fae2c8" d="M247 96h227v13H247z"/>
+  <path fill="#77375f" d="M290 145h62v53h-62zm82 0h63v83h-63z"/>
+  <path fill="#456e67" d="M296 151h50v41h-50zm82 0h51v77h-51z"/>
+  <path fill="#96b8a1" d="m296 178 19-15 15 12 16-11v28h-50zm82 24 24-28 27 15v39h-51z"/>
+  <path stroke="#f8dcc4" stroke-width="3" d="M321 151v41m-25-19h50m57-22v77m-25-37h51"/>
+  <path fill="#9d5077" d="m181 121 51-40h255l51 40H181z"/>
+  <path fill="#ce8fa5" d="M181 121h357v8H181z"/>
+  <path fill="#65465e" d="M181 253h350l58 36H126z"/>
+  <path fill="#efd8b8" d="m182 253 54-28h245l51 28z"/>
+  <path fill="#dba87e" d="M181 253h351v7H181z"/>
+  <path fill="#d7a595" d="M280 264h136l25 15H252z"/>
+  <path fill="#f2c187" d="M311 247h81v7h-81z"/>
+  <path stroke="#f2c187" stroke-width="3" d="m318 253-4 16m72-16 5 16"/>
+  <path fill="#f2dbb3" d="M338 241h11v7h-11z"/>
+  <path stroke="#cc9b7c" stroke-width="2" fill="none" d="M349 242q7 0 2 5h-2"/>
+  <path fill="#7a3d66" d="M240 220q0-7 8-7h60q8 0 8 7v20h-76z"/>
+  <path fill="#a8557b" d="M241 228h74v12h-74z"/>
+  <path fill="#c57e94" d="M239 225q-9 1-9 12v7h96v-7q0-11-10-12v12h-77z"/>
+  <path fill="#fbe4be" d="m252 218 16-4 4 13-17 4z"/>
+  <path fill="#697f63" d="m453 226 5 15h20l4-15z"/>
+  <path fill="#edf0bc" d="M468 227c-13-8-20-19-17-26 8 0 16 6 18 23-1-23 5-32 15-39 11 13 0 30-14 43 9-12 20-11 24-6-4 5-12 7-26 5z"/>
+  <path fill="#4b2047" d="M594 273h29l-6 23h-16z"/>
+  <path fill="#98b18f" d="M610 276c-6-20-29-24-32-46 14-4 29 16 32 42-1-32 2-50 17-60 10 15 5 37-16 61 16-22 30-23 37-16-7 11-16 15-38 19z"/>
+  <path fill="#f6c79a" d="M137 226h31l-5 21h-21z"/>
+  <path fill="#b6c397" d="M153 227c-16-13-24-22-22-30 11 3 21 12 23 27-1-19 6-32 14-35 6 13 0 28-14 38z"/>
+  <path fill="#f2b3c7" d="M115 288h43v3h-43zm425 18h32v2h-32zm-381 13h45v2h-45z"/>
+</svg>

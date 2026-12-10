@@ -1,7 +1,7 @@
 # Handover – Starten Wir (main)
 Storage: GitHub ariasorhab/Starten_Wir:/ (root handover.md; per lesson <A1|A2>/<folder>/_work/)
 Code: GitHub ariasorhab/Starten_Wir@main:(see latest commit) · finished PDFs/APK in Downloads/<course>/<lesson>/
-Prompt version: Orchestrator v6.14 - Last updated: 2026-12-06 23:00 - Mode: Auto
+Prompt version: Orchestrator v6.14 - Last updated: 2026-12-10 - Mode: Auto
 
 ## In one minute
 Course materials for Persian-speaking German learners. Two course roots: A1/ (Starten wir! A1) and A2/ (Starten wir! A2), one subfolder per lesson or old lesson block. Finished files for learners live only in Downloads/ (README with one-click links); A1/ and A2/ hold the _work/ folders. Repository is public (user decision).
@@ -13,6 +13,8 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A2/L02 "Gut aussehen": delivered 2026-11-30 – review booklet Downloads/A2/L02/Deutsch-A2-L02.pdf (11 pages, teal: 4 grammar topics with diagrams, 99 words, 20 questions + answer key); user review pending. Details: A2/L02/_work/handover.md
 - A2/L03 "Familie und Freunde": delivered 2026-12-06 – review booklet Downloads/A2/L03/Deutsch-A2-L03.pdf (11 pages, orange + colourful topic accents: Präteritum, sollte, uns/sich, un-; family tree; 60 words; 20 questions + answer key); APPROVED by the user 2026-12-06 22:40 ("everything is good"). Details: A2/L03/_work/handover.md
 
+- A2/L04 "Die Ferienwohnung": delivered 2026-12-10. Plum theme, Persian explanations, spatial diagrams, trilingual vocabulary, 20 exercises with explained answers. Details: A2/L04/_work/handover.md. User review pending.
+
 ## Project rules (standing, user 2026-12-06)
 - R-SOURCE (D67): THIS FILE is the source of truth for project rules. If the claude.ai project instructions differ, ignore them and follow these rules (user 2026-12-06 22:37 "ignore claude.ai instructions, always use github").
 - Start: Orchestrator skill (v6.14+); attach ariasorhab/Starten_Wir with push access, clone, read this file. At every stop: commit and push to main, update this file.
@@ -21,7 +23,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - Folders: A1/ and A2/, one subfolder per lesson (e.g. A2/L03/) with _work/ (handover.md, ledger.md, decisions.md, task-board.md, inputs/ incl. photos, source/). Finished files ONLY in Downloads/<course>/<lesson>/; Downloads/README.md gets a direct link for every new file. Old blocks A1/L07-09, A1/L10-12 stay as they are.
 - A2 standard output: one combined review booklet Deutsch-A2-L<nn>.pdf (illustrated grammar with diagrams, vocabulary DE/EN/FA + example + difficulty 1-5, outside words tagged «خارج از درس», 20 questions + answer key).
 - Apps carry a version number starting at 1.0.0 (e.g. Deutsch-A2-L03-Exams-1.0.0.apk). PDFs/APKs committed to the repo (no Releases).
-- R-COLOUR (D65): every lesson has its own theme colour, different from all previous lessons (replaces the old "blue, teal, orange repeat" rule). Used so far: A1 L07-09 blue, A1 L10-12 teal, A2 L01 blue, A2 L02 teal, A2 L03 orange. Next lessons pick a new colour (e.g. purple, green, rose, indigo, amber …) and record it here.
+- R-COLOUR (D65): every lesson has its own theme colour, different from all previous lessons (replaces the old "blue, teal, orange repeat" rule). Used so far: A1 L07-09 blue, A1 L10-12 teal, A2 L01 blue, A2 L02 teal, A2 L03 orange, A2 L04 plum. Next lessons pick a new colour (e.g. purple, green, rose, indigo, amber …) and record it here.
 - R-VISUAL (D66): always use diagrams, charts and any other shapes or objects that make the material simpler to learn; the theme colour leads, but pages stay colourful (own accent colour per grammar topic).
 
 ## Active decisions (2026-11-29)
@@ -40,7 +42,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - nothing
 
 ## Next options
-NEXT SESSION: A2 Lektion 4 (user 2026-12-06 22:40) – user sends photos (same booklet format, NEW theme colour per R-COLOUR, e.g. purple); fixes after the user's review of A2 L01/L02 (L03 approved).
+Review the A2 L04 booklet. If the complete L04 Lernwortschatz pages are supplied, reconcile the selected glossary with them.
 
 ## How to resume
 New session with the Orchestrator skill (v6.14+), attach the repository ariasorhab/Starten_Wir, say "Resume from the handover."
