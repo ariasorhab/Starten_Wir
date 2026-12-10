@@ -1,0 +1,270 @@
+[
+ {
+  "n": 1,
+  "type": "gap",
+  "question": "Die Tasse steht ____ Küchenschrank.",
+  "hint_fa": "کجا؟ → Dativ. in + dem = ؟",
+  "answer": "im",
+  "topics": [
+   "wechsel",
+   "wortschatz"
+  ],
+  "expl": "سؤال «Wo?» است، پس Dativ. Küchenschrank مذکر است (dem) و in + dem = im."
+ },
+ {
+  "n": 2,
+  "type": "gap",
+  "question": "Ich stelle die Tasse ____ Küchenschrank.",
+  "hint_fa": "به کجا؟ → Akkusativ",
+  "answer": "in den",
+  "topics": [
+   "wechsel",
+   "verben",
+   "wortschatz"
+  ],
+  "expl": "سؤال «Wohin?» است، پس Akkusativ. مذکر در Akkusativ می‌شود den. اینجا نمی‌شود im نوشت."
+ },
+ {
+  "n": 3,
+  "type": "choose",
+  "question": "Ich lege das iPad auf den Tisch. Welcher Satz passt?",
+  "options": [
+   "Wo? → Dativ",
+   "Wohin? → Akkusativ"
+  ],
+  "hint_fa": "legen = کار و حرکت",
+  "answer": "Wohin? → Akkusativ",
+  "topics": [
+   "wechsel",
+   "verben",
+   "wortschatz"
+  ],
+  "expl": "legen یعنی کسی چیزی را می‌گذارد (حرکت). پس Wohin؟ و Akkusativ (auf den Tisch)."
+ },
+ {
+  "n": 4,
+  "type": "picture",
+  "ref": "room",
+  "question": "Bild A: Das Bild hängt ____ Sofa.",
+  "hint_fa": "بالا، بدون تماس + ثابت",
+  "answer": "über dem",
+  "topics": [
+   "wechsel",
+   "wortschatz"
+  ],
+  "expl": "بالای مبل و بدون تماس: über. حالت ثابت (Wo?) پس Dativ: das Sofa → dem Sofa."
+ },
+ {
+  "n": 5,
+  "type": "picture",
+  "ref": "room",
+  "question": "Bild A: Der Ball liegt ____ Tisch.",
+  "hint_fa": "زیر + حالت ثابت",
+  "answer": "unter dem",
+  "topics": [
+   "wechsel",
+   "wortschatz"
+  ],
+  "expl": "توپ زیر میز است: unter. حالت ثابت (Wo?) پس Dativ: der Tisch → dem Tisch."
+ },
+ {
+  "n": 6,
+  "type": "gap",
+  "question": "Das Messer ____ neben dem Teller. (liegen / legen)",
+  "hint_fa": "حالت ثابت (Wo?)",
+  "answer": "liegt",
+  "topics": [
+   "verben",
+   "wortschatz"
+  ],
+  "expl": "neben dem Teller (Dativ) یعنی حالت ثابت؛ فعل ثابت liegen است: er/sie/es liegt. legen برای حرکت است."
+ },
+ {
+  "n": 7,
+  "type": "gap",
+  "question": "Ich ____ die Dose auf den Küchenschrank. (stellen / stehen)",
+  "hint_fa": "حرکت + Akkusativ",
+  "answer": "stelle",
+  "topics": [
+   "verben",
+   "wechsel",
+   "wortschatz"
+  ],
+  "expl": "auf den Küchenschrank (Akkusativ) یعنی حرکت؛ پس فعل حرکتی stellen: ich stelle."
+ },
+ {
+  "n": 8,
+  "type": "short",
+  "question": "Schreiben Sie im Perfekt: Wir stellen die Tassen in den Küchenschrank.",
+  "hint_fa": "stellen منظم است",
+  "answer": "Wir haben die Tassen in den Küchenschrank gestellt.",
+  "topics": [
+   "verben",
+   "wechsel",
+   "wortschatz"
+  ],
+  "expl": "فعل‌های Wohin منظم‌اند: stellen → hat gestellt. بقیه‌ی جمله همان می‌ماند (in den = Akkusativ)."
+ },
+ {
+  "n": 9,
+  "type": "gap",
+  "question": "Das Bild hat lange an der Wand ____. (hängen, Perfekt)",
+  "hint_fa": "آویزان بودن = قوی",
+  "answer": "gehangen",
+  "topics": [
+   "verben"
+  ],
+  "expl": "آویزان بودن (Wo?, an der Wand = Dativ) بی‌قاعده است: hing, hat gehangen. gehängt برای آویزان کردن است."
+ },
+ {
+  "n": 10,
+  "type": "choose",
+  "question": "Das Perfekt von «verstecken» (ich) heißt:",
+  "options": [
+   "habe versteckt",
+   "bin versteckt",
+   "habe gesteckt"
+  ],
+  "hint_fa": "فعل منظم با haben",
+  "answer": "habe versteckt",
+  "topics": [
+   "verben",
+   "wortschatz"
+  ],
+  "expl": "verstecken منظم است و با haben می‌آید. پیشوند ver- پیشوند جداناشدنی است، پس ge- اضافه نمی‌شود: hat versteckt."
+ },
+ {
+  "n": 11,
+  "type": "gap",
+  "question": "Kinder, ist das ____ Wagen? (euer)",
+  "hint_fa": "Wagen مذکر، Nominativ",
+  "answer": "euer",
+  "topics": [
+   "possessiv",
+   "wortschatz"
+  ],
+  "expl": "مذکر در Nominativ پایان ندارد: euer Wagen (مثل mein Wagen)."
+ },
+ {
+  "n": 12,
+  "type": "gap",
+  "question": "Ich mag ____ Küche. Sie ist so hell. (euer)",
+  "hint_fa": "Küche مؤنث",
+  "answer": "eure",
+  "topics": [
+   "possessiv",
+   "wortschatz"
+  ],
+  "expl": "مؤنث: پایان -e. euer + e = eure (حرف e قبل از r می‌افتد)."
+ },
+ {
+  "n": 13,
+  "type": "gap",
+  "question": "Wir suchen ____ Wohnungsschlüssel. (unser)",
+  "hint_fa": "مذکر، Akkusativ",
+  "answer": "unseren",
+  "topics": [
+   "possessiv",
+   "wortschatz"
+  ],
+  "expl": "suchen مفعول می‌خواهد (Akkusativ). مذکر در Akkusativ: -en → unseren."
+ },
+ {
+  "n": 14,
+  "type": "choose",
+  "question": "Ihr habt zwei iPads? Ich sehe ____ iPads.",
+  "options": [
+   "euer",
+   "eure",
+   "euren"
+  ],
+  "hint_fa": "جمع",
+  "answer": "eure",
+  "topics": [
+   "possessiv",
+   "wortschatz"
+  ],
+  "expl": "برای جمع، هم در Nominativ هم در Akkusativ پایان -e می‌آید: eure iPads."
+ },
+ {
+  "n": 15,
+  "type": "short",
+  "question": "Bilden Sie einen Satz: Wir / legen / euer Teppich / unter / der Tisch.",
+  "hint_fa": "Wohin? → Akkusativ",
+  "answer": "Wir legen euren Teppich unter den Tisch.",
+  "topics": [
+   "possessiv",
+   "wechsel",
+   "verben",
+   "wortschatz"
+  ],
+  "expl": "legen یعنی حرکت: Akkusativ. مذکر: euren Teppich و unter den Tisch."
+ },
+ {
+  "n": 16,
+  "type": "picture",
+  "ref": "map",
+  "question": "Stadtplan B: Die Bäckerei liegt ____ der Stadt.",
+  "hint_fa": "بالای نقشه = ؟",
+  "answer": "im Norden",
+  "topics": [
+   "orientierung",
+   "wortschatz"
+  ],
+  "expl": "نانوایی بالای نقشه است، یعنی شمال. der Norden مذکر است: in + dem = im Norden."
+ },
+ {
+  "n": 17,
+  "type": "picture",
+  "ref": "map",
+  "question": "Stadtplan B: Die U-Bahn-Station liegt ____.",
+  "hint_fa": "وسط نقشه",
+  "answer": "in der Mitte",
+  "topics": [
+   "orientierung",
+   "wortschatz"
+  ],
+  "expl": "ایستگاه مترو وسط نقشه است. die Mitte مؤنث است؛ حالت ثابت (Dativ): in der Mitte."
+ },
+ {
+  "n": 18,
+  "type": "gap",
+  "question": "Früher ____ das Rathaus im Westen der Stadt. (liegen, Präteritum)",
+  "hint_fa": "lag",
+  "answer": "lag",
+  "topics": [
+   "orientierung",
+   "verben"
+  ],
+  "expl": "liegen بی‌قاعده است: liegen – lag – hat gelegen. گذشته‌ی ساده: das Rathaus lag."
+ },
+ {
+  "n": 19,
+  "type": "choose",
+  "question": "Am Telefon beenden Sie das Gespräch. Was sagen Sie?",
+  "options": [
+   "Auf Wiedersehen.",
+   "Auf Wiederhören.",
+   "Guten Morgen."
+  ],
+  "hint_fa": "تلفن = شنیدن",
+  "answer": "Auf Wiederhören.",
+  "topics": [
+   "kommunikation",
+   "wortschatz"
+  ],
+  "expl": "پای تلفن همدیگر را نمی‌بینیم، فقط می‌شنویم: Auf Wiederhören. Auf Wiedersehen برای دیدار حضوری است."
+ },
+ {
+  "n": 20,
+  "type": "short",
+  "question": "Sie lesen eine Anzeige. Fragen Sie nach dem Preis für die Wohnung.",
+  "hint_fa": "Miete + hoch",
+  "answer": "Wie hoch ist die Miete?",
+  "topics": [
+   "kommunikation",
+   "wortschatz"
+  ],
+  "expl": "برای پرسیدن قیمت اجاره می‌گوییم: Wie hoch ist die Miete?  (Kosten = هزینه‌های اضافی)."
+ }
+]

@@ -44,7 +44,7 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 
 | File | Contents | Pages | Download |
 |---|---|---:|---|
-| Deutsch-A2-L04.pdf | Die Ferienwohnung · مرور تصویری، واژگان سه‌زبانه و ۲۰ تمرین با پاسخ تشریحی | 16 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L04/Deutsch-A2-L04.pdf) |
+| Deutsch-A2-L04.pdf | Die Ferienwohnung · نسخه‌ی ۲ (از روی عکس‌های کتاب): ۳۲ نمودار و شکل، توضیح فارسی بیشتر، ۷۷ واژه‌ی سه‌زبانه، ۲۰ تمرین با پاسخ تشریحی | 20 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L04/Deutsch-A2-L04.pdf) |
 
 ---Android app: after downloading the APK, allow "install from unknown sources" on your phone.
 اپ اندروید: پس از دانلود فایل APK، نصب از «منابع ناشناس» را در گوشی فعال کنید.

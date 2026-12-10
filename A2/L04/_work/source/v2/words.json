@@ -1,0 +1,772 @@
+[
+ {
+  "de": "der Haustausch",
+  "en": "house swap",
+  "fa": "تعویض خانه (با خانواده‌ی دیگر)",
+  "example_de": "Im Urlaub machen wir einen Haustausch.",
+  "example_fa": "در تعطیلات خانه‌مان را با خانواده‌ای دیگر عوض می‌کنیم.",
+  "level": 3,
+  "group": "Haus und Wohnung tauschen",
+  "outside": false
+ },
+ {
+  "de": "tauschen",
+  "en": "to swap",
+  "fa": "عوض کردن؛ تعویض کردن",
+  "example_de": "Wir tauschen unsere Wohnungen für zwei Wochen.",
+  "example_fa": "ما آپارتمان‌هایمان را برای دو هفته عوض می‌کنیم.",
+  "level": 2,
+  "group": "Haus und Wohnung tauschen",
+  "outside": false
+ },
+ {
+  "de": "die Ferien (Pl.)",
+  "en": "holidays",
+  "fa": "تعطیلات",
+  "example_de": "Die Ferien beginnen am Freitag.",
+  "example_fa": "تعطیلات از جمعه شروع می‌شود.",
+  "level": 1,
+  "group": "Haus und Wohnung tauschen",
+  "outside": false
+ },
+ {
+  "de": "das Formular, -e",
+  "en": "form",
+  "fa": "فرم؛ برگه‌ی پرسش‌نامه",
+  "example_de": "Das Formular liegt auf dem Tisch.",
+  "example_fa": "فرم روی میز است.",
+  "level": 2,
+  "group": "Haus und Wohnung tauschen",
+  "outside": false
+ },
+ {
+  "de": "ausfüllen",
+  "en": "to fill out",
+  "fa": "پر کردن (فرم)",
+  "example_de": "Bitte füllen Sie das Formular aus.",
+  "example_fa": "لطفاً فرم را پر کنید.",
+  "level": 2,
+  "group": "Haus und Wohnung tauschen",
+  "outside": false
+ },
+ {
+  "de": "bieten, bot, hat geboten",
+  "en": "to offer",
+  "fa": "پیشنهاد دادن؛ عرضه کردن",
+  "example_de": "Die Familie bietet ein Haus am Meer.",
+  "example_fa": "این خانواده یک خانه کنار دریا پیشنهاد می‌دهد.",
+  "level": 4,
+  "group": "Haus und Wohnung tauschen",
+  "outside": false
+ },
+ {
+  "de": "die Bäckerei, -en",
+  "en": "bakery",
+  "fa": "نانوایی",
+  "example_de": "Die Bäckerei liegt im Norden.",
+  "example_fa": "نانوایی در شمال است.",
+  "level": 1,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "der Gemüsehändler, -",
+  "en": "greengrocer",
+  "fa": "سبزی‌فروش",
+  "example_de": "Der Gemüsehändler hat frische Tomaten.",
+  "example_fa": "سبزی‌فروش گوجه‌فرنگی تازه دارد.",
+  "level": 3,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "direkt",
+  "en": "directly; right",
+  "fa": "مستقیم؛ درست (کنار / جلوی)",
+  "example_de": "Die Station ist direkt neben dem Park.",
+  "example_fa": "ایستگاه درست کنار پارک است.",
+  "level": 2,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "die U-Bahn-Station, -en",
+  "en": "subway station",
+  "fa": "ایستگاه مترو",
+  "example_de": "Die U-Bahn-Station liegt in der Mitte.",
+  "example_fa": "ایستگاه مترو در مرکز است.",
+  "level": 2,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "die S-Bahn-Station, -en",
+  "en": "suburban train station",
+  "fa": "ایستگاه قطار شهری (اس‌بان)",
+  "example_de": "Die S-Bahn-Station ist im Osten.",
+  "example_fa": "ایستگاه اس‌بان در شرق است.",
+  "level": 2,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "liegen, lag, hat gelegen",
+  "en": "to lie; to be located",
+  "fa": "قرار داشتن؛ خوابیده بودن",
+  "example_de": "Das Hotel liegt am Fluss.",
+  "example_fa": "هتل کنار رودخانه قرار دارد.",
+  "level": 2,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "im Süden",
+  "en": "in the south",
+  "fa": "در جنوب",
+  "example_de": "Wir wohnen im Süden von Berlin.",
+  "example_fa": "ما در جنوب برلین زندگی می‌کنیم.",
+  "level": 1,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "im Norden",
+  "en": "in the north",
+  "fa": "در شمال",
+  "example_de": "Im Norden ist es kälter.",
+  "example_fa": "در شمال هوا سردتر است.",
+  "level": 1,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "im Osten",
+  "en": "in the east",
+  "fa": "در شرق",
+  "example_de": "Die Sonne geht im Osten auf.",
+  "example_fa": "خورشید از شرق طلوع می‌کند.",
+  "level": 1,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "im Westen",
+  "en": "in the west",
+  "fa": "در غرب",
+  "example_de": "Im Westen der Stadt gibt es einen Park.",
+  "example_fa": "در غرب شهر یک پارک هست.",
+  "level": 1,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "in der Mitte",
+  "en": "in the middle; centre",
+  "fa": "در مرکز؛ در وسط",
+  "example_de": "In der Mitte des Platzes steht ein Brunnen.",
+  "example_fa": "در وسط میدان یک فواره هست.",
+  "level": 2,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "der Stadtplan, -¨e",
+  "en": "city map",
+  "fa": "نقشه‌ی شهر",
+  "example_de": "Ich suche die Kirche auf dem Stadtplan.",
+  "example_fa": "کلیسا را روی نقشه‌ی شهر پیدا می‌کنم.",
+  "level": 2,
+  "group": "Wo liegt …?",
+  "outside": false
+ },
+ {
+  "de": "verrückt",
+  "en": "crazy",
+  "fa": "دیوانه‌وار؛ خل (منفی)",
+  "example_de": "Eine Reise im Winter? Das ist verrückt!",
+  "example_fa": "سفر در زمستان؟ این دیوانگی است!",
+  "level": 2,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "doof",
+  "en": "silly; stupid",
+  "fa": "احمقانه؛ بی‌مزه (محاوره‌ای)",
+  "example_de": "Die Idee finde ich doof.",
+  "example_fa": "این ایده به نظرم احمقانه است.",
+  "level": 2,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Das ist doch gefährlich / verrückt …",
+  "en": "That is dangerous / crazy …",
+  "fa": "خطرناک / دیوانگی است …",
+  "example_de": "Allein im Wald schlafen? Das ist doch gefährlich!",
+  "example_fa": "تنها در جنگل خوابیدن؟ این که خطرناک است!",
+  "level": 3,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Ich finde die Idee gut / toll …",
+  "en": "I find the idea good / great …",
+  "fa": "ایده خوب / عالی است …",
+  "example_de": "Ich finde die Idee toll. Machen wir das!",
+  "example_fa": "ایده عالی است. این کار را بکنیم!",
+  "level": 2,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Das würde ich gerne machen …",
+  "en": "I would like to do that …",
+  "fa": "دوست دارم انجامش بدهم …",
+  "example_de": "Ein Haustausch? Das würde ich gerne machen.",
+  "example_fa": "تعویض خانه؟ دوست دارم این کار را بکنم.",
+  "level": 3,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Ich glaube, …",
+  "en": "I think / I believe …",
+  "fa": "فکر می‌کنم … ؛ گمان می‌کنم …",
+  "example_de": "Ich glaube, die Wohnung ist zu teuer.",
+  "example_fa": "فکر می‌کنم آپارتمان خیلی گران است.",
+  "level": 2,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "Also, ich denke, …",
+  "en": "Well, I think …",
+  "fa": "خب، فکر می‌کنم …",
+  "example_de": "Also, ich denke, wir nehmen die kleine Wohnung.",
+  "example_fa": "خب، فکر می‌کنم آپارتمان کوچک را برمی‌داریم.",
+  "level": 3,
+  "group": "seine Meinung sagen",
+  "outside": false
+ },
+ {
+  "de": "das Schlafsofa, -s",
+  "en": "sofa bed",
+  "fa": "مبل تخت‌شو",
+  "example_de": "Das Schlafsofa steht im Wohnzimmer.",
+  "example_fa": "مبل تخت‌شو در اتاق نشیمن است.",
+  "level": 3,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "das Doppelbett, -en",
+  "en": "double bed",
+  "fa": "تخت دونفره",
+  "example_de": "Das Doppelbett ist sehr groß.",
+  "example_fa": "تخت دونفره خیلی بزرگ است.",
+  "level": 2,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "die Matratze, -n",
+  "en": "mattress",
+  "fa": "تشک (تخت)",
+  "example_de": "Die Matratze ist weich.",
+  "example_fa": "تشک نرم است.",
+  "level": 3,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "die Heizung, -en",
+  "en": "heating; radiator",
+  "fa": "شوفاژ؛ سیستم گرمایش",
+  "example_de": "Im Winter ist die Heizung wichtig.",
+  "example_fa": "در زمستان شوفاژ مهم است.",
+  "level": 2,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "die Waschmaschine, -n",
+  "en": "washing machine",
+  "fa": "ماشین لباسشویی",
+  "example_de": "Die Waschmaschine steht im Bad.",
+  "example_fa": "ماشین لباسشویی در حمام است.",
+  "level": 1,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "das Sofa, -s",
+  "en": "sofa",
+  "fa": "مبل؛ کاناپه",
+  "example_de": "Das Sofa steht neben dem Fenster.",
+  "example_fa": "مبل کنار پنجره است.",
+  "level": 1,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "der Teppich, -e",
+  "en": "carpet; rug",
+  "fa": "فرش؛ قالیچه",
+  "example_de": "Der Teppich liegt unter dem Tisch.",
+  "example_fa": "فرش زیر میز است.",
+  "level": 1,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "die Pflanze, -n",
+  "en": "plant",
+  "fa": "گیاه؛ گلدان",
+  "example_de": "Die Pflanze braucht Wasser.",
+  "example_fa": "گیاه آب لازم دارد.",
+  "level": 1,
+  "group": "Was gibt es in der Wohnung?",
+  "outside": false
+ },
+ {
+  "de": "das Dach, -¨er",
+  "en": "roof",
+  "fa": "سقف؛ بام",
+  "example_de": "Auf dem Dach liegt Schnee.",
+  "example_fa": "روی بام برف است.",
+  "level": 1,
+  "group": "Teile vom Haus",
+  "outside": false
+ },
+ {
+  "de": "der Stock",
+  "en": "floor; storey",
+  "fa": "طبقه",
+  "example_de": "Wir wohnen im dritten Stock.",
+  "example_fa": "ما در طبقه‌ی سوم زندگی می‌کنیم.",
+  "level": 2,
+  "group": "Teile vom Haus",
+  "outside": false
+ },
+ {
+  "de": "das Erdgeschoss",
+  "en": "ground floor",
+  "fa": "همکف",
+  "example_de": "Die Bäckerei ist im Erdgeschoss.",
+  "example_fa": "نانوایی در همکف است.",
+  "level": 2,
+  "group": "Teile vom Haus",
+  "outside": false
+ },
+ {
+  "de": "der Keller, -",
+  "en": "cellar; basement",
+  "fa": "زیرزمین",
+  "example_de": "Im Keller steht die Waschmaschine.",
+  "example_fa": "ماشین لباسشویی در زیرزمین است.",
+  "level": 1,
+  "group": "Teile vom Haus",
+  "outside": false
+ },
+ {
+  "de": "mieten",
+  "en": "to rent (as a tenant)",
+  "fa": "اجاره کردن (مستأجر بودن)",
+  "example_de": "Wir mieten eine Wohnung in Hamburg.",
+  "example_fa": "ما در هامبورگ یک آپارتمان اجاره می‌کنیم.",
+  "level": 1,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "vermieten",
+  "en": "to rent out",
+  "fa": "اجاره دادن",
+  "example_de": "Herr Weber vermietet zwei Zimmer.",
+  "example_fa": "آقای وبر دو اتاق را اجاره می‌دهد.",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "Wie hoch ist die Miete?",
+  "en": "How high is the rent?",
+  "fa": "اجاره چقدر است؟",
+  "example_de": "Entschuldigung, wie hoch ist die Miete?",
+  "example_fa": "ببخشید، اجاره چقدر است؟",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "hoch",
+  "en": "high",
+  "fa": "بالا؛ زیاد",
+  "example_de": "Die Miete ist zu hoch.",
+  "example_fa": "اجاره خیلی زیاد است.",
+  "level": 1,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "passen zu",
+  "en": "to match; to go with",
+  "fa": "جور بودن با؛ مناسب بودن برای",
+  "example_de": "Der Teppich passt zum Sofa.",
+  "example_fa": "فرش به مبل می‌آید.",
+  "level": 3,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "die Anzeige, -n",
+  "en": "advertisement; ad",
+  "fa": "آگهی",
+  "example_de": "Ich lese die Anzeige im Internet.",
+  "example_fa": "آگهی را در اینترنت می‌خوانم.",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "die Kosten (Pl.)",
+  "en": "costs",
+  "fa": "هزینه‌ها",
+  "example_de": "Die Kosten sind nicht hoch.",
+  "example_fa": "هزینه‌ها زیاد نیست.",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "der Quadratmeter, -",
+  "en": "square metre",
+  "fa": "متر مربع",
+  "example_de": "Die Wohnung hat 60 Quadratmeter.",
+  "example_fa": "آپارتمان ۶۰ متر مربع است.",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "frei",
+  "en": "free; available",
+  "fa": "خالی؛ آزاد",
+  "example_de": "Ist die Wohnung noch frei?",
+  "example_fa": "آیا آپارتمان هنوز خالی است؟",
+  "level": 1,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "die Info, -s",
+  "en": "info; information",
+  "fa": "اطلاعات",
+  "example_de": "Hier stehen alle Infos.",
+  "example_fa": "همه‌ی اطلاعات این‌جا نوشته شده است.",
+  "level": 1,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "die Tür, -en",
+  "en": "door",
+  "fa": "در",
+  "example_de": "Bitte mach die Tür zu.",
+  "example_fa": "لطفاً در را ببند.",
+  "level": 1,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "der Wohnungsschlüssel, -",
+  "en": "flat key",
+  "fa": "کلید آپارتمان",
+  "example_de": "Wo ist mein Wohnungsschlüssel?",
+  "example_fa": "کلید آپارتمانم کجاست؟",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "der Schlüssel, -",
+  "en": "key",
+  "fa": "کلید",
+  "example_de": "Der Schlüssel liegt auf dem Regal.",
+  "example_fa": "کلید روی قفسه است.",
+  "level": 1,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "der Aufzug, -¨e",
+  "en": "lift; elevator",
+  "fa": "آسانسور",
+  "example_de": "Der Aufzug ist kaputt.",
+  "example_fa": "آسانسور خراب است.",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "Nein, tut mir leid.",
+  "en": "No, I am sorry.",
+  "fa": "نه، متأسفم.",
+  "example_de": "Ist das Zimmer frei? – Nein, tut mir leid.",
+  "example_fa": "اتاق خالی است؟ – نه، متأسفم.",
+  "level": 1,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "Auf Wiederhören.",
+  "en": "Goodbye (on the phone).",
+  "fa": "خداحافظ (پای تلفن).",
+  "example_de": "Danke für das Gespräch. Auf Wiederhören.",
+  "example_fa": "ممنون از صحبت. خداحافظ.",
+  "level": 2,
+  "group": "eine Wohnung mieten",
+  "outside": false
+ },
+ {
+  "de": "die Natur",
+  "en": "nature",
+  "fa": "طبیعت",
+  "example_de": "In den Ferien sind wir viel in der Natur.",
+  "example_fa": "در تعطیلات زیاد در طبیعت هستیم.",
+  "level": 1,
+  "group": "Natur, Wagen, iPad",
+  "outside": false
+ },
+ {
+  "de": "der Wagen, -",
+  "en": "car",
+  "fa": "ماشین؛ خودرو",
+  "example_de": "Unser Wagen steht vor dem Haus.",
+  "example_fa": "ماشین ما جلوی خانه است.",
+  "level": 1,
+  "group": "Natur, Wagen, iPad",
+  "outside": false
+ },
+ {
+  "de": "das iPad, -s",
+  "en": "iPad; tablet",
+  "fa": "آی‌پد؛ تبلت",
+  "example_de": "Das iPad liegt auf dem Sofa.",
+  "example_fa": "آی‌پد روی مبل است.",
+  "level": 1,
+  "group": "Natur, Wagen, iPad",
+  "outside": false
+ },
+ {
+  "de": "der Löffel, -",
+  "en": "spoon",
+  "fa": "قاشق",
+  "example_de": "Der Löffel liegt neben dem Teller.",
+  "example_fa": "قاشق کنار بشقاب است.",
+  "level": 1,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "die Gabel, -n",
+  "en": "fork",
+  "fa": "چنگال",
+  "example_de": "Ich brauche eine Gabel.",
+  "example_fa": "یک چنگال لازم دارم.",
+  "level": 1,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "das Messer, -",
+  "en": "knife",
+  "fa": "چاقو",
+  "example_de": "Das Messer ist scharf.",
+  "example_fa": "چاقو تیز است.",
+  "level": 1,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "die Tasse, -n",
+  "en": "cup",
+  "fa": "فنجان",
+  "example_de": "Die Tasse steht auf dem Tisch.",
+  "example_fa": "فنجان روی میز است.",
+  "level": 1,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "der Teller, -",
+  "en": "plate",
+  "fa": "بشقاب",
+  "example_de": "Der Teller ist leer.",
+  "example_fa": "بشقاب خالی است.",
+  "level": 1,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "das Geschirr",
+  "en": "dishes; tableware",
+  "fa": "ظروف (بشقاب، فنجان و …)",
+  "example_de": "Wer spült das Geschirr?",
+  "example_fa": "چه کسی ظرف‌ها را می‌شوید؟",
+  "level": 2,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "der Küchenschrank, -¨e",
+  "en": "kitchen cupboard",
+  "fa": "کابینت آشپزخانه",
+  "example_de": "Die Tassen stehen im Küchenschrank.",
+  "example_fa": "فنجان‌ها در کابینت‌اند.",
+  "level": 2,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "die Spülmaschine, -n",
+  "en": "dishwasher",
+  "fa": "ماشین ظرفشویی",
+  "example_de": "Die Teller kommen in die Spülmaschine.",
+  "example_fa": "بشقاب‌ها داخل ماشین ظرفشویی می‌روند.",
+  "level": 2,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "die Dose, -n",
+  "en": "can; tin; jar",
+  "fa": "قوطی؛ کنسرو",
+  "example_de": "Die Dose steht im Schrank.",
+  "example_fa": "قوطی در کمد است.",
+  "level": 2,
+  "group": "in der Küche",
+  "outside": false
+ },
+ {
+  "de": "stellen",
+  "en": "to put (upright)",
+  "fa": "(ایستاده) گذاشتن",
+  "example_de": "Ich stelle die Flasche auf den Tisch.",
+  "example_fa": "بطری را ایستاده روی میز می‌گذارم.",
+  "level": 2,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "stehen, stand, hat gestanden",
+  "en": "to stand",
+  "fa": "ایستاده بودن؛ قرار داشتن",
+  "example_de": "Die Flasche steht auf dem Tisch.",
+  "example_fa": "بطری روی میز ایستاده است.",
+  "level": 2,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "legen",
+  "en": "to lay; to put down (flat)",
+  "fa": "(خوابیده) گذاشتن",
+  "example_de": "Ich lege das Buch auf den Tisch.",
+  "example_fa": "کتاب را خوابیده روی میز می‌گذارم.",
+  "level": 2,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "hängen",
+  "en": "to hang up (sth.)",
+  "fa": "آویزان کردن (کار)",
+  "example_de": "Ich hänge das Bild an die Wand.",
+  "example_fa": "عکس را به دیوار آویزان می‌کنم.",
+  "level": 3,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "hängen, hing, hat gehangen",
+  "en": "to hang (be hanging)",
+  "fa": "آویزان بودن (حالت)",
+  "example_de": "Das Bild hängt an der Wand.",
+  "example_fa": "عکس به دیوار آویزان است.",
+  "level": 3,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "verstecken",
+  "en": "to hide (sth.)",
+  "fa": "پنهان کردن",
+  "example_de": "Ich verstecke den Schlüssel.",
+  "example_fa": "کلید را پنهان می‌کنم.",
+  "level": 2,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "hinter",
+  "en": "behind",
+  "fa": "پشت",
+  "example_de": "Der Stuhl steht hinter der Tür.",
+  "example_fa": "صندلی پشت در است.",
+  "level": 1,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "vor",
+  "en": "in front of",
+  "fa": "جلوی",
+  "example_de": "Das Auto steht vor dem Haus.",
+  "example_fa": "ماشین جلوی خانه است.",
+  "level": 1,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "über",
+  "en": "above; over",
+  "fa": "بالای (بدون تماس)",
+  "example_de": "Die Lampe hängt über dem Tisch.",
+  "example_fa": "لامپ بالای میز آویزان است.",
+  "level": 1,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "unter",
+  "en": "under",
+  "fa": "زیر",
+  "example_de": "Der Ball liegt unter dem Bett.",
+  "example_fa": "توپ زیر تخت است.",
+  "level": 1,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "neben",
+  "en": "next to",
+  "fa": "کنار",
+  "example_de": "Die Pflanze steht neben dem Sofa.",
+  "example_fa": "گیاه کنار مبل است.",
+  "level": 1,
+  "group": "Wo oder wohin?",
+  "outside": false
+ },
+ {
+  "de": "zwischen",
+  "en": "between",
+  "fa": "بین",
+  "example_de": "Der Tisch steht zwischen den Stühlen.",
+  "example_fa": "میز بین صندلی‌هاست.",
+  "level": 2,
+  "group": "Wo oder wohin?",
+  "outside": false
+ }
+]

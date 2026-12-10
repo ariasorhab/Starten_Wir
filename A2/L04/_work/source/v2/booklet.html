@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8">
+<title>جزوه‌ی درس ۴ – Starten wir! A2 – Die Ferienwohnung</title>
+<style>
+{{FONT_CSS}}
+:root{--pl:#7e2a5e;--pld:#4f1639;--pll:#f6e8f0;--plb:#d9a6c4;--ink:#14213d;--muted:#4f6168;--der:#1d4ed8;--die:#d6293e;--das:#1f9d55}
+*{box-sizing:border-box;margin:0;padding:0}
+html{direction:rtl}
+body{font-family:"Vazirmatn",sans-serif;font-size:11.5pt;line-height:1.75;color:var(--ink);background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:none;word-break:normal;overflow-wrap:normal}
+[lang="de"],[lang="en"]{direction:ltr;unicode-bidi:isolate;hyphens:none;word-break:normal;overflow-wrap:normal}
+@page{size:A4;margin:10mm 10mm 14mm 10mm}
+b{font-weight:700}
+.de{font-weight:700;white-space:nowrap}
+.de.w{white-space:normal}
+.en{white-space:nowrap}
+.vis{width:100%;height:auto;display:block}
+.ico{width:9mm;height:9mm;flex:none}
+.page{height:270mm;position:relative;overflow:hidden;break-after:page;page-break-after:always;display:flex;flex-direction:column;gap:3mm}
+.page.last{break-after:auto;page-break-after:auto}
+.t-plum{--ac:#7e2a5e;--acd:#4f1639;--acl:#f6e8f0;--acb:#d9a6c4}
+.t-wechsel{--ac:#1d4ed8;--acd:#17348f;--acl:#e8efff;--acb:#9db8f5}
+.t-verben{--ac:#0f766e;--acd:#0b4f4a;--acl:#dcf5f1;--acb:#8fd3c9}
+.t-possessiv{--ac:#c2410c;--acd:#7c2d12;--acl:#ffedd5;--acb:#f8b98a}
+.t-orient{--ac:#15803d;--acd:#0f5a2b;--acl:#e3f6ea;--acb:#8fd5a8}
+.t-komm{--ac:#be123c;--acd:#881337;--acl:#ffe4ea;--acb:#f4a3b6}
+.t-wort{--ac:#7e2a5e;--acd:#4f1639;--acl:#f6e8f0;--acb:#d9a6c4}
+
+/* page header */
+.ph{display:flex;align-items:center;gap:4mm;background:linear-gradient(100deg,var(--acd),var(--ac));color:#fff;border-radius:3mm;padding:2mm 5mm;flex:none}
+.ph .num{width:11mm;height:11mm;border-radius:50%;background:#fff;color:var(--ac);display:grid;place-items:center;font-weight:700;font-size:16pt;line-height:1;flex:none;border:1.2mm solid var(--acb)}
+.ph h1{font-size:16pt;line-height:1.35;font-weight:700}
+.ph .sub{font-size:10pt;opacity:.95;display:block;line-height:1.5}
+.ph .tag{margin-inline-start:auto;background:var(--pl);border:.4mm solid #fff;border-radius:5mm;padding:.5mm 3.4mm;font-size:9pt;font-weight:700;flex:none;line-height:1.6}
+
+/* text boxes */
+.exp{background:#fff;border:.4mm solid var(--acb);border-inline-start:2.2mm solid var(--ac);border-radius:3mm;padding:2.2mm 4mm;font-size:11.5pt;line-height:1.85;flex:none}
+.exp p+p{margin-top:1mm}
+.exp .hl{color:var(--ac);font-weight:700}
+.steps{display:flex;gap:2.6mm;flex:none}
+.steps .s{flex:1;border-radius:3mm;border:.4mm solid var(--ac);background:var(--acl);padding:1.4mm 3mm;font-size:11.5pt;line-height:1.65}
+.steps .s .n{display:inline-grid;place-items:center;width:6mm;height:6mm;border-radius:50%;background:var(--ac);color:#fff;font-weight:700;font-size:10pt;margin-inline-end:1.5mm;line-height:1;vertical-align:middle}
+.gold{display:flex;gap:3mm;align-items:center;background:#fff8dc;border:.4mm solid #f0d36b;border-radius:3mm;padding:2mm 4mm;flex:none}
+.gold p,.mist .why,.note p{font-size:11.5pt;line-height:1.75}
+.gold b.t,.mist b.t{display:block;color:#8a5a00;font-size:11.5pt}
+.mist{border:.4mm solid #f1b7c0;background:#fff6f7;border-radius:3mm;padding:2mm 4mm;flex:none}
+.mist b.t{color:#b4232f;display:flex;gap:2mm;align-items:center;margin-bottom:.8mm}
+.mrow{display:grid;grid-template-columns:1fr 1fr;gap:.6mm 5mm;padding:1mm 0;border-top:.3mm dashed #efc4cb}
+.bad,.good{display:flex;gap:2mm;align-items:flex-start}
+.bad .de,.good .de{font-size:11.5pt;line-height:1.5}
+.bad .de{color:#b4232f;text-decoration:line-through;text-decoration-thickness:.35mm}
+.good .de{color:#16784a}
+.ic{width:5mm;height:5mm;flex:none;margin-top:.7mm}
+.why{grid-column:1/-1;font-size:11pt;color:var(--muted);line-height:1.7}
+.mini{border:.5mm dashed var(--ac);border-radius:3mm;padding:2mm 4mm;background:#fff;flex:none}
+.mini .mh{display:flex;align-items:center;gap:2mm;font-weight:700;color:var(--ac);font-size:11.5pt;margin-bottom:1mm}
+.mini .mh span.pill{background:var(--ac);color:#fff;border-radius:3mm;padding:0 2.4mm;font-size:9.5pt}
+.mini .mi{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}
+.mini .mi div{border-inline-start:1.2mm solid var(--acb);padding-inline-start:2mm;font-size:10.5pt;line-height:1.55}
+.mini .mi .de{font-size:11pt;display:block;text-align:left;white-space:normal}
+.mini .ans-ref{font-size:9.5pt;color:var(--muted);margin-top:.6mm}
+.ex{padding:.7mm 0;border-bottom:.3mm dashed var(--acb);break-inside:avoid}
+.ex:last-child{border-bottom:0}
+.ex .g{display:block;text-align:left;font-size:11.5pt;line-height:1.5;white-space:normal}
+.ex .f{display:block;text-align:right;color:var(--muted);font-size:10.5pt;line-height:1.55}
+.card{border:.4mm solid var(--acb);border-radius:3mm;padding:1.8mm 3.6mm;background:#fff;flex:none}
+.h4{font-weight:700;color:var(--ac);font-size:11.5pt;margin-bottom:.8mm;display:flex;align-items:center;gap:2mm}
+.h4::before{content:"";width:2.8mm;height:2.8mm;border-radius:50%;background:var(--ac);flex:none}
+.cols{display:grid;gap:3mm;flex:none}
+.c2{grid-template-columns:1fr 1fr}
+.c3{grid-template-columns:1fr 1fr 1fr}
+.art{font-weight:700}.art.der{color:var(--der)}.art.die{color:var(--die)}.art.das{color:var(--das)}
+.q1{display:inline-block;border-radius:2mm;padding:0 1.6mm;font-weight:700;color:#fff;font-size:9.5pt;line-height:1.6}
+.qw{background:#1d4ed8}.qh2{background:#c2410c}
+
+/* cover */
+.cover{gap:3.4mm}
+.cvtop{display:flex;align-items:center;gap:5mm;background:linear-gradient(135deg,#4f1639 0%,#7e2a5e 62%,#a94683 100%);color:#fff;border-radius:5mm;padding:5mm 7mm;flex:none;position:relative;overflow:hidden}
+.cvart{width:58mm;flex:none}
+.cvtxt .kick{display:inline-block;background:#fff;color:var(--pld);border-radius:5mm;padding:.4mm 4mm;font-weight:700;font-size:10pt;margin-bottom:1.6mm;line-height:1.7}
+.cvtxt h1{font-size:25pt;line-height:1.3;font-weight:700}
+.cvtxt .lt{font-size:19pt;line-height:1.3;font-weight:700;color:#fff}
+.cvtxt .ttl{font-size:15pt;color:#f3d3e6;line-height:1.4;margin-bottom:1.4mm}
+.cvtxt p{font-size:11pt;line-height:1.75;color:#fbe9f4}
+.cvh{font-weight:700;font-size:12.5pt;color:var(--pld);display:flex;align-items:center;gap:2mm;margin-bottom:1mm}
+.cvh::before{content:"";width:3.2mm;height:3.2mm;border-radius:50%;background:var(--pl)}
+.mapbox{border:.4mm solid var(--plb);border-radius:4mm;padding:1.6mm;background:#fff}
+.how{display:grid;grid-template-columns:1fr 1fr;gap:2.2mm}
+.how .h{display:flex;gap:2.6mm;align-items:flex-start;background:var(--pll);border:.35mm solid var(--plb);border-radius:3mm;padding:1.6mm 3mm;font-size:11.5pt;line-height:1.7}
+.how .h .n{flex:none;width:6.6mm;height:6.6mm;border-radius:50%;background:var(--pl);color:#fff;display:grid;place-items:center;font-weight:700;font-size:10.5pt;line-height:1;margin-top:1mm}
+.legend{display:flex;gap:4mm;align-items:center;flex-wrap:wrap;font-size:10.5pt;border:.35mm solid var(--plb);border-radius:3mm;padding:1.4mm 4mm}
+.lg{display:inline-flex;gap:1.6mm;align-items:center}
+.sw{width:3.4mm;height:3.4mm;border-radius:50%;display:inline-block}
+
+/* cube cards */
+.qrow{display:grid;grid-template-columns:1fr 12mm 1fr;gap:2mm;align-items:center;flex:none}
+.qbox{border-radius:3mm;padding:1.6mm 3.4mm;color:#fff;line-height:1.55}
+.qbox b{display:block;font-size:15pt;line-height:1.3}
+.qbox span{font-size:11pt}
+.qbox.w{background:#1d4ed8}.qbox.h{background:#c2410c}
+.qrow .vs{text-align:center;font-weight:700;color:var(--muted);font-size:11pt}
+.cubes{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;flex:none}
+.cube{display:grid;grid-template-columns:27mm 1fr;grid-template-rows:auto auto auto;gap:0 2mm;border:.5mm solid var(--c);background:var(--cl);border-radius:3.4mm;padding:1.6mm 2.4mm 2mm}
+.cube .ci{grid-row:1;grid-column:1}
+.cube .cn{grid-row:1;grid-column:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;line-height:1.35}
+.cube .cn .p{font-size:19pt;font-weight:700;color:var(--c);direction:ltr;display:block}
+.cube .cn .fa{font-size:11pt;color:var(--muted);line-height:1.5}
+.cube .pr{grid-column:1/-1;display:flex;gap:2mm;align-items:center;direction:ltr;margin-top:.9mm;background:#fff;border-radius:2mm;padding:.3mm 1.6mm}
+.cube .pr .q1{flex:none;width:14.5mm;text-align:center}
+.cube .pr .de{font-size:11pt;line-height:1.45}
+.x1{--c:#1d4ed8;--cl:#e8efff}.x2{--c:#7c3aed;--cl:#f0e9ff}.x3{--c:#0f766e;--cl:#dcf5f1}.x4{--c:#c2410c;--cl:#ffedd5}.x5{--c:#be123c;--cl:#ffe4ea}.x6{--c:#15803d;--cl:#e3f6ea}.x7{--c:#7e2a5e;--cl:#f6e8f0}.x8{--c:#b45309;--cl:#fef3c7}.x9{--c:#334155;--cl:#eef1f6}
+
+/* pair boxes */
+.pairbox{border:.4mm solid var(--acb);border-radius:3mm;padding:1.4mm 2mm;background:#fff;flex:none}
+.pairbox .vs{margin-bottom:.4mm}
+.fm{width:100%;border-collapse:separate;border-spacing:0 1.1mm;direction:ltr}
+.fm th{font-size:9pt;color:#fff;background:var(--ac);padding:.8mm 1.4mm;text-align:center;font-weight:700;line-height:1.4}
+.fm th:first-child{border-radius:0 2mm 2mm 0}.fm th:last-child{border-radius:2mm 0 0 2mm}
+.fm td{background:var(--cl);padding:.5mm 1.6mm;font-size:11pt;font-weight:700;text-align:center;line-height:1.4}
+.fm td:first-child{border-radius:2mm 0 0 2mm;text-align:left;color:var(--c)}
+.fm td:last-child{border-radius:0 2mm 2mm 0;font-weight:400;font-size:10pt;direction:rtl;text-align:right}
+.fm td:last-child .de{font-size:9.6pt;color:var(--c)}
+.fm tr.wo{--c:#1d4ed8;--cl:#e8efff}.fm tr.wh{--c:#c2410c;--cl:#ffedd5}
+.fm td .e1{background:var(--c);color:#fff;border-radius:1mm;padding:0 .8mm}
+
+/* possessive chart */
+.pc{width:100%;border-collapse:separate;border-spacing:1.2mm;direction:ltr}
+.pc th{font-size:10pt;font-weight:700;color:#fff;padding:1mm 1mm;text-align:center;border-radius:2mm;line-height:1.35}
+.pc th.m{background:#1d4ed8}.pc th.n{background:#15803d}.pc th.f{background:#d6293e}.pc th.p{background:#b45309}.pc th.k{background:var(--ac)}
+.pc td{padding:1.2mm 1.2mm;text-align:center;font-size:11.5pt;font-weight:700;line-height:1.4;border-radius:2mm}
+.pc td.k{background:var(--ac);color:#fff;font-size:10pt;line-height:1.35}
+.pc td.m{background:#e8efff}.pc td.n{background:#e3f6ea}.pc td.f{background:#ffe9ec}.pc td.p{background:#fef3c7}
+.pc .en1{background:var(--ac);color:#fff;border-radius:1mm;padding:0 .9mm}
+.pc td small{display:block;font-size:9.5pt;font-weight:400;color:var(--muted);line-height:1.35}
+.cmpc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.4mm;flex:none}
+.cmpc .c{border-radius:3mm;border:.4mm solid var(--ac);background:var(--acl);padding:1.2mm 3mm;font-size:10.6pt;line-height:1.6}
+.cmpc .c .big{display:block;font-size:15pt;color:var(--ac);line-height:1.25;text-align:left}
+
+/* vocab */
+table.vt2{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;margin-bottom:1.8mm}
+table.vt2 th{background:#f3e3ec;color:var(--muted);font-size:8.4pt;font-weight:700;padding:.4mm 1.6mm;text-align:right;border-bottom:.35mm solid var(--plb);line-height:1.4}
+table.vt2 tr.grp th{font-size:11pt;color:#fff;padding:.8mm 3mm;border-radius:2mm 2mm 0 0;border:0;text-align:right;line-height:1.5}
+table.vt2 tr.grp .gde{font-weight:700;margin-inline-end:2mm}
+table.vt2 tr.grp .gfa{font-size:10pt;opacity:.95;margin-inline-start:3mm}
+table.vt2 tr.grp .gfa::before{content:"· "}
+table.vt2 tr.grp .gn{float:left;background:#fff;color:#333;border-radius:3mm;padding:0 2.4mm;font-size:9pt;font-weight:700;line-height:1.6}
+table.vt2 tr{break-inside:avoid;page-break-inside:avoid}
+table.vt2 td{padding:.25mm 1.6mm;vertical-align:middle;font-size:9pt;line-height:1.25;border-bottom:.25mm solid #efdbe6}
+table.vt2 tbody tr:nth-child(even) td{background:#fbf5f8}
+table.vt2 td.c-de{white-space:nowrap}
+table.vt2 td.c-de .hw{font-size:10pt;line-height:1.3}
+table.vt2 td.c-mean .en{display:block;text-align:left;white-space:normal;color:#33415c;font-size:8.6pt;line-height:1.25}
+table.vt2 td.c-mean .fa{display:block;font-size:9.4pt;line-height:1.35}
+table.vt2 td.c-ex .xd{display:block;text-align:left;font-weight:700;font-size:8.8pt;line-height:1.25}
+table.vt2 td.c-ex .xf{display:block;text-align:right;color:var(--muted);font-size:8.6pt;line-height:1.35}
+table.vt2 td.c-lv{text-align:center}
+.dots{display:inline-flex;gap:.7mm;direction:ltr}
+.dots i{width:1.9mm;height:1.9mm;border-radius:50%;border:.3mm solid var(--g);display:block}
+.dots i.on{background:var(--g)}
+.out{display:inline-block;background:#fff3c4;color:#7a5a00;border:.3mm solid #e6c85a;border-radius:1.4mm;font-size:7.6pt;padding:0 1.2mm;margin-inline-start:1.4mm;font-weight:700;vertical-align:middle;white-space:nowrap;line-height:1.5}
+.vlegend{display:flex;gap:4mm;align-items:center;flex-wrap:wrap;font-size:10pt;border:.35mm solid var(--plb);border-radius:3mm;padding:1.2mm 3mm;flex:none;background:#fff}
+.vlegend .dots i{width:2.2mm;height:2.2mm}
+.vrow{display:grid;grid-template-columns:1fr 1fr;gap:3mm;flex:none;align-items:center}
+
+/* quiz */
+.qi{direction:ltr;display:grid;grid-template-columns:8mm 1fr;gap:0 2.6mm;align-items:start;padding:2.6mm 0 0;break-inside:avoid;border-bottom:.25mm solid #eadbe4}
+.qi .no,.ans .no{width:7mm;height:7mm;border-radius:50%;background:var(--tc,var(--pl));color:#fff;font-weight:700;font-size:10.5pt;display:grid;place-items:center;line-height:1;margin-top:.8mm}
+.qi .qh{display:flex;align-items:center;gap:2mm;flex-wrap:wrap}
+.qi .qt{display:inline-block;text-align:left;font-weight:700;font-size:12pt;line-height:1.5}
+.qi .ty{font-size:8.6pt;color:#fff;border-radius:1.6mm;padding:0 1.8mm;font-weight:700;line-height:1.6;flex:none}
+.qi .ref{font-size:8.6pt;color:#1d4ed8;border:.3mm solid #1d4ed8;border-radius:1.6mm;padding:0 1.6mm;line-height:1.6;flex:none;background:#eef3ff}
+.qi .hn{font-size:9.6pt;color:var(--muted);line-height:1.5;direction:rtl;text-align:right;flex:0 1 auto;max-width:58mm}
+.qpic .hn{max-width:34mm}
+.qpic .qi .ln{min-width:8mm}
+.qa{display:flex;align-items:flex-end;gap:3mm;direction:ltr;margin-top:.6mm}
+.qi .ln{border-bottom:.4mm solid var(--tc,var(--pl));height:8mm;flex:1;display:block;min-width:20mm}
+.qi .opts{display:flex;gap:5mm;flex-wrap:wrap;direction:ltr;flex:1}
+.qi .op{display:inline-flex;align-items:center;gap:1.6mm;font-size:11pt}
+.cb{display:inline-block;width:3.6mm;height:3.6mm;border:.45mm solid var(--tc,var(--pl));border-radius:.9mm;background:#fff;flex:none}
+.ans{display:grid;grid-template-columns:7mm 1fr;gap:0 2.4mm;padding:1mm 0;border-bottom:.25mm solid #eadbe4;break-inside:avoid;border-inline-start:1.2mm solid var(--tc);padding-inline-start:1.6mm}
+.ans .aa{display:block;text-align:left;font-weight:700;font-size:11pt;color:#0f6a3c;line-height:1.45;white-space:normal}
+.ans .ee{display:block;font-size:10pt;color:var(--muted);line-height:1.65}
+.ans .no{width:6mm;height:6mm;font-size:9.5pt}
+.ma{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm 4mm}
+.ma .m{display:grid;grid-template-columns:auto 1fr;gap:0 2mm;font-size:10pt;line-height:1.6;border-bottom:.25mm solid #eadbe4;padding:.5mm 0;border-inline-start:1.2mm solid var(--c);padding-inline-start:1.6mm}
+.ma .m .de{font-size:10.5pt;color:#0f6a3c}
+.ma .m i{font-style:normal;background:var(--c);color:#fff;border-radius:3mm;padding:0 1.8mm;font-size:8.6pt;font-weight:700;line-height:1.6;align-self:start;margin-top:.8mm}
+.ma .m span.t{grid-column:1/-1;color:var(--muted);font-size:9.6pt}
+
+/* checklist */
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:1.6mm 3mm}
+.chk .k{display:flex;gap:2mm;align-items:flex-start;border-radius:2.4mm;border:.4mm solid var(--c);background:var(--cl);padding:1.2mm 2.6mm;font-size:10.5pt;line-height:1.6}
+.chk .k .cbx{width:4mm;height:4mm;border:.5mm solid var(--c);border-radius:.9mm;background:#fff;flex:none;margin-top:1.4mm}
+.chk .k b{color:var(--c)}
+
+.mini .mi{display:flex;flex-direction:column;gap:.3mm}
+.mini .r{display:flex;direction:ltr;gap:3mm;align-items:center;border-bottom:.25mm dotted var(--acb);padding:.3mm 0}
+.mini .r:last-child{border-bottom:0}
+.mini .r .n{flex:none;width:5.4mm;height:5.4mm;border-radius:50%;background:var(--acl);border:.4mm solid var(--ac);color:var(--ac);font-weight:700;font-size:9pt;display:grid;place-items:center;line-height:1}
+.mini .r .de{flex:1;font-size:11.5pt;line-height:1.5;white-space:normal;text-align:left}
+.mini .r .h{flex:none;direction:rtl;text-align:right;font-size:10pt;color:var(--muted);line-height:1.5}
+.zb{border:.4mm solid var(--g);border-radius:2.4mm;overflow:hidden;background:#fff;flex:none}
+.zt{color:#fff;padding:1mm 3mm;font-size:11pt;line-height:1.5;border-radius:0}
+.zt .gde{font-weight:700;margin-inline-end:2mm}.zt .gfa{font-size:10pt;margin-inline-start:2mm}.zt .gfa::before{content:"· "}
+.zt .gn{float:left;background:#fff;color:#333;border-radius:3mm;padding:0 2.4mm;font-size:9pt;font-weight:700;line-height:1.6}
+.zg{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.zc{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;gap:0 2mm;padding:.8mm 2.4mm;border-bottom:.25mm solid #efdbe6;align-items:center}
+.zc:nth-child(odd){border-inline-start:.25mm solid #efdbe6}
+.zc .zh{grid-column:1}.zc .zh .hw{font-size:10.6pt}
+.zc .dots{grid-row:1;grid-column:2}
+.zc .en{font-size:9.4pt;color:#33415c;grid-column:1;white-space:normal}
+.zc .zf{font-size:9.8pt;grid-column:2;text-align:right;direction:rtl;grid-row:2}
+.chips{display:flex;flex-wrap:wrap;gap:1.2mm 1.8mm;align-items:center;flex:none;font-size:10pt}
+.chp{background:#fff8e1;border:.3mm solid #e6c85a;border-radius:2mm;padding:0 1.8mm;line-height:1.6}
+.chp .de{font-size:10pt}
+.tsmall{font-size:10pt;color:var(--muted);line-height:1.6}
+.phone{display:grid;grid-template-columns:112mm 1fr;gap:3mm;flex:none;align-items:stretch}
+.pnotes{border:.4mm solid var(--acb);border-radius:3mm;padding:1.6mm 3mm;background:#fff;font-size:10.6pt;line-height:1.7}
+.pnotes .pn{display:flex;gap:2mm;align-items:flex-start;margin-bottom:1mm}
+.pnotes .pn i{flex:none;width:5.6mm;height:5.6mm;border-radius:50%;background:var(--ac);color:#fff;font-style:normal;font-weight:700;font-size:9.4pt;display:grid;place-items:center;line-height:1;margin-top:1.2mm}
+.rowvis{display:grid;grid-template-columns:1fr 1fr;gap:3mm;align-items:stretch;flex:none}
+.qpic{display:grid;gap:3mm;flex:none;align-items:center;direction:ltr}
+.qpic.r{grid-template-columns:124mm 1fr}
+.qpic.m{grid-template-columns:116mm 1fr}
+.qlegend{display:flex;gap:2.4mm;flex-wrap:wrap;font-size:9.6pt;align-items:center}
+.qlegend .lg{gap:1.2mm}
+.tbl2{width:100%;border-collapse:separate;border-spacing:0 1mm;direction:ltr}
+.tbl2 th{font-size:9.4pt;color:#fff;background:var(--ac);padding:.8mm 2mm;text-align:center;line-height:1.4}
+.tbl2 th:first-child{border-radius:2mm 0 0 2mm}.tbl2 th:last-child{border-radius:0 2mm 2mm 0}
+.tbl2 td{background:var(--acl);padding:1mm 2mm;text-align:center;font-size:11pt;font-weight:700;line-height:1.4}
+.tbl2 td:first-child{border-radius:2mm 0 0 2mm}.tbl2 td:last-child{border-radius:0 2mm 2mm 0;font-weight:400;font-size:10.4pt;direction:rtl}
+</style>
+</head>
+<body>
+
+<!-- =============================================================== 1 COVER -->
+<section class="page cover t-plum" data-name="cover">
+  <div class="cvtop">
+    <div class="cvart">{{SVG:coverart}}</div>
+    <div class="cvtxt">
+      <span class="kick">Starten wir! A2 · جزوه‌ی مرور و تمرین</span>
+      <h1>درس ۴</h1>
+      <div class="lt"><d>Lektion 4</d></div>
+      <div class="ttl"><d>Die Ferienwohnung</d></div>
+      <p>در این جزوه یاد می‌گیری: چیزی را کجا بگذاری و کجا باشد، مالِ «شما» چه می‌شود (<d>euer</d>)، جهت و نقشه را بگویی، نظرت را بدهی و برای اجاره‌ی آپارتمان تلفن کنی. همه‌چیز ساده، رنگی و قدم‌به‌قدم است.</p>
+    </div>
+  </div>
+  <div>
+    <div class="cvh">نقشه‌ی درس: هر رنگ یک موضوع</div>
+    <div class="mapbox">{{SVG:map}}</div>
+  </div>
+  <div>
+    <div class="cvh">این جزوه را این‌طور بخوان</div>
+    <div class="how">
+      <div class="h"><span class="n">۱</span><span>اول نقشه‌ی بالا را نگاه کن. شماره‌ی صفحه‌ی هر موضوع کنارش است.</span></div>
+      <div class="h"><span class="n">۲</span><span>هر بخش گرامر: توضیح ساده ← نمودار ← نکته‌ی طلایی ← اشتباه رایج ← مینی‌تست.</span></div>
+      <div class="h"><span class="n">۳</span><span>جمله‌های آلمانی را بلند بخوان، بعد ترجمه‌ی فارسی را.</span></div>
+      <div class="h"><span class="n">۴</span><span>واژه‌ها را با نقطه‌های سختی بخوان: اول آسان‌ها (۱ نقطه)، بعد سخت‌ها.</span></div>
+      <div class="h"><span class="n">۵</span><span>۲۰ پرسش را حل کن و جواب‌ها را فقط آخر کار ببین.</span></div>
+      <div class="h"><span class="n">۶</span><span>در پایان، برگه‌ی تقلب و فهرست آمادگی را مرور کن.</span></div>
+    </div>
+  </div>
+  <div class="legend">
+    <b>رنگ‌ها:</b>
+    <span class="lg"><span class="sw" style="background:#1d4ed8"></span><d class="art der">der</d> مذکر</span>
+    <span class="lg"><span class="sw" style="background:#d6293e"></span><d class="art die">die</d> مؤنث</span>
+    <span class="lg"><span class="sw" style="background:#1f9d55"></span><d class="art das">das</d> خنثی</span>
+    <span class="lg"><span class="sw" style="background:#f5b82e"></span>خارج از درس = واژه‌ی اضافه</span>
+  </div>
+</section>
+
+<!-- =============================================================== 2 WECHSEL 1 -->
+<section class="page t-wechsel" data-name="W1">
+  <header class="ph"><span class="num">۲</span><div><h1>۹ حرف اضافه‌ی «دوحالته»</h1><span class="sub"><d>Wechselpräpositionen</d>: <d>in · an · auf · über · unter · vor · hinter · neben · zwischen</d></span></div><span class="tag">درس ۴ · گرامر ۱</span></header>
+  <div class="exp">
+    <p>این ۹ حرف اضافه «دوحالته» نامیده می‌شوند، چون بعد از آن‌ها اسم یا <b class="hl">Dativ</b> می‌گیرد یا <b class="hl">Akkusativ</b>. نگران نباش: برای انتخاب فقط <b>یک سؤال</b> بپرس.</p>
+  </div>
+  <div class="qrow">
+    <div class="qbox w"><b><d>Wo?</d> ← کجا؟</b><span>جا ثابت است (ایستاده، خوابیده، آویزان) ← <d>Dativ</d></span></div>
+    <div class="vs">یا</div>
+    <div class="qbox h"><b><d>Wohin?</d> ← به کجا؟</b><span>حرکت و جهت دارد (می‌گذارم، می‌روم) ← <d>Akkusativ</d></span></div>
+  </div>
+  <div class="cubes">
+    <div class="cube x1"><div class="ci">{{SVG:cube_in}}</div><div class="cn"><span class="p">in</span><span class="fa">داخلِ چیزی</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>im Schrank</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>in den Schrank</d></div></div>
+    <div class="cube x2"><div class="ci">{{SVG:cube_an}}</div><div class="cn"><span class="p">an</span><span class="fa">چسبیده به، کنارِ دیوار</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>an der Wand</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>an die Wand</d></div></div>
+    <div class="cube x3"><div class="ci">{{SVG:cube_auf}}</div><div class="cn"><span class="p">auf</span><span class="fa">روی (با تماس)</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>auf dem Tisch</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>auf den Tisch</d></div></div>
+    <div class="cube x4"><div class="ci">{{SVG:cube_über}}</div><div class="cn"><span class="p">über</span><span class="fa">بالای (بدون تماس)</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>über dem Sofa</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>über das Sofa</d></div></div>
+    <div class="cube x5"><div class="ci">{{SVG:cube_unter}}</div><div class="cn"><span class="p">unter</span><span class="fa">زیرِ چیزی</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>unter dem Bett</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>unter das Bett</d></div></div>
+    <div class="cube x6"><div class="ci">{{SVG:cube_vor}}</div><div class="cn"><span class="p">vor</span><span class="fa">جلوی چیزی</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>vor dem Haus</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>vor das Haus</d></div></div>
+    <div class="cube x7"><div class="ci">{{SVG:cube_hinter}}</div><div class="cn"><span class="p">hinter</span><span class="fa">پشتِ چیزی</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>hinter der Tür</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>hinter die Tür</d></div></div>
+    <div class="cube x8"><div class="ci">{{SVG:cube_neben}}</div><div class="cn"><span class="p">neben</span><span class="fa">کنارِ (کنار هم)</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>neben der Lampe</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>neben die Lampe</d></div></div>
+    <div class="cube x9"><div class="ci">{{SVG:cube_zwischen}}</div><div class="cn"><span class="p">zwischen</span><span class="fa">میانِ دو چیز</span></div>
+      <div class="pr"><span class="q1 qw">Wo?</span><d>zwischen den Stühlen</d></div><div class="pr"><span class="q1 qh2">Wohin?</span><d>zwischen die Stühle</d></div></div>
+  </div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی</b>مکعب و توپ را تصور کن. هر حرف اضافه فقط می‌گوید «توپ نسبت به مکعب کجاست». در تصویر بالا مکعب زرد = اسمِ بعد از حرف اضافه، توپ سیاه = چیزی که جایش را می‌گوییم.</p></div>
+  <div class="mist"><b class="t">{{ICON:warn}}اشتباه رایج: <d>auf</d> و <d>an</d> و <d>über</d> را قاطی نکن</b>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Das Bild hängt auf der Wand.</d></div><div class="good">{{ICON:ok}}<d>Das Bild hängt an der Wand.</d></div>
+    <div class="why">عکس به دیوار «چسبیده» است، نه روی یک سطح افقی؛ پس <d>an</d>. <d>auf</d> یعنی روی یک سطح (میز، زمین). <d>über</d> یعنی بالا با فاصله، بدون تماس.</div></div></div>
+</section>
+
+<!-- =============================================================== 3 WECHSEL 2 -->
+<section class="page t-wechsel" data-name="W2">
+  <header class="ph"><span class="num">۳</span><div><h1>کدام حالت؟ نمودار تصمیم</h1><span class="sub"><d>Wo?</d> → <d>Dativ</d> · <d>Wohin?</d> → <d>Akkusativ</d></span></div><span class="tag">درس ۴ · گرامر ۱</span></header>
+  <div class="steps">
+    <div class="s"><span class="n">۱</span>بپرس: آیا کسی یا چیزی <b>به‌سمت جایی می‌رود</b>؟</div>
+    <div class="s"><span class="n">۲</span><b>نه</b> ← <d>Wo? → Dativ</d>.<br><b>بله</b> ← <d>Wohin? → Akkusativ</d>.</div>
+    <div class="s"><span class="n">۳</span>حالا حرف تعریف را بنویس (نمودار پایین را دنبال کن).</div>
+  </div>
+  <div class="card" style="padding:1.2mm 14mm">{{SVG:flow}}</div>
+  <div class="exp">
+    <p><b class="hl">چرا بعضی‌ها کوتاه می‌شوند؟</b> حرف اضافه و حرف تعریف اغلب به هم می‌چسبند. <d>im</d> همیشه <d>Dativ</d> است (<d>Ich bin im Wohnzimmer.</d> = در اتاق نشیمن هستم) و <d>ins</d> همیشه <d>Akkusativ</d> است (<d>Ich gehe ins Wohnzimmer.</d> = به اتاق نشیمن می‌روم).</p>
+  </div>
+  <div class="card" style="padding:1.2mm 14mm">{{SVG:contractions}}</div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی</b>فقط مذکر در Akkusativ عوض می‌شود: <d>der → den</d>. برای <d>das</d> و <d>die</d> هیچ چیز عوض نمی‌شود. ریتم Dativ را با آهنگ یاد بگیر: <d>dem – dem – der – den</d>.</p></div>
+  <div class="mist"><b class="t">{{ICON:warn}}اشتباه رایج: فعلِ حرکت + Dativ</b>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Ich gehe in der Küche.</d></div><div class="good">{{ICON:ok}}<d>Ich gehe in die Küche.</d></div>
+    <div class="why"><d>gehen</d> یعنی حرکت (<d>Wohin?</d>) ← <d>Akkusativ</d>.</div></div>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Das Buch liegt auf den Tisch.</d></div><div class="good">{{ICON:ok}}<d>Das Buch liegt auf dem Tisch.</d></div>
+    <div class="why"><d>liegen</d> یعنی حالت ثابت (<d>Wo?</d>) ← <d>Dativ</d>.</div></div></div>
+</section>
+
+<!-- =============================================================== 4 WECHSEL 3 -->
+<section class="page t-wechsel" data-name="W3">
+  <header class="ph"><span class="num">۴</span><div><h1>حرف تعریف‌ها و تصویر اتاق</h1><span class="sub">جدول <d>der → dem / den</d> · اتاق با برچسب</span></div><span class="tag">درس ۴ · گرامر ۱</span></header>
+  
+  <div class="card" style="padding:1.2mm 24mm">{{SVG:articles}}</div>
+  <div class="card" style="padding:1.2mm 20mm">{{SVG:room}}</div>
+  <div class="note" style="font-size:10.4pt;line-height:1.7"><b>جدول را از راست به چپ بخوان:</b> اسم ساده ← ثابت ← حرکت. در <d>Dativ</d> جمع، به آخر اسم <d>n</d> اضافه می‌شود (<d>Stühle → Stühlen</d>).</div>
+  <div class="chips"><span class="out">خارج از درس</span>
+    <span class="chp"><d class="art das">das Bild</d> تابلو</span><span class="chp"><d class="art der">der Tisch</d> میز</span><span class="chp"><d class="art die">die Lampe</d> لامپ</span><span class="chp"><d class="art die">die Flasche</d> بطری</span><span class="chp"><d class="art der">der Ball</d> توپ</span><span class="chp"><d class="art der">der Stuhl</d> صندلی</span><span class="chp"><d class="art der">der Schrank</d> کمد</span><span class="chp"><d class="art das">das Fenster</d> پنجره</span></div>
+  <div class="card">
+    <div class="ex"><d class="g"><span class="q1 qw">Wo?</span> Das Bild hängt über dem Sofa. &nbsp;·&nbsp; <span class="q1 qh2">Wohin?</span> Ich hänge das Bild über das Sofa.</d><span class="f">عکس بالای مبل آویزان است. ← عکس را بالای مبل آویزان می‌کنم.</span></div>
+  </div>
+  <div class="mini"><div class="mh"><span class="pill">مینی‌تست</span>۳ جای خالی (جواب‌ها: صفحه‌ی ۱۸)</div>
+    <div class="mi">
+      <div class="r"><b class="n">1</b><d>Das Auto steht vor ___ Haus.</d><span class="h">حالت ثابت (کجا؟)</span></div>
+      <div class="r"><b class="n">2</b><d>Ich stelle das Auto vor ___ Haus.</d><span class="h">حرکت (به کجا؟)</span></div>
+      <div class="r"><b class="n">3</b><d>Der Tisch steht zwischen ___ Stühlen.</d><span class="h">جمع، ثابت</span></div>
+    </div></div>
+</section>
+
+<!-- =============================================================== 5 VERBEN 1 -->
+<section class="page t-verben" data-name="V1">
+  <header class="ph"><span class="num">۵</span><div><h1>جفت‌فعل‌ها: کار ← نتیجه</h1><span class="sub"><d>stellen – stehen · legen – liegen · hängen – hängen</d></span></div><span class="tag">درس ۴ · گرامر ۲</span></header>
+  <div class="exp">
+    <p>برای «گذاشتن» و «بودن» در آلمانی <b>دو فعل جداگانه</b> داریم. اول <b class="hl">کار</b> است: من چیزی را می‌گذارم (<d>Wohin? → Akkusativ</d>). بعد <b class="hl">نتیجه</b> است: چیز همان‌جا هست (<d>Wo? → Dativ</d>).</p>
+    <p>مثل فارسی: «بطری را <b>می‌گذارم</b>» ← «بطری آن‌جا <b>ایستاده است</b>». سه شکل داریم: ایستاده، خوابیده، آویزان.</p>
+  </div>
+  <div class="card" style="padding:1.2mm 6mm">{{SVG:pair_stellen}}</div>
+  <div class="card" style="padding:1.2mm 6mm">{{SVG:pair_legen}}</div>
+  <div class="card" style="padding:1.2mm 6mm">{{SVG:pair_haengen}}</div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی: چطور تشخیص بدهم؟</b>بپرس «چه کسی کاری می‌کند؟». اگر <b>من</b> چیزی را جابه‌جا می‌کنم ← فعل کار (<d>stellen, legen, hängen</d>). اگر <b>چیز</b> خودش آن‌جاست ← فعل نتیجه (<d>stehen, liegen, hängen</d>).</p></div>
+</section>
+
+<!-- =============================================================== 6 VERBEN 2 -->
+<section class="page t-verben" data-name="V2">
+  <header class="ph"><span class="num">۶</span><div><h1>شکل‌های فعل: Präteritum و Perfekt</h1><span class="sub"><d>stellen · legen · hängen · verstecken</d> · <d>stehen · liegen</d></span></div><span class="tag">درس ۴ · گرامر ۲</span></header>
+  <div class="card" style="padding:1.2mm 25mm">{{SVG:weakstrong}}</div>
+  <table class="fm">
+    <thead><tr><th>Infinitiv</th><th>Präteritum</th><th>Perfekt</th><th>معنی و حالت</th></tr></thead>
+    <tbody>
+      <tr class="wh"><td>stellen</td><td>stellte</td><td>hat gestellt</td><td>(ایستاده) گذاشتن · <d>Wohin? → Akk.</d></td></tr>
+      <tr class="wh"><td>legen</td><td>legte</td><td>hat gelegt</td><td>(خوابیده) گذاشتن · <d>Wohin? → Akk.</d></td></tr>
+      <tr class="wh"><td>hängen</td><td>hängte</td><td>hat gehängt</td><td>آویزان کردن · <d>Wohin? → Akk.</d></td></tr>
+      <tr class="wh"><td>verstecken</td><td>versteckte</td><td>hat versteckt</td><td>پنهان کردن · <d>Wohin? → Akk.</d></td></tr>
+      <tr class="wo"><td>stehen</td><td>stand</td><td>hat gestanden</td><td>ایستاده بودن · <d>Wo? → Dativ</d></td></tr>
+      <tr class="wo"><td>liegen</td><td>lag</td><td>hat gelegen</td><td>خوابیده بودن · <d>Wo? → Dativ</d></td></tr>
+      <tr class="wo"><td>hängen</td><td>hing</td><td>hat gehangen</td><td>آویزان بودن · <d>Wo? → Dativ</d></td></tr>
+    </tbody>
+  </table>
+  <div class="exp">
+    <p><b class="hl"><d>verstecken</d></b> (پنهان کردن) هم یک «کار» است و منظم. پیشوند <d>ver-</d> دارد، پس در Perfekt <d>ge-</d> نمی‌گیرد.</p>
+    <div class="ex"><d class="g">Ich verstecke den Schlüssel im Küchenschrank. · Ich habe den Schlüssel versteckt.</d><span class="f">کلید را در کابینت پنهان می‌کنم. · کلید را پنهان کرده‌ام.</span></div>
+  </div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی</b>فعل‌های «کار» همگی <b>منظم</b>اند (<d>-te</d> و <d>ge…t</d>). فقط فعل‌های «نتیجه» <b>بی‌قاعده</b>اند و باید ستون‌شان را حفظ کنی: <d>stand, lag, hing</d>. فقط <d>hängen</d> دو شکل دارد: <d>hängte</d> (کار) و <d>hing</d> (نتیجه).</p></div>
+  <div class="mist"><b class="t">{{ICON:warn}}اشتباه رایج</b>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Das Buch legt auf dem Tisch.</d></div><div class="good">{{ICON:ok}}<d>Das Buch liegt auf dem Tisch.</d></div>
+    <div class="why"><d>legen</d> مفعول می‌خواهد (کسی چیزی را می‌گذارد). وقتی کتاب خودش آن‌جاست، می‌گوییم <d>liegen</d>.</div></div>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Ich habe das Bild gehangen.</d></div><div class="good">{{ICON:ok}}<d>Ich habe das Bild gehängt.</d></div>
+    <div class="why">«آویزان کردن» منظم است: <d>gehängt</d>. <d>gehangen</d> فقط برای «آویزان بودن» است.</div></div></div>
+  <div class="mini"><div class="mh"><span class="pill">مینی‌تست</span>۳ جای خالی (جواب‌ها: صفحه‌ی ۱۸)</div>
+    <div class="mi">
+      <div class="r"><b class="n">1</b><d>Ich ___ das Buch auf den Tisch. (legen / liegen)</d><span class="h">حرکت</span></div>
+      <div class="r"><b class="n">2</b><d>Das Buch ___ auf dem Tisch. (legen / liegen)</d><span class="h">حالت ثابت</span></div>
+      <div class="r"><b class="n">3</b><d>Die Lampe hat lange dort ___. (stehen, Perfekt)</d><span class="h">فعل قوی</span></div>
+    </div></div>
+</section>
+
+<!-- =============================================================== 7 POSSESSIV 1 -->
+<section class="page t-possessiv" data-name="P1">
+  <header class="ph"><span class="num">۷</span><div><h1>مالکیت: خانواده‌ی mein، dein، … euer</h1><span class="sub"><d>Possessivartikel</d> · <d>unser</d> · <d>euer</d></span></div><span class="tag">درس ۴ · گرامر ۳</span></header>
+  <div class="exp">
+    <p>کلمه‌ی مالکیت می‌گوید «مالِ چه کسی؟». برای هر ضمیر یک کلمه‌ی مالکیت داریم. در این درس دو تای تازه را یاد می‌گیریم: <b class="hl"><d>unser</d></b> (مالِ <b>ما</b>) و <b class="hl"><d>euer</d></b> (مالِ <b>شما</b> وقتی چند نفرید و دوستانه حرف می‌زنید).</p>
+  </div>
+  <div class="card" style="padding:1.2mm 14mm">{{SVG:family}}</div>
+  <div class="exp">
+    <p><b class="hl">چطور استفاده کنم؟</b> بعد از کلمه‌ی مالکیت اسم می‌آید و مثل <d>ein</d> پایان می‌گیرد. مالکیت با «مالک» می‌آید، نه با اسمِ بعدی: <d>euer Wagen</d> = ماشینِ شما (چند نفر)، <d>eure Katze</d> = گربه‌ی شما.</p>
+  </div>
+  <div class="card" style="padding:1.2mm 10mm">{{SVG:edrop}}</div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی: افتادن e در euer</b>وقتی پایان (<d>-e</d> یا <d>-en</d>) می‌گیرد، e میانی می‌افتد: <d>euer → eure, euren</d> (نه <d>euere</d>). در <d>unser</d> چیزی نمی‌افتد: <d>unsere, unseren</d>.</p></div>
+  <div class="mist"><b class="t">{{ICON:warn}}اشتباه رایج: <d>euer</d> و <d>Ihr</d> و <d>ihr</d></b>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Kinder, ist das Ihr Wagen?</d></div><div class="good">{{ICON:ok}}<d>Kinder, ist das euer Wagen?</d></div>
+    <div class="why">با بچه‌ها و دوستان صمیمی «شما» می‌شود <d>euer</d>. <d>Ihr</d> با <d>I</d> بزرگ برای شما به‌صورت رسمی است (مثلاً با مالک خانه).</div></div></div>
+</section>
+
+<!-- =============================================================== 8 POSSESSIV 2 -->
+<section class="page t-possessiv" data-name="P2">
+  <header class="ph"><span class="num">۸</span><div><h1>جدول کامل: unser و euer</h1><span class="sub"><d>Nominativ</d> · <d>Akkusativ</d> × مذکر · خنثی · مؤنث · جمع</span></div><span class="tag">درس ۴ · گرامر ۳</span></header>
+  <div class="exp"><p>جدول را ردیف‌به‌ردیف بخوان. فقط یک جای جدول فرق دارد: <b class="hl">مذکر در Akkusativ</b> پایان <d>-en</d> می‌گیرد. مؤنث و جمع همیشه <d>-e</d> می‌گیرند و خنثی هیچ پایانی ندارد.</p></div>
+  <table class="pc">
+    <thead><tr><th class="k"><d>euer</d></th><th class="m">مذکر (<d>der</d>)</th><th class="n">خنثی (<d>das</d>)</th><th class="f">مؤنث (<d>die</d>)</th><th class="p">جمع (<d>die</d>)</th></tr></thead>
+    <tbody>
+      <tr><td class="k"><d>Nominativ</d><br>کجا؟ فاعل</td><td class="m"><d>euer Wagen</d></td><td class="n"><d>euer Haus</d></td><td class="f"><d>eur<span class="en1">e</span> Katze</d></td><td class="p"><d>eur<span class="en1">e</span> Fahrräder</d></td></tr>
+      <tr><td class="k"><d>Akkusativ</d><br>مفعول / حرکت</td><td class="m"><d>eur<span class="en1">en</span> Wagen</d></td><td class="n"><d>euer Haus</d></td><td class="f"><d>eur<span class="en1">e</span> Katze</d></td><td class="p"><d>eur<span class="en1">e</span> Fahrräder</d></td></tr>
+    </tbody>
+  </table>
+  <table class="pc">
+    <thead><tr><th class="k"><d>unser</d></th><th class="m">مذکر</th><th class="n">خنثی</th><th class="f">مؤنث</th><th class="p">جمع</th></tr></thead>
+    <tbody>
+      <tr><td class="k"><d>Nominativ</d></td><td class="m"><d>unser Wagen</d></td><td class="n"><d>unser Haus</d></td><td class="f"><d>unser<span class="en1">e</span> Katze</d></td><td class="p"><d>unser<span class="en1">e</span> Fahrräder</d></td></tr>
+      <tr><td class="k"><d>Akkusativ</d></td><td class="m"><d>unser<span class="en1">en</span> Wagen</d></td><td class="n"><d>unser Haus</d></td><td class="f"><d>unser<span class="en1">e</span> Katze</d></td><td class="p"><d>unser<span class="en1">e</span> Fahrräder</d></td></tr>
+    </tbody>
+  </table>
+  <div class="cmpc">
+    <div class="c"><d class="big">unser</d>مالِ <b>ما</b> (<d>wir</d>).<br><d>Unser Wagen</d> = ماشین ما.</div>
+    <div class="c"><d class="big">euer</d>مالِ <b>شما</b> (<d>ihr</d>، چند نفر، دوستانه).<br><d>Euer Haus</d> = خانه‌ی شما.</div>
+    <div class="c"><d class="big">Ihr</d>مالِ <b>شما</b>، رسمی.<br><d>Ihr Schlüssel</d> = کلید شما (آقا / خانم).</div>
+  </div>
+  <div class="card">
+    <div class="h4">مثال‌ها</div>
+    <div class="exs" style="display:grid;grid-template-columns:1fr 1fr;gap:0 5mm">
+      <div class="ex"><d class="g">Euer Haus ist schön.</d><span class="f">خانه‌ی شما قشنگ است.</span></div>
+      <div class="ex"><d class="g">Wir stellen unseren Wagen vor das Haus.</d><span class="f">ماشین‌مان را جلوی خانه می‌گذاریم.</span></div>
+    </div>
+  </div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی</b>مالکیت را مثل <d>ein</d> بدان: <d>ein Wagen → einen Wagen</d>، پس <d>euer Wagen → euren Wagen</d>.</p></div>
+  <div class="mist"><b class="t">{{ICON:warn}}اشتباه رایج</b>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Wir sehen euer Wagen.</d></div><div class="good">{{ICON:ok}}<d>Wir sehen euren Wagen.</d></div>
+    <div class="why"><d>sehen</d> مفعول می‌خواهد؛ مذکر در Akkusativ ← <d>-en</d>.</div></div></div>
+  <div class="mini"><div class="mh"><span class="pill">مینی‌تست</span>۳ جای خالی (جواب‌ها: صفحه‌ی ۱۸)</div>
+    <div class="mi">
+      <div class="r"><b class="n">1</b><d>Das ist ___ Haus. (euer)</d><span class="h">خنثی، فاعل</span></div>
+      <div class="r"><b class="n">2</b><d>Wo ist ___ Katze? (euer)</d><span class="h">مؤنث</span></div>
+      <div class="r"><b class="n">3</b><d>Wir besuchen ___ Onkel. (unser)</d><span class="h">مذکر، مفعول</span></div>
+    </div></div>
+</section>
+
+<!-- =============================================================== 9 ORIENTIERUNG 1 -->
+<section class="page t-orient" data-name="O1">
+  <header class="ph"><span class="num">۹</span><div><h1>جهت‌ها و «کجا قرار دارد؟»</h1><span class="sub"><d>im Norden · im Süden · im Osten · im Westen · in der Mitte</d></span></div><span class="tag">درس ۴ · گرامر ۴</span></header>
+  <div class="exp">
+    <p>برای گفتنِ جای چیزی در شهر از <b class="hl"><d>im</d> + جهت</b> استفاده کن. چرا <d>im</d>؟ چون «کجا؟» ثابت است (<d>Dativ</d>) و جهت‌ها مذکرند: <d>in + dem = im</d>. «مرکز» مؤنث است، پس: <b class="hl"><d>in der Mitte</d></b>.</p>
+  </div>
+  <div class="card" style="padding:1.2mm 24mm">{{SVG:compass}}</div>
+  <div class="card">
+    <div class="h4">فعل liegen = «قرار داشتن»</div>
+    <table class="tbl2">
+      <thead><tr><th>Infinitiv</th><th>Präteritum</th><th>Perfekt</th><th>مثال</th></tr></thead>
+      <tbody><tr><td>liegen</td><td>lag</td><td>hat gelegen</td><td><d>Die Bäckerei liegt im Norden.</d> = نانوایی در شمال است.</td></tr></tbody>
+    </table>
+    <div class="ex"><d class="g">Das Hotel lag früher im Westen. · Es hat im Westen gelegen.</d><span class="f">هتل قبلاً در غرب بود.</span></div>
+  </div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی</b>در آلمانی «شرق» را با حرف <d>O</d> نشان می‌دهند (<d>Osten</d>)، نه <d>E</d>. چهار حرف نقشه: <d>N · O · S · W</d>.</p></div>
+  <div class="mist"><b class="t">{{ICON:warn}}اشتباه رایج</b>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Die Station liegt in die Mitte.</d></div><div class="good">{{ICON:ok}}<d>Die Station liegt in der Mitte.</d></div>
+    <div class="why"><d>liegen</d> = حالت ثابت (<d>Wo?</d>) ← <d>Dativ</d>؛ <d>die Mitte</d> مؤنث است ← <d>der</d>.</div></div></div>
+  <div class="mini"><div class="mh"><span class="pill">مینی‌تست</span>۳ جای خالی (جواب‌ها: صفحه‌ی ۱۹)</div>
+    <div class="mi">
+      <div class="r"><b class="n">1</b><d>Die Sonne geht ___ Osten auf. (in + dem)</d><span class="h">مذکر، ثابت</span></div>
+      <div class="r"><b class="n">2</b><d>Die Station liegt ___ Mitte.</d><span class="h">مؤنث، ثابت</span></div>
+      <div class="r"><b class="n">3</b><d>liegen – ___ – hat gelegen</d><span class="h">Präteritum</span></div>
+    </div></div>
+</section>
+
+<!-- =============================================================== 10 ORIENTIERUNG 2 -->
+<section class="page t-orient" data-name="O2">
+  <header class="ph"><span class="num">۱۰</span><div><h1>نقشه‌ی شهر: Wo liegt …?</h1><span class="sub"><d>Stadtplan</d> · شهرِ خیالی «Lindental»</span></div><span class="tag">درس ۴ · گرامر ۴</span></header>
+  <div class="exp"><p>این نقشه را خودم کشیده‌ام و اسم خیابان‌ها ساختگی‌اند. بالای نقشه = شمال. به نقشه نگاه کن و جواب بده: <d>Wo liegt …?</d> (… کجاست؟) ← <d>… liegt im / in der …</d></p></div>
+  <div class="card" style="padding:1.2mm 20mm">{{SVG:townmap}}</div>
+  <div class="card">
+    <div class="ex"><d class="g">Wo liegt die Bäckerei? – Die Bäckerei liegt im Norden.</d><span class="f">نانوایی کجاست؟ – نانوایی در شمال است.</span></div>
+    <div class="ex"><d class="g">Wo liegt der Gemüsehändler? – Er liegt im Westen.</d><span class="f">سبزی‌فروشی کجاست؟ – در غرب است.</span></div>
+    <div class="ex"><d class="g">Wo liegt die U-Bahn-Station? – Sie liegt in der Mitte, direkt an der Hauptstraße.</d><span class="f">ایستگاه مترو کجاست؟ – در مرکز است، درست کنار خیابان اصلی.</span></div>
+    <div class="ex"><d class="g">Wo liegt die S-Bahn-Station? – Sie liegt im Osten.</d><span class="f">ایستگاه اس‌بان کجاست؟ – در شرق است.</span></div>
+  </div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی</b>«<d>direkt</d>» یعنی «درست، بلافاصله»: <d>direkt neben dem Park</d> = درست کنار پارک. برای جای دقیق‌تر، جهت و <d>direkt</d> را با هم بگو.</p></div>
+  <div class="mini"><div class="mh"><span class="pill">مینی‌تست</span>۳ جای خالی (جواب‌ها: صفحه‌ی ۱۹)</div>
+    <div class="mi">
+      <div class="r"><b class="n">1</b><d>Der Gemüsehändler liegt ___ Westen.</d><span class="h">in + dem</span></div>
+      <div class="r"><b class="n">2</b><d>Die S-Bahn-Station liegt ___. (Osten)</d><span class="h">با نقشه</span></div>
+      <div class="r"><b class="n">3</b><d>Der Park hat im Süden ___. (liegen, Perfekt)</d><span class="h">Perfekt</span></div>
+    </div></div>
+</section>
+
+<!-- =============================================================== 11 KOMMUNIKATION -->
+<section class="page t-komm" data-name="K1">
+  <header class="ph"><span class="num">۱۱</span><div><h1>نظر دادن و تلفن برای اجاره</h1><span class="sub"><d>seine Meinung sagen</d> · <d>eine Wohnung mieten</d></span></div><span class="tag">درس ۴ · ارتباط</span></header>
+  <div class="exp"><p>برای نظر دادن، جمله‌ها از «خیلی منفی» تا «خیلی مثبت» مرتب شده‌اند. <d>doof</d> و <d>verrückt</d> تند هستند؛ وقتی مطمئن نیستی، ملایم شروع کن: <b class="hl"><d>Ich glaube, …</d></b> یا <b class="hl"><d>Also, ich denke, …</d></b>.</p></div>
+  <div class="card" style="padding:1.2mm 30mm">{{SVG:scale}}</div>
+  <div class="card" style="padding:1.2mm 26mm">{{SVG:phone}}</div>
+  <div class="gold">{{ICON:star}}<p><b class="t">نکته‌ی طلایی</b>پای تلفن فقط می‌شنویم: <d>Auf Wiederhören</d> (<d>hören</d> = شنیدن). رودررو می‌گوییم <d>Auf Wiedersehen</d> (<d>sehen</d> = دیدن).</p></div>
+  <div class="mist"><b class="t">{{ICON:warn}}اشتباه رایج</b>
+    <div class="mrow"><div class="bad">{{ICON:warn}}<d>Wie viel ist die Miete hoch?</d></div><div class="good">{{ICON:ok}}<d>Wie hoch ist die Miete?</d></div>
+    <div class="why">سؤالِ قیمت و اندازه با <d>Wie hoch …?</d> شروع می‌شود؛ <d>hoch</d> بلافاصله بعد از <d>Wie</d> می‌آید.</div></div></div>
+  <div class="mini"><div class="mh"><span class="pill">مینی‌تست</span>۳ پرسش (جواب‌ها: صفحه‌ی ۱۹)</div>
+    <div class="mi">
+      <div class="r"><b class="n">1</b><d>Positiv? a) Das ist doch gefährlich! b) Das würde ich gerne machen.</d><span class="h">a یا b</span></div>
+      <div class="r"><b class="n">2</b><d>Wie ___ ist die Miete?</d><span class="h">قیمت</span></div>
+      <div class="r"><b class="n">3</b><d>Ist das Zimmer frei? – Nein, tut mir ___.</d><span class="h">متأسفم</span></div>
+    </div></div>
+</section>
+
+<!-- =============================================================== 12 VOCAB 1 -->
+<section class="page t-wort" data-name="VOC1">
+  <header class="ph"><span class="num">۱۲</span><div><h1>واژه‌ها (۱): خانه و بخش‌های آن</h1><span class="sub"><d>Lernwortschatz</d> · درس ۴ · صفحه‌ی ۶۵ و ۶۶ کتاب</span></div><span class="tag">درس ۴ · واژه‌ها</span></header>
+  <div class="vlegend"><b>راهنما:</b>
+    <span class="lg"><d class="art der">der</d> مذکر</span><span class="lg"><d class="art die">die</d> مؤنث</span><span class="lg"><d class="art das">das</d> خنثی</span>
+    <span class="lg">سختی: <span class="dots" style="--g:#7e2a5e"><i class="on"></i><i></i><i></i><i></i><i></i></span> آسان ... <span class="dots" style="--g:#7e2a5e"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> سخت</span>
+    <span class="out">خارج از درس</span></div>
+  <div class="rowvis">
+    <div class="card" style="padding:1.2mm 2mm">{{SVG:house}}</div>
+    <div class="card" style="padding:1.2mm 2mm">{{SVG:counts}}</div>
+  </div>
+  {{VOCAB:Haus und Wohnung tauschen}}
+  {{VOCAB:Teile vom Haus|n}}
+  {{VOCAB:Natur, Wagen, iPad|n}}
+</section>
+
+<!-- =============================================================== 13 VOCAB 2 -->
+<section class="page t-wort" data-name="VOC2">
+  <header class="ph"><span class="num">۱۳</span><div><h1>واژه‌ها (۲): نقشه و وسایل خانه</h1><span class="sub"><d>Wo liegt …?</d> · <d>Was gibt es in der Wohnung?</d></span></div><span class="tag">درس ۴ · واژه‌ها</span></header>
+  {{VOCAB:Wo liegt …?}}
+  <div class="card" style="padding:1.2mm 2mm">{{SVG:furn}}</div>
+  {{VOCAB:Was gibt es in der Wohnung?|n}}
+</section>
+
+<!-- =============================================================== 14 VOCAB 3 -->
+<section class="page t-wort" data-name="VOC3">
+  <header class="ph"><span class="num">۱۴</span><div><h1>واژه‌ها (۳): اجاره و نظر دادن</h1><span class="sub"><d>eine Wohnung mieten</d> · <d>seine Meinung sagen</d></span></div><span class="tag">درس ۴ · واژه‌ها</span></header>
+  {{VOCAB:eine Wohnung mieten}}
+  {{VOCAB:seine Meinung sagen|n}}
+</section>
+
+<!-- =============================================================== 15 VOCAB 4 -->
+<section class="page t-wort" data-name="VOC4">
+  <header class="ph"><span class="num">۱۵</span><div><h1>واژه‌ها (۴): آشپزخانه و «کجا / به کجا»</h1><span class="sub"><d>in der Küche</d> · <d>Wo oder wohin?</d></span></div><span class="tag">درس ۴ · واژه‌ها</span></header>
+  <div class="card" style="padding:.8mm 28mm">{{SVG:kitchen}}</div>
+  {{VOCAB:in der Küche}}
+  {{VOCAB:Wo oder wohin?|n}}
+</section>
+
+<!-- =============================================================== 16 QUIZ 1 -->
+<section class="page t-plum" data-name="Q1">
+  <header class="ph"><span class="num">۱۶</span><div><h1>۲۰ پرسش (۱ تا ۱۰)</h1><span class="sub">جای خالی · انتخابی · جواب کوتاه · تصویری</span></div><span class="tag">آزمون</span></header>
+  <div class="qlegend"><b>رنگ دایره = موضوع:</b>
+    <span class="lg"><span class="sw" style="background:#1d4ed8"></span>حرف اضافه</span><span class="lg"><span class="sw" style="background:#0f766e"></span>فعل‌ها</span>
+    <span class="lg"><span class="sw" style="background:#c2410c"></span>مالکیت</span><span class="lg"><span class="sw" style="background:#15803d"></span>جهت</span>
+    <span class="lg"><span class="sw" style="background:#be123c"></span>ارتباط</span></div>
+  {{Q:1}}{{Q:2}}{{Q:3}}
+  <div class="qpic r">
+    <div class="card" style="padding:1mm 1.4mm;border-color:#1d4ed8"><div class="tsmall" style="text-align:center;font-weight:700;color:#1d4ed8">Bild A</div>{{SVG:room}}</div>
+    <div>{{Q:4}}{{Q:5}}</div>
+  </div>
+  {{Q:6}}{{Q:7}}{{Q:8}}{{Q:9}}{{Q:10}}
+</section>
+
+<!-- =============================================================== 17 QUIZ 2 -->
+<section class="page t-plum" data-name="Q2">
+  <header class="ph"><span class="num">۱۷</span><div><h1>۲۰ پرسش (۱۱ تا ۲۰)</h1><span class="sub">مالکیت · جهت و نقشه · ارتباط</span></div><span class="tag">آزمون</span></header>
+  {{Q:11}}{{Q:12}}{{Q:13}}{{Q:14}}{{Q:15}}
+  <div class="qpic m">
+    <div class="card" style="padding:1mm 1.4mm;border-color:#15803d"><div class="tsmall" style="text-align:center;font-weight:700;color:#15803d">Stadtplan B</div>{{SVG:townmap}}</div>
+    <div>{{Q:16}}{{Q:17}}</div>
+  </div>
+  {{Q:18}}{{Q:19}}{{Q:20}}
+</section>
+
+<!-- =============================================================== 18 ANSWERS 1 -->
+<section class="page t-plum" data-name="A1">
+  <header class="ph"><span class="num">۱۸</span><div><h1>پاسخ‌ها (۱ تا ۱۰) و مینی‌تست‌ها</h1><span class="sub">هر پاسخ یک توضیح کوتاه فارسی دارد</span></div><span class="tag">پاسخ</span></header>
+  {{A:1}}{{A:2}}{{A:3}}{{A:4}}{{A:5}}{{A:6}}{{A:7}}{{A:8}}{{A:9}}{{A:10}}
+  <div class="cvh" style="margin:1mm 0 0">پاسخ مینی‌تست‌ها: حرف اضافه، فعل‌ها، مالکیت</div>
+  <div class="ma">
+    <div class="m" style="--c:#1d4ed8"><i>حرف اضافه ۱</i><span class="de">dem</span><span class="t"><d>vor dem Haus</d>: ثابت ← <d>Dativ</d>، <d>das Haus</d> ← <d>dem</d>.</span></div>
+    <div class="m" style="--c:#1d4ed8"><i>حرف اضافه ۲</i><span class="de">das</span><span class="t">حرکت ← <d>Akkusativ</d>؛ خنثی تغییر نمی‌کند: <d>das</d>.</span></div>
+    <div class="m" style="--c:#1d4ed8"><i>حرف اضافه ۳</i><span class="de">den</span><span class="t">جمع در <d>Dativ</d>: <d>den Stühlen</d>.</span></div>
+    <div class="m" style="--c:#0f766e"><i>فعل ۱</i><span class="de">lege</span><span class="t">حرکت ← <d>legen</d>: <d>ich lege</d>.</span></div>
+    <div class="m" style="--c:#0f766e"><i>فعل ۲</i><span class="de">liegt</span><span class="t">حالت ثابت ← <d>liegen</d>: <d>es liegt</d>.</span></div>
+    <div class="m" style="--c:#0f766e"><i>فعل ۳</i><span class="de">gestanden</span><span class="t"><d>stehen – stand – hat gestanden</d>.</span></div>
+    <div class="m" style="--c:#c2410c"><i>مالکیت ۱</i><span class="de">euer</span><span class="t">خنثی (<d>das Haus</d>) بدون پایان: <d>euer Haus</d>.</span></div>
+    <div class="m" style="--c:#c2410c"><i>مالکیت ۲</i><span class="de">eure</span><span class="t">مؤنث: <d>euer + e = eure</d>.</span></div>
+    <div class="m" style="--c:#c2410c"><i>مالکیت ۳</i><span class="de">unseren</span><span class="t">مذکر در <d>Akkusativ</d>: <d>-en</d>.</span></div>
+  </div>
+</section>
+
+<!-- =============================================================== 19 ANSWERS 2 -->
+<section class="page t-plum" data-name="A2">
+  <header class="ph"><span class="num">۱۹</span><div><h1>پاسخ‌ها (۱۱ تا ۲۰) و مینی‌تست‌ها</h1><span class="sub">هر پاسخ یک توضیح کوتاه فارسی دارد</span></div><span class="tag">پاسخ</span></header>
+  {{A:11}}{{A:12}}{{A:13}}{{A:14}}{{A:15}}{{A:16}}{{A:17}}{{A:18}}{{A:19}}{{A:20}}
+  <div class="cvh" style="margin:1mm 0 0">پاسخ مینی‌تست‌ها: جهت و ارتباط</div>
+  <div class="ma">
+    <div class="m" style="--c:#15803d"><i>جهت ۱</i><span class="de">im</span><span class="t"><d>in + dem = im</d>: جهت‌ها مذکرند، ثابت.</span></div>
+    <div class="m" style="--c:#15803d"><i>جهت ۲</i><span class="de">in der</span><span class="t"><d>die Mitte</d> مؤنث، ثابت ← <d>der</d>.</span></div>
+    <div class="m" style="--c:#15803d"><i>جهت ۳</i><span class="de">lag</span><span class="t"><d>liegen – lag – hat gelegen</d>.</span></div>
+    <div class="m" style="--c:#15803d"><i>نقشه ۱</i><span class="de">im</span><span class="t">غرب مذکر است: <d>im Westen</d>.</span></div>
+    <div class="m" style="--c:#15803d"><i>نقشه ۲</i><span class="de">im Osten</span><span class="t">ایستگاه اس‌بان سمت راست نقشه است.</span></div>
+    <div class="m" style="--c:#15803d"><i>نقشه ۳</i><span class="de">gelegen</span><span class="t">Perfekt: <d>hat gelegen</d>.</span></div>
+    <div class="m" style="--c:#be123c"><i>ارتباط ۱</i><span class="de">b</span><span class="t"><d>Das würde ich gerne machen.</d> مثبت است.</span></div>
+    <div class="m" style="--c:#be123c"><i>ارتباط ۲</i><span class="de">hoch</span><span class="t"><d>Wie hoch ist die Miete?</d></span></div>
+    <div class="m" style="--c:#be123c"><i>ارتباط ۳</i><span class="de">leid</span><span class="t"><d>Nein, tut mir leid.</d> = نه، متأسفم.</span></div>
+  </div>
+</section>
+
+<!-- =============================================================== 20 CHEAT SHEET -->
+<section class="page t-plum last" data-name="CHEAT">
+  <header class="ph"><span class="num">۲۰</span><div><h1>برگه‌ی تقلب و فهرست آمادگی امتحان</h1><span class="sub"><d>Spickzettel</d> · یک صفحه برای مرور</span></div><span class="tag">پایان</span></header>
+  <div class="card" style="padding:1.2mm 6mm">{{SVG:cheat}}</div>
+  <div class="cvh" style="margin:0">فهرست آمادگی امتحان (تیک بزن)</div>
+  <div class="chk">
+    <div class="k" style="--c:#1d4ed8;--cl:#e8efff"><span class="cbx"></span><span>۹ حرف اضافه را با تصویر می‌گویم و <d>Wo? → Dativ</d>، <d>Wohin? → Akkusativ</d> را می‌دانم.</span></div>
+    <div class="k" style="--c:#1d4ed8;--cl:#e8efff"><span class="cbx"></span><span><d>im, ins, am, ans</d> و جدول <d>dem · dem · der · den</d> را بلدم.</span></div>
+    <div class="k" style="--c:#0f766e;--cl:#dcf5f1"><span class="cbx"></span><span>سه جفت‌فعل را جدا می‌کنم و ستون‌ها را می‌دانم: <d>gestellt, gelegt, gestanden, gelegen, gehangen</d>.</span></div>
+    <div class="k" style="--c:#c2410c;--cl:#ffedd5"><span class="cbx"></span><span><d>euer → eure, euren</d> و <d>unser → unsere, unseren</d> را درست می‌نویسم.</span></div>
+    <div class="k" style="--c:#15803d;--cl:#e3f6ea"><span class="cbx"></span><span>جهت‌ها را می‌گویم و روی نقشه جواب می‌دهم: <d>Wo liegt …?</d></span></div>
+    <div class="k" style="--c:#be123c;--cl:#ffe4ea"><span class="cbx"></span><span>نظر می‌دهم (منفی تا مثبت) و تلفنی درباره‌ی اجاره سؤال می‌کنم.</span></div>
+    <div class="k" style="--c:#7e2a5e;--cl:#f6e8f0"><span class="cbx"></span><span>واژه‌های دو صفحه‌ی <d>Lernwortschatz</d> را مرور کرده‌ام (اول نقطه‌ی ۱ و ۲).</span></div>
+    <div class="k" style="--c:#7e2a5e;--cl:#f6e8f0"><span class="cbx"></span><span>۲۰ پرسش را حل کرده‌ام و اشتباه‌هایم را با پاسخ‌ها مقایسه کرده‌ام.</span></div>
+  </div>
+</section>
+</body>
+</html>

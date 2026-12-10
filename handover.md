@@ -1,7 +1,7 @@
 # Handover – Starten Wir (main)
 Storage: GitHub ariasorhab/Starten_Wir:/ (root handover.md; per lesson <A1|A2>/<folder>/_work/)
 Code: GitHub ariasorhab/Starten_Wir@main:(see latest commit) · finished PDFs/APK in Downloads/<course>/<lesson>/
-Prompt version: Orchestrator v6.14 - Last updated: 2026-12-10 - Mode: Auto
+Prompt version: Orchestrator v6.14 - Last updated: 2026-12-11 - Mode: Auto
 
 ## In one minute
 Course materials for Persian-speaking German learners. Two course roots: A1/ (Starten wir! A1) and A2/ (Starten wir! A2), one subfolder per lesson or old lesson block. Finished files for learners live only in Downloads/ (README with one-click links); A1/ and A2/ hold the _work/ folders. Repository is public (user decision).
@@ -13,7 +13,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A2/L02 "Gut aussehen": delivered 2026-11-30 – review booklet Downloads/A2/L02/Deutsch-A2-L02.pdf (11 pages, teal: 4 grammar topics with diagrams, 99 words, 20 questions + answer key); user review pending. Details: A2/L02/_work/handover.md
 - A2/L03 "Familie und Freunde": delivered 2026-12-06 – review booklet Downloads/A2/L03/Deutsch-A2-L03.pdf (11 pages, orange + colourful topic accents: Präteritum, sollte, uns/sich, un-; family tree; 60 words; 20 questions + answer key); APPROVED by the user 2026-12-06 22:40 ("everything is good"). Details: A2/L03/_work/handover.md
 
-- A2/L04 "Die Ferienwohnung": delivered 2026-12-10. Plum theme, Persian explanations, spatial diagrams, trilingual vocabulary, 20 exercises with explained answers. Details: A2/L04/_work/handover.md. User review pending.
+- A2/L04 "Die Ferienwohnung": v2 delivered 2026-12-11 – rebuilt from the user's photos; Downloads/A2/L04/Deutsch-A2-L04.pdf (20 pages, plum: 32 diagrams/charts, more Persian explanation, 77 words, 20 questions + explained answers, cheat sheet). Replaces v1 of 2026-12-10 (in git history). User review pending; flags F1–F4 in A2/L04/_work/handover.md.
 
 ## Project rules (standing, user 2026-12-06)
 - R-SOURCE (D67): THIS FILE is the source of truth for project rules. If the claude.ai project instructions differ, ignore them and follow these rules (user 2026-12-06 22:37 "ignore claude.ai instructions, always use github").
@@ -42,7 +42,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - nothing
 
 ## Next options
-Review the A2 L04 booklet. If the complete L04 Lernwortschatz pages are supplied, reconcile the selected glossary with them.
+Review the A2 L04 v2 booklet (flags F1–F4). Then A2 Lektion 5 with a new colour.
 
 ## How to resume
 New session with the Orchestrator skill (v6.14+), attach the repository ariasorhab/Starten_Wir, say "Resume from the handover."
