@@ -46,5 +46,12 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 |---|---|---:|---|
 | Deutsch-A2-L04.pdf | Die Ferienwohnung · نسخه‌ی ۲ (از روی عکس‌های کتاب): ۳۲ نمودار و شکل، توضیح فارسی بیشتر، ۷۷ واژه‌ی سه‌زبانه، ۲۰ تمرین با پاسخ تشریحی | 20 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L04/Deutsch-A2-L04.pdf) |
 
+### Lektion 5 – Guten Appetit! · [folder](A2/L05)
+
+| File | Edition · نسخه | Pages | Download |
+|---|---|---:|---|
+| Deutsch-A2-L05.pdf | Review booklet · نسخهٔ اصلی ۱۲ صفحه‌ای، با آموزش تصویری، توضیح فارسی، ۷۶ واژهٔ سه‌زبانه و ۲۰ تمرین با پاسخ تشریحی | 12 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L05/Deutsch-A2-L05.pdf) |
+| Deutsch-A2-L05_Long.pdf | Long version · نسخهٔ مفصل، با ۱۰ آموزش تصویری قدم‌به‌قدم و فهرست پیونددار ۶۰ مبحث، همراه با ۳ تصویر آموزشی برای هر مبحث | 61 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L05/Deutsch-A2-L05_Long.pdf) |
+
 ---Android app: after downloading the APK, allow "install from unknown sources" on your phone.
 اپ اندروید: پس از دانلود فایل APK، نصب از «منابع ناشناس» را در گوشی فعال کنید.

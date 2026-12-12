@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "topic": "ضمیر فاعلی",
+    "instruction": "جای خالی را با ضمیر نامعین پر کنید.",
+    "prompt": "Sind noch Becher da? Ja, ___ steht neben der Kanne. (der Becher)",
+    "answer": "einer",
+    "why": "ضمیر به اسم مذکرِ der Becher اشاره می‌کند و فاعلِ steht است."
+  },
+  {
+    "id": 2,
+    "topic": "ضمیر فاعلی",
+    "instruction": "جای خالی را با ضمیر نامعین پر کنید.",
+    "prompt": "Wo sind die Gläser? ___ steht schon auf dem Tisch. (das Glas)",
+    "answer": "Eins",
+    "why": "ضمیر فاعل است و به اسم خنثیِ das Glas اشاره می‌کند."
+  },
+  {
+    "id": 3,
+    "topic": "ضمیر مفعولی",
+    "instruction": "جای خالی را با ضمیر نامعین پر کنید.",
+    "prompt": "Hast du eine Flasche Mineralwasser? Ja, ich habe noch ___ im Kühlschrank. (die Flasche)",
+    "answer": "eine",
+    "why": "ضمیر مفعول مستقیمِ habe است و به اسم مؤنثِ die Flasche اشاره می‌کند."
+  },
+  {
+    "id": 4,
+    "topic": "ضمیر مفعولی",
+    "instruction": "جای خالی را با ضمیر نامعین پر کنید.",
+    "prompt": "Brauchst du einen Teller? Ich hole dir ___. (der Teller)",
+    "answer": "einen",
+    "why": "ضمیر جانشین اسم مذکرِ der Teller و مفعول مستقیمِ hole است."
+  },
+  {
+    "id": 5,
+    "topic": "ضمیر جمع",
+    "instruction": "جای خالی را با ضمیر نامعین جمع پر کنید.",
+    "prompt": "Sollen wir Äpfel für den Obstsalat kaufen? Nein, wir haben noch ___ zu Hause.",
+    "answer": "welche",
+    "why": "ضمیر به Äpfel اشاره می‌کند و مفعول مستقیمِ haben است. شکل جمعِ آن welche است."
+  },
+  {
+    "id": 6,
+    "topic": "سفارش مؤدبانه",
+    "instruction": "شکل مناسبِ Konjunktiv II را بنویسید.",
+    "prompt": "Ich ___ gern ein Stück Apfelkuchen. (haben)",
+    "answer": "hätte",
+    "why": "با ich شکل hätte می‌آید. الگوی hätte gern برای سفارش مؤدبانه به کار می‌رود."
+  },
+  {
+    "id": 7,
+    "topic": "درخواست رسمی",
+    "instruction": "شکل مناسبِ Konjunktiv II را بنویسید.",
+    "prompt": "___ Sie mir bitte ein Glas Wasser bringen? (können)",
+    "answer": "Könnten",
+    "why": "برای خطاب رسمی به پیشخدمت از Könnten Sie …? استفاده می‌کنیم."
+  },
+  {
+    "id": 8,
+    "topic": "درخواست دوستانه",
+    "instruction": "شکل مناسبِ Konjunktiv II را بنویسید.",
+    "prompt": "___ du bitte Brot für die Party mitbringen? (können)",
+    "answer": "Könntest",
+    "why": "در خطاب دوستانه به یک نفر، du با könntest می‌آید."
+  },
+  {
+    "id": 9,
+    "topic": "شرط فرضی",
+    "instruction": "شکل مناسبِ Konjunktiv II را بنویسید.",
+    "prompt": "Wenn Mia mehr Zeit ___, würde sie die Suppe selbst kochen. (haben)",
+    "answer": "hätte",
+    "why": "فاعل Mia سوم‌شخص مفرد است و جمله دربارهٔ یک موقعیت فرضی حرف می‌زند."
+  },
+  {
+    "id": 10,
+    "topic": "پیشنهاد برای خرید",
+    "instruction": "شکل مناسبِ Konjunktiv II را بنویسید.",
+    "prompt": "Wir ___ den Saft schon heute kaufen. (können)",
+    "answer": "könnten",
+    "why": "پیشنهاد با Konjunktiv II بیان شده و فاعل wir شکل könnten می‌گیرد."
+  },
+  {
+    "id": 11,
+    "topic": "واژه‌های بسته‌بندی",
+    "instruction": "واژهٔ مناسب را از میان گزینه‌ها انتخاب کنید.",
+    "prompt": "Die Zahnpasta ist in einer ___. (Flasche / Tüte / Tube)",
+    "answer": "Tube",
+    "why": "در این جمله خمیردندان در تیوب است. برای این نوع بسته‌بندی از Tube استفاده می‌کنیم."
+  },
+  {
+    "id": 12,
+    "topic": "مقدار خرید",
+    "instruction": "مقدار درست را از میان گزینه‌ها انتخاب کنید.",
+    "prompt": "Für den Kartoffelsalat brauche ich 1.000 Gramm Kartoffeln. Ich kaufe also ___ Kartoffeln. (ein Kilo / ein Liter / eine Dose)",
+    "answer": "ein Kilo",
+    "why": "هزار گرم برابر با یک کیلوگرم است."
+  },
+  {
+    "id": 13,
+    "topic": "بسته‌بندی فلزی",
+    "instruction": "واژهٔ مناسب را از میان گزینه‌ها انتخاب کنید.",
+    "prompt": "Der Mais ist in einer ___ aus Metall. (Tüte / Dose / Flasche)",
+    "answer": "Dose",
+    "why": "Dose در اینجا به قوطی فلزیِ ذرت اشاره دارد."
+  },
+  {
+    "id": 14,
+    "topic": "کم کردن زباله",
+    "instruction": "گزینه‌ای را بردارید که زبالهٔ کمتری تولید می‌کند.",
+    "prompt": "Nina benutzt ihre Einkaufstasche jede Woche wieder. Sie muss deshalb beim Einkaufen ___. (keine neue Tüte kaufen / mehr Tüten kaufen)",
+    "answer": "keine neue Tüte kaufen",
+    "why": "نینا دوباره از ساکش استفاده می‌کند و به کیسهٔ تازه نیاز ندارد."
+  },
+  {
+    "id": 15,
+    "topic": "خواندن فهرست خرید",
+    "instruction": "مقدار کل آب‌میوه را به آلمانی بنویسید.",
+    "prompt": "Auf der Einkaufsliste stehen zwei Flaschen Apfelsaft. In jeder Flasche ist ein Liter. Wie viel Apfelsaft brauchen wir insgesamt?",
+    "answer": "zwei Liter Apfelsaft",
+    "why": "دو بطریِ یک‌لیتری روی هم دو لیتر آب‌میوه می‌شوند."
+  },
+  {
+    "id": 16,
+    "topic": "دعوت به رستوران",
+    "instruction": "یک دعوت دوستانه با Möchtest du بنویسید.",
+    "prompt": "Du willst mit Lea am Freitag im Restaurant essen. Lade sie ein.",
+    "answer": "Möchtest du am Freitag mit mir im Restaurant essen?",
+    "why": "این پاسخ نمونه، دعوت را با Möchtest du مطرح می‌کند و زمان و مکان را می‌گوید."
+  },
+  {
+    "id": 17,
+    "topic": "سفارش غذا",
+    "instruction": "با Ich hätte gern یک سفارش مؤدبانه بنویسید.",
+    "prompt": "Du bist im Restaurant. Bestelle eine Gemüsesuppe.",
+    "answer": "Ich hätte gern eine Gemüsesuppe.",
+    "why": "هستهٔ این پاسخ نمونه Ich hätte gern است و بعد از آن نام غذا می‌آید."
+  },
+  {
+    "id": 18,
+    "topic": "درخواست صورت‌حساب",
+    "instruction": "با Könnten Sie یک درخواست مؤدبانه بنویسید.",
+    "prompt": "Ihr seid zu zweit im Restaurant und wollt gehen. Bitte um die Rechnung für euch beide.",
+    "answer": "Könnten Sie uns bitte die Rechnung bringen?",
+    "why": "در این پاسخ نمونه، uns به هر دو نفر اشاره می‌کند و Rechnung یعنی صورت‌حساب."
+  },
+  {
+    "id": 19,
+    "topic": "پرداخت جداگانه",
+    "instruction": "پاسخ کوتاه مهمان را از میان گزینه‌ها انتخاب کنید.",
+    "prompt": "Der Kellner fragt: „Zahlen Sie zusammen oder getrennt?“ Jede Person möchte nur ihr eigenes Essen bezahlen. (Zusammen, bitte. / Getrennt, bitte.)",
+    "answer": "Getrennt, bitte.",
+    "why": "getrennt یعنی جداگانه. هر نفر هزینهٔ غذای خودش را می‌پردازد."
+  },
+  {
+    "id": 20,
+    "topic": "انعام در رستوران",
+    "instruction": "عبارت مناسب را از میان گزینه‌ها انتخاب کنید.",
+    "prompt": "Die Rechnung beträgt 18 Euro. Du gibst dem Kellner 20 Euro und möchtest kein Wechselgeld zurück. Was sagst du? (Stimmt so. / Mit Karte, bitte.)",
+    "answer": "Stimmt so.",
+    "why": "با Stimmt so می‌گویید که پیشخدمت می‌تواند بقیهٔ پول را به‌عنوان انعام نگه دارد."
+  }
+]

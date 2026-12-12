@@ -1,0 +1,87 @@
+.compact-page { gap: 2.65mm; }
+.compact-page .page-head { min-height: 20mm; }
+.compact-page .page-head h1 { font-size: 18.1pt; }
+.compact-page .panel { padding: 2.25mm 2.85mm; }
+.compact-page .panel h2 { font-size: 12.1pt; }
+.compact-page .guide-scene-card { padding: 1.3mm 1.7mm; }
+.compact-page .guide-picture { min-width: 13.5mm; min-height: 13.5mm; padding: .5mm 1.3mm; }
+.compact-page .guide-picture .icon { width: 11.6mm; height: 11.6mm; }
+.compact-page .guide-picture.picture-count-2 .icon { width: 10mm; height: 10mm; }
+.compact-page .guide-picture.picture-count-3 .icon { width: 8.6mm; height: 8.6mm; }
+.compact-page .guide-picture.picture-count-4 .icon { width: 6mm; height: 8mm; }
+.compact-page .guide-word { min-height: 8.4mm; }
+.compact-page .guide-rule { padding-block: 1.5mm; }
+.compact-page .guide-rule p { font-size: 10.85pt; line-height: 1.46; }
+.compact-page .guide-board { padding-block: 1.35mm; }
+.compact-page .guide-check { font-size: 10.15pt; }
+.compact-page .guide-check > div { padding: 1.5mm 2.6mm; }
+.compact-cover .hero { padding: 6mm 6.5mm 4mm; }
+.compact-cover .hero h1 { font-size: 34pt; margin-top: 1mm; }
+.compact-cover .hero-art { max-height: 55mm; margin-top: 1mm; }
+.compact-map { align-items: stretch; }
+.compact-map .map-card { display: flex; flex-direction: column; justify-content: center; gap: .75mm; }
+.compact-map .map-card:nth-child(1) { background: #e8f4dc; }
+.compact-map .map-card:nth-child(2) { background: #fff0c8; border-color: #e9d8a4; color: #75521a; }
+.compact-map .map-card:nth-child(3) { background: #e6f1fc; border-color: #cddff1; color: #345b82; }
+.compact-map .map-card:nth-child(4) { background: #ffe8ec; border-color: #ecd2d9; color: #8d3b51; }
+.compact-line {
+  display: grid;
+  grid-template-columns: minmax(0,1.08fr) minmax(0,1fr);
+  gap: 1.9mm;
+  border-radius: 2.7mm;
+  border: .3mm solid var(--edge);
+  background: var(--pale);
+  padding: 1.55mm 2.2mm;
+  align-items: center;
+  font-size: 10.45pt;
+  line-height: 1.4;
+}
+.compact-line .de { text-align: left; }
+.compact-forms { direction: ltr; text-align: center; table-layout: fixed; font-size: 9.8pt; line-height: 1.3; }
+.compact-forms th, .compact-forms td { text-align: center; padding: .8mm 1mm; }
+.compact-forms tr:nth-child(even) td { background: var(--pale); }
+.compact-forms .haben { background: #e6f2de; color: #356648; }
+.compact-forms .konnen { background: #ffe8ee; color: #893b51; }
+.compact-forms th:first-child { width: 19mm; }
+.compact-caption { color: var(--muted); font-size: 9.85pt; line-height: 1.4; margin-top: 1mm; }
+.compact-page .forms th, .compact-page .forms td { padding: 1mm 1.7mm; }
+.compact-page .route-node { padding: 1.55mm 1.9mm; }
+.compact-page .route-start { padding: 1.55mm 2mm; }
+.compact-page .route-connector { height: 5.3mm; }
+.compact-page .example { padding: 1.5mm 2.5mm; }
+.compact-page .example-grid { gap: 1.6mm; }
+.compact-page .lead { font-size: 11.4pt; line-height: 1.54; }
+.compact-page .bill .amount { padding: 1.7mm 2.4mm; }
+.compact-menu .dish { padding-block: 1.25mm; }
+.compact-turns { display: grid; gap: 1.1mm; }
+.compact-turns .turn { padding: 1.35mm 2.5mm; }
+.compact-turns .turn .de { font-size: 10.6pt; }
+.compact-turns .turn .fa { font-size: 9.8pt; line-height: 1.4; }
+.compact-vocab-page .compact-vocab-note { margin: 0; font-size: 10.3pt; }
+.compact-vocab-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 2.35mm; align-items: start; direction: rtl; }
+.compact-vocab-section { min-width: 0; border: .35mm solid var(--edge); border-radius: 3mm; overflow: hidden; }
+.compact-vocab-section h2 { padding: 1.8mm 2mm; background: var(--ac); color: #fff; font-size: 12.2pt; font-weight: 700; }
+.compact-vocab-section h2 .de { font-size: 9.5pt; display: block; opacity: .93; margin-top: .5mm; }
+.compact-vocab-section .vocab { font-size: 9.25pt; line-height: 1.34; }
+.compact-vocab-section .vocab th, .compact-vocab-section .vocab td { padding: .95mm 1.13mm; vertical-align: middle; }
+.compact-vocab-section .vocab th { background: var(--pale); color: var(--ac); border-radius: 0; font-size: 9pt; }
+.compact-vocab-section .vocab .fa { font-size: 9.35pt; }
+.compact-vocab-section .vocab .rank-chip { width: 4.3mm; height: 4.3mm; font-size: 8.2pt; }
+.compact-vocab-section .vocab td.has-rank { white-space: normal; }
+.compact-vocab-section .vocab td.has-rank > .rank-chip { margin-inline-end: .6mm; vertical-align: middle; }
+.compact-vocab-section .vocab td .extra { font-size: 8.8pt; }
+.compact-vocab-section .vocab-pictures { margin: 1.6mm 1.4mm; }
+.compact-vocab-section .vocab-pictures .grid { gap: .8mm; }
+.compact-vocab-section .vocab-symbol { grid-template-columns: 1fr; justify-items: center; gap: .5mm; padding: .9mm .4mm; text-align: center; }
+.compact-vocab-section .vocab-symbol .icon { width: 7mm; height: 7mm; }
+.compact-vocab-section .vocab-symbol .de { text-align: center; font-size: 8.5pt; }
+.compact-vocab-section .vocab-symbol small { font-size: 8pt; }
+.compact-quiz-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2.8mm; align-items: start; }
+.compact-quiz-col { min-width: 0; display: grid; gap: 1.05mm; }
+.compact-quiz-col h2 { color: var(--ac); font-size: 11.25pt; border-bottom: .28mm solid var(--edge); padding-bottom: .7mm; }
+.compact-quiz-col .question, .compact-quiz-col .answer { grid-template-columns: 5.5mm minmax(0,1fr); gap: 1.4mm; padding: 1.1mm 1.65mm; border-radius: 2.15mm; }
+.compact-quiz-col .num { width: 5.4mm; height: 5.4mm; font-size: 8.8pt; }
+.compact-quiz-col .instruction, .compact-quiz-col .reason { font-size: 9.45pt; line-height: 1.27; }
+.compact-quiz-col .prompt, .compact-quiz-col .solution { font-size: 9.65pt; line-height: 1.26; margin-top: .45mm; }
+.compact-quiz-col .writing-line { margin-top: .85mm; width: 70%; }
+.compact-source { font-size: 8.8pt; line-height: 1.4; color: var(--muted); }

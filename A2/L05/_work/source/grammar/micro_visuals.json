@@ -1,0 +1,667 @@
+[
+  {
+    "title": "سفارش یک نفر",
+    "de": "Ich hätte gern",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "ساخت سفارش",
+        "nodes": [
+          "Ich",
+          "hätte gern",
+          "einen Tee"
+        ],
+        "caption": "بعد از hätte gern نوشیدنی یا غذا را نام ببرید."
+      },
+      {
+        "kind": "matrix",
+        "title": "دو سفارش",
+        "nodes": [
+          "ein Tee",
+          "einen Tee",
+          "eine Suppe",
+          "eine Suppe"
+        ],
+        "caption": "در جای مفعول، ein Tee به einen Tee تبدیل می‌شود."
+      },
+      {
+        "kind": "fork",
+        "title": "انتخاب سفارش",
+        "nodes": [
+          "Ich hätte gern …",
+          "ein Brötchen",
+          "ein Glas Wasser"
+        ],
+        "caption": "همین شروع را برای غذا یا نوشیدنی به کار ببرید."
+      }
+    ]
+  },
+  {
+    "title": "سفارش گروه و خطاب رسمی",
+    "de": "Wir hätten gern · Sie hätten",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "سفارش گروهی",
+        "nodes": [
+          "Wir",
+          "hätten gern",
+          "zwei Salate"
+        ],
+        "caption": "با wir از hätten استفاده کنید."
+      },
+      {
+        "kind": "matrix",
+        "title": "گوینده و مخاطب",
+        "nodes": [
+          "wir",
+          "hätten",
+          "Sie",
+          "hätten"
+        ],
+        "caption": "wir و Sie رسمی هر دو با hätten می‌آیند."
+      },
+      {
+        "kind": "tiles",
+        "title": "دو نقش در رستوران",
+        "nodes": [
+          "Was hätten Sie gern?",
+          "Wir hätten gern Tee."
+        ],
+        "caption": "پیشخدمت با Sie می‌پرسد و گروه با wir پاسخ می‌دهد."
+      }
+    ]
+  },
+  {
+    "title": "شرط و نتیجهٔ فرضی",
+    "de": "Wenn … hätte, würde …",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "ترتیب شرط و نتیجه",
+        "nodes": [
+          "Wenn ich Zeit hätte,",
+          "würde ich kochen."
+        ],
+        "caption": "در بخش شرطیِ شروع‌شده با wenn، hätte در پایان می‌آید."
+      },
+      {
+        "kind": "fork",
+        "title": "از فرض تا نتیجه",
+        "nodes": [
+          "یک موقعیت فرضی",
+          "شرط با hätte",
+          "نتیجه با würde"
+        ],
+        "caption": "hätte داشتنِ فرضی را می‌رساند و würde به ساخت نتیجه کمک می‌کند."
+      },
+      {
+        "kind": "matrix",
+        "title": "فعل و کاربرد",
+        "nodes": [
+          "Zeit hätte",
+          "داشتن وقت",
+          "würde kochen",
+          "آشپزی در آن حالت"
+        ],
+        "caption": "در نتیجه، مصدرِ kochen در پایان جمله می‌آید."
+      }
+    ]
+  },
+  {
+    "title": "درخواست از پیشخدمت",
+    "de": "Könnten Sie …?",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "ساخت درخواست",
+        "nodes": [
+          "Könnten Sie",
+          "bitte die Karte",
+          "bringen?"
+        ],
+        "caption": "Könnten Sie پرسش رسمی را می‌سازد و مصدر در پایان می‌آید."
+      },
+      {
+        "kind": "matrix",
+        "title": "دو کار برای درخواست",
+        "nodes": [
+          "die Rechnung",
+          "bringen",
+          "die Suppe",
+          "empfehlen"
+        ],
+        "caption": "نام چیز و مصدر را عوض کنید تا درخواست دیگری بسازید."
+      },
+      {
+        "kind": "tiles",
+        "title": "سه جزء درخواست",
+        "nodes": [
+          "Könnten Sie",
+          "mir bitte",
+          "helfen?"
+        ],
+        "caption": "در این درخواست، mir یعنی «به من» و bitte یعنی «لطفاً»."
+      }
+    ]
+  },
+  {
+    "title": "درخواست از دوست یا دوستان",
+    "de": "Könntest du · Könntet ihr",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "درخواست از چند دوست",
+        "nodes": [
+          "Könntet ihr",
+          "die Teller",
+          "holen?"
+        ],
+        "caption": "ihr برای خطاب دوستانه به چند نفر است."
+      },
+      {
+        "kind": "matrix",
+        "title": "مخاطب و شکل فعل",
+        "nodes": [
+          "du",
+          "könntest",
+          "ihr",
+          "könntet"
+        ],
+        "caption": "شکل فعل با تعداد مخاطبانِ دوستانه تغییر می‌کند."
+      },
+      {
+        "kind": "fork",
+        "title": "انتخاب بر اساس مخاطب",
+        "nodes": [
+          "درخواست دوستانه",
+          "Könntest du …?",
+          "Könntet ihr …?"
+        ],
+        "caption": "برای یک دوست du و برای چند دوست ihr را انتخاب کنید."
+      }
+    ]
+  },
+  {
+    "title": "اجازه گرفتن برای خود",
+    "de": "Könnte ich …?",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "ساخت پرسش",
+        "nodes": [
+          "Könnte ich",
+          "hier",
+          "sitzen?"
+        ],
+        "caption": "با Könnte ich برای نشستنِ خودتان اجازه می‌گیرید."
+      },
+      {
+        "kind": "fork",
+        "title": "انتخاب کاری که می‌خواهید",
+        "nodes": [
+          "Könnte ich …?",
+          "mit Karte zahlen",
+          "am Fenster sitzen"
+        ],
+        "caption": "در هر دو درخواست گوینده می‌خواهد خودش کاری انجام دهد."
+      },
+      {
+        "kind": "matrix",
+        "title": "فاعل و انجام‌دهنده",
+        "nodes": [
+          "Könnte ich …?",
+          "خودم",
+          "Könnten Sie …?",
+          "مخاطب رسمی"
+        ],
+        "caption": "فاعل نشان می‌دهد چه کسی قرار است کار را انجام دهد."
+      }
+    ]
+  },
+  {
+    "title": "بیان احتمال و پیشنهاد",
+    "de": "Vermutung · Vorschlag",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "دو کاربرد",
+        "nodes": [
+          "könnte / könnten",
+          "احتمال",
+          "پیشنهاد"
+        ],
+        "caption": "موقعیت مشخص می‌کند جمله احتمال را می‌رساند یا پیشنهادی برای عمل می‌دهد."
+      },
+      {
+        "kind": "matrix",
+        "title": "نشانه‌های بافت",
+        "nodes": [
+          "schon geschlossen sein",
+          "احتمالِ بسته بودن",
+          "früher gehen",
+          "پیشنهادِ زودتر رفتن"
+        ],
+        "caption": "بسته بودن وضعیتی است که حدس می‌زنیم و زودتر رفتن کاری است که پیشنهاد می‌دهیم."
+      },
+      {
+        "kind": "tiles",
+        "title": "دو جملهٔ نمونه",
+        "nodes": [
+          "Der Laden könnte zu sein.",
+          "Wir könnten früher gehen."
+        ],
+        "caption": "گوینده در جملهٔ اول دربارهٔ باز یا بسته بودن مغازه حدس می‌زند. در جملهٔ دوم کاری را پیشنهاد می‌دهد."
+      }
+    ]
+  },
+  {
+    "title": "جای فعل در پرسش بله‌وخیر",
+    "de": "Ja/Nein-Frage · Infinitiv",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "جملهٔ خبری",
+        "nodes": [
+          "Wir könnten",
+          "draußen",
+          "essen."
+        ],
+        "caption": "در این جملهٔ خبری، könnte با wir به صورت könnten پس از فاعل می‌آید."
+      },
+      {
+        "kind": "tiles",
+        "title": "ترتیب پرسش",
+        "nodes": [
+          "Könnten",
+          "wir draußen",
+          "essen?"
+        ],
+        "caption": "در پرسش بله‌وخیر، könnten به آغاز می‌رود و مصدر در پایان می‌ماند."
+      },
+      {
+        "kind": "matrix",
+        "title": "جای دو فعل در پرسش",
+        "nodes": [
+          "آغاز پرسش",
+          "Könnten",
+          "پایان پرسش",
+          "essen?"
+        ],
+        "caption": "فعل صرف‌شده در آغاز و مصدر در پایان است."
+      }
+    ]
+  },
+  {
+    "title": "پیدا کردن فاعل",
+    "de": "Das Subjekt · Nominativ",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "از پرسش تا حالت",
+        "nodes": [
+          "Wer oder was?",
+          "Der Teller.",
+          "Nominativ"
+        ],
+        "caption": "پرسش «چه کسی یا چه چیزی؟» را دربارهٔ فعل بپرسید تا فاعل را پیدا کنید."
+      },
+      {
+        "kind": "matrix",
+        "title": "اسم و ضمیر فاعلی",
+        "nodes": [
+          "Der Teller steht hier.",
+          "Einer steht hier.",
+          "Die Tasse steht hier.",
+          "Eine steht hier."
+        ],
+        "caption": "با جایگزینی اسم با ضمیر، نقش فاعلی آن حفظ می‌شود."
+      },
+      {
+        "kind": "tiles",
+        "title": "فاعل پس از فعل",
+        "nodes": [
+          "Heute",
+          "steht",
+          "einer",
+          "auf dem Tisch."
+        ],
+        "caption": "اینجا einer فاعل است، با اینکه در آغاز جمله نیامده است."
+      }
+    ]
+  },
+  {
+    "title": "پیدا کردن مفعول مستقیم",
+    "de": "Das Objekt · Akkusativ",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "از پرسش تا حالت",
+        "nodes": [
+          "Wen oder was?",
+          "Den Teller.",
+          "Akkusativ"
+        ],
+        "caption": "با پرسش «چه کسی را یا چه چیزی را؟» می‌توانید مفعول مستقیم را پیدا کنید."
+      },
+      {
+        "kind": "matrix",
+        "title": "مفعول با اسم و ضمیر",
+        "nodes": [
+          "Ich hole einen Teller.",
+          "Ich hole einen.",
+          "Ich hole eine Gabel.",
+          "Ich hole eine."
+        ],
+        "caption": "در هر دو ردیف، ضمیر مفعول مستقیمِ hole است."
+      },
+      {
+        "kind": "tiles",
+        "title": "فاعل و دو مفعول",
+        "nodes": [
+          "Ich",
+          "hole",
+          "dir",
+          "einen."
+        ],
+        "caption": "Ich فاعل است، dir یعنی «برای تو» و einen همان چیزی است که می‌آورم."
+      }
+    ]
+  },
+  {
+    "title": "ضمیر اسم مذکر",
+    "de": "der · einer · einen",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "انتخاب شکل ضمیر",
+        "nodes": [
+          "der Löffel",
+          "Nom. → einer",
+          "Akk. → einen"
+        ],
+        "caption": "برای اسم مذکر، تغییر نقش از فاعل به مفعول مستقیم شکل ضمیر را عوض می‌کند."
+      },
+      {
+        "kind": "matrix",
+        "title": "فاعل و مفعول در جمله",
+        "nodes": [
+          "Einer liegt hier.",
+          "فاعل",
+          "Ich hole einen.",
+          "مفعول مستقیم"
+        ],
+        "caption": "einer به کسی یا چیزی اشاره می‌کند که فاعل است. einen مفعول مستقیم است."
+      },
+      {
+        "kind": "tiles",
+        "title": "تکرار اسم و جایگزینی",
+        "nodes": [
+          "ein Löffel",
+          "einer",
+          "einen Löffel",
+          "einen"
+        ],
+        "caption": "اگر اسم را حذف کنید، در فاعل einer و در مفعول einen می‌آید."
+      }
+    ]
+  },
+  {
+    "title": "ضمیر اسم مؤنث",
+    "de": "die · eine",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "یک شکل در دو نقش",
+        "nodes": [
+          "die Serviette",
+          "Nom. → eine",
+          "Akk. → eine"
+        ],
+        "caption": "برای اسم مؤنثِ مفرد، شکل ضمیر در هر دو حالت eine است."
+      },
+      {
+        "kind": "matrix",
+        "title": "تفاوت جایگاه و نقش",
+        "nodes": [
+          "Eine liegt hier.",
+          "فاعل",
+          "Ich nehme eine.",
+          "مفعول مستقیم"
+        ],
+        "caption": "فعل و ساخت جمله نقش eine را مشخص می‌کنند."
+      },
+      {
+        "kind": "chain",
+        "title": "از اسم تا ضمیر",
+        "nodes": [
+          "die Serviette",
+          "eine Serviette",
+          "eine"
+        ],
+        "caption": "وقتی می‌دانیم دربارهٔ دستمال‌سفره حرف می‌زنیم، ضمیر eine کافی است."
+      }
+    ]
+  },
+  {
+    "title": "ضمیر اسم خنثی",
+    "de": "das · eins",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "یک شکل در دو نقش",
+        "nodes": [
+          "das Glas",
+          "Nom. → eins",
+          "Akk. → eins"
+        ],
+        "caption": "برای اسم خنثیِ مفرد، eins می‌تواند فاعل یا مفعول مستقیم باشد."
+      },
+      {
+        "kind": "matrix",
+        "title": "دو نقش در جمله",
+        "nodes": [
+          "Eins steht dort.",
+          "فاعل",
+          "Ich spüle eins.",
+          "مفعول مستقیم"
+        ],
+        "caption": "هر دو ضمیر به das Glas برمی‌گردند."
+      },
+      {
+        "kind": "chain",
+        "title": "از اسم تا ضمیر",
+        "nodes": [
+          "das Glas",
+          "ein Glas",
+          "eins"
+        ],
+        "caption": "وقتی اسم معلوم است، می‌توان ein Glas را با eins جایگزین کرد."
+      }
+    ]
+  },
+  {
+    "title": "ضمیر نامعینِ جمع",
+    "de": "welche · Plural",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "دو جایگاه در جمله",
+        "nodes": [
+          "die Orangen",
+          "Nom. → welche",
+          "Akk. → welche"
+        ],
+        "caption": "شکل ضمیر جمع در نقش فاعل و مفعول مستقیم یکی است."
+      },
+      {
+        "kind": "matrix",
+        "title": "فاعل و مفعول در جمله",
+        "nodes": [
+          "Hier liegen welche.",
+          "فاعل",
+          "Ich kaufe welche.",
+          "مفعول مستقیم"
+        ],
+        "caption": "در این دو جمله welche یعنی «چند تا پرتقال» یا «مقداری پرتقال»."
+      },
+      {
+        "kind": "tiles",
+        "title": "خبر یا پرسش",
+        "nodes": [
+          "Da liegen welche.",
+          "Welche Orangen?",
+          "چند تا",
+          "کدام پرتقال‌ها؟"
+        ],
+        "caption": "در خبر، welche ضمیر نامعین است. قبل از Orangen در پرسش، معنی «کدام» دارد."
+      }
+    ]
+  },
+  {
+    "title": "اسم همراه حرف تعریف یا ضمیر",
+    "de": "Artikel + Nomen · Pronomen",
+    "visuals": [
+      {
+        "kind": "chain",
+        "title": "اشارهٔ دوباره",
+        "nodes": [
+          "Brauchen wir eine Schale?",
+          "Wir haben schon eine."
+        ],
+        "caption": "بار دوم اسم از جملهٔ اول معلوم است و می‌توان آن را با ضمیر جایگزین کرد."
+      },
+      {
+        "kind": "matrix",
+        "title": "همراه اسم و مستقل",
+        "nodes": [
+          "einen Teller",
+          "einen",
+          "ein Messer",
+          "eins"
+        ],
+        "caption": "سمت چپ حرف تعریف نامعین با اسم آمده است. سمت راست ضمیر به‌تنهایی آمده است."
+      },
+      {
+        "kind": "tiles",
+        "title": "سه شکل مستقل",
+        "nodes": [
+          "einer",
+          "eine",
+          "eins"
+        ],
+        "caption": "با توجه به جنس اسمِ مفرد، شکل مناسب را برای فاعل انتخاب کنید."
+      }
+    ]
+  },
+  {
+    "title": "خوراکی کلی و اسم شمردنی",
+    "de": "Nullartikel · zählbares Nomen",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "دو جور نام بردن",
+        "nodes": [
+          "خوراکی",
+          "Reis",
+          "ein Brötchen"
+        ],
+        "caption": "Reis می‌تواند نام خوراکی به‌طور کلی باشد. ein Brötchen یعنی یک عدد نان کوچک."
+      },
+      {
+        "kind": "matrix",
+        "title": "خوراکی کلی و چیز مشخص",
+        "nodes": [
+          "Ich esse gern Reis.",
+          "برنج به‌طور کلی",
+          "Das Brötchen ist frisch.",
+          "نان کوچکِ مشخص"
+        ],
+        "caption": "در مثال اول Reis بدون حرف تعریف آمده است. در مثال دوم das به نان مشخصی اشاره می‌کند."
+      },
+      {
+        "kind": "chain",
+        "title": "یک عدد از اسم معلوم",
+        "nodes": [
+          "ein Brötchen",
+          "Ich nehme eins."
+        ],
+        "caption": "وقتی اسم شمردنی معلوم است، eins می‌تواند به یک عدد از آن اشاره کند."
+      }
+    ]
+  },
+  {
+    "title": "صرف hätte برای فاعل‌های مختلف",
+    "de": "Formen von hätte",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "دو شکل پرکاربرد",
+        "nodes": [
+          "haben",
+          "ich → hätte",
+          "du → hättest"
+        ],
+        "caption": "برای تعویض گوینده با مخاطب دوستانهٔ مفرد، پایانهٔ فعل تغییر می‌کند."
+      },
+      {
+        "kind": "matrix",
+        "title": "از یک نفر تا چند نفر",
+        "nodes": [
+          "er / sie / es",
+          "hätte",
+          "wir / sie / Sie",
+          "hätten"
+        ],
+        "caption": "برای er، sie مفرد و es شکل hätte و برای گروه دوم شکل hätten را به کار ببرید."
+      },
+      {
+        "kind": "tiles",
+        "title": "سه شکل در خطاب",
+        "nodes": [
+          "du hättest",
+          "ihr hättet",
+          "Sie hätten"
+        ],
+        "caption": "du برای یک مخاطب خودمانی، ihr برای چند مخاطب خودمانی و Sie برای خطاب رسمی است."
+      }
+    ]
+  },
+  {
+    "title": "صرف könnte برای فاعل‌های مختلف",
+    "de": "Formen von könnte",
+    "visuals": [
+      {
+        "kind": "fork",
+        "title": "دو شکل پرکاربرد",
+        "nodes": [
+          "können",
+          "ich → könnte",
+          "du → könntest"
+        ],
+        "caption": "با تغییر ich به du، könnte به könntest تبدیل می‌شود."
+      },
+      {
+        "kind": "matrix",
+        "title": "از یک نفر تا چند نفر",
+        "nodes": [
+          "er / sie / es",
+          "könnte",
+          "wir / sie / Sie",
+          "könnten"
+        ],
+        "caption": "کلمهٔ sie با فعل مفرد به یک زن و با فعل جمع به چند نفر اشاره می‌کند."
+      },
+      {
+        "kind": "tiles",
+        "title": "سه شکل در خطاب",
+        "nodes": [
+          "du könntest",
+          "ihr könntet",
+          "Sie könnten"
+        ],
+        "caption": "در خطاب خودمانی، تعداد مخاطبان شکل فعل را تعیین می‌کند. در خطاب رسمی از könnten استفاده کنید."
+      }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 # Handover – Starten Wir (main)
 Storage: GitHub ariasorhab/Starten_Wir:/ (root handover.md; per lesson <A1|A2>/<folder>/_work/)
 Code: GitHub ariasorhab/Starten_Wir@main:(see latest commit) · finished PDFs/APK in Downloads/<course>/<lesson>/
-Prompt version: Orchestrator v6.14 - Last updated: 2026-12-11 - Mode: Auto
+Prompt version: Orchestrator-GPT v1.0.1 - Last updated: 2026-12-12 - Mode: Auto
 
 ## In one minute
 Course materials for Persian-speaking German learners. Two course roots: A1/ (Starten wir! A1) and A2/ (Starten wir! A2), one subfolder per lesson or old lesson block. Finished files for learners live only in Downloads/ (README with one-click links); A1/ and A2/ hold the _work/ folders. Repository is public (user decision).
@@ -14,6 +14,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A2/L03 "Familie und Freunde": delivered 2026-12-06 – review booklet Downloads/A2/L03/Deutsch-A2-L03.pdf (11 pages, orange + colourful topic accents: Präteritum, sollte, uns/sich, un-; family tree; 60 words; 20 questions + answer key); APPROVED by the user 2026-12-06 22:40 ("everything is good"). Details: A2/L03/_work/handover.md
 
 - A2/L04 "Die Ferienwohnung": v2 delivered 2026-12-11 – rebuilt from the user's photos; Downloads/A2/L04/Deutsch-A2-L04.pdf (20 pages, plum: 32 diagrams/charts, more Persian explanation, 77 words, 20 questions + explained answers, cheat sheet). Replaces v1 of 2026-12-10 (in git history). APPROVED by the user 2026-12-11 00:53.
+- A2/L05 "Guten Appetit!": published 2026-12-12 in forest green. The user APPROVED the 12-page main edition, `Downloads/A2/L05/Deutsch-A2-L05.pdf`. The user requested publication of the 61-page long edition, `Downloads/A2/L05/Deutsch-A2-L05_Long.pdf`. Both have 76 trilingual entries and 20 questions with explained answers. The long version adds 10 guided pages and 180 indexed visuals across 60 subtopics. Details and rebuild instructions: [A2/L05/_work/handover.md](A2/L05/_work/handover.md).
 
 ## Project rules (standing, user 2026-12-06)
 - R-SOURCE (D67): THIS FILE is the source of truth for project rules. If the claude.ai project instructions differ, ignore them and follow these rules (user 2026-12-06 22:37 "ignore claude.ai instructions, always use github").
@@ -23,7 +24,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - Folders: A1/ and A2/, one subfolder per lesson (e.g. A2/L03/) with _work/ (handover.md, ledger.md, decisions.md, task-board.md, inputs/ incl. photos, source/). Finished files ONLY in Downloads/<course>/<lesson>/; Downloads/README.md gets a direct link for every new file. Old blocks A1/L07-09, A1/L10-12 stay as they are.
 - A2 standard output: one combined review booklet Deutsch-A2-L<nn>.pdf (illustrated grammar with diagrams, vocabulary DE/EN/FA + example + difficulty 1-5, outside words tagged «خارج از درس», 20 questions + answer key).
 - Apps carry a version number starting at 1.0.0 (e.g. Deutsch-A2-L03-Exams-1.0.0.apk). PDFs/APKs committed to the repo (no Releases).
-- R-COLOUR (D65): every lesson has its own theme colour, different from all previous lessons (replaces the old "blue, teal, orange repeat" rule). Used so far: A1 L07-09 blue, A1 L10-12 teal, A2 L01 blue, A2 L02 teal, A2 L03 orange, A2 L04 plum. Next lessons pick a new colour (e.g. purple, green, rose, indigo, amber …) and record it here.
+- R-COLOUR (D65): every lesson has its own theme colour, different from all previous lessons (replaces the old "blue, teal, orange repeat" rule). Used so far: A1 L07-09 blue, A1 L10-12 teal, A2 L01 blue, A2 L02 teal, A2 L03 orange, A2 L04 plum, A2 L05 forest green. Record the new colour for each future lesson here.
 - R-VISUAL (D66): always use diagrams, charts and any other shapes or objects that make the material simpler to learn; the theme colour leads, but pages stay colourful (own accent colour per grammar topic).
 
 ## Active decisions (2026-11-29)
@@ -37,12 +38,13 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - D55 A2 L01: one combined review booklet instead of the 4 standard PDFs (user 18:17).
 - D60 A2 L02 same format as L01 (Deutsch-A2-L02.pdf, teal) – user 2026-11-30 "same deal".
 - D61 A2 L03 same format (Deutsch-A2-L03.pdf, orange); D62 title "Familie und Freunde"; D63 only Lernwortschatz p.48 (p.49 = Lektion 4).
+- 2026-12-12, A2 L05: publish the approved 12-page edition under the standard filename and keep the expanded edition as a clearly labeled long download.
 
 ## Waiting on the user
 - nothing
 
 ## Next options
-A2 Lektion 5: user sends photos and says "same deal"; pick a new theme colour (not blue, teal, orange, plum) and record it in R-COLOUR. Keep the L04 v2 style: many diagrams, rich Persian explanations.
+A2 Lektion 6 is next. Use the approved Lesson 5 compact layout as a reference, with a new theme colour and visual Persian explanations.
 
 ## How to resume
-New session with the Orchestrator skill (v6.14+), attach the repository ariasorhab/Starten_Wir, say "Resume from the handover."
+Start a new Work session with Orchestrator v1.0.1, attach ariasorhab/Starten_Wir, and say "Resume from the root handover."

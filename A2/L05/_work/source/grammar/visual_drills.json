@@ -1,0 +1,66 @@
+{
+  "pronouns": [
+    {
+      "noun": "der Muffin",
+      "case": "Nom.",
+      "prompt": "Ist noch ein Muffin da?",
+      "answer": "Ja, einer liegt auf dem Teller.",
+      "why": "ضمیر به اسم مذکرِ der Muffin برمی‌گردد و فاعلِ liegt است.",
+      "mark": "einer"
+    },
+    {
+      "noun": "der Muffin",
+      "case": "Akk.",
+      "prompt": "Möchtest du einen Muffin?",
+      "answer": "Ja, ich nehme einen.",
+      "why": "همان اسم مذکر این بار مفعول مستقیمِ nehme است.",
+      "mark": "einen"
+    },
+    {
+      "noun": "die Schüssel",
+      "case": "Akk.",
+      "prompt": "Brauchst du eine Schüssel für den Salat?",
+      "answer": "Ja, ich brauche eine.",
+      "why": "ضمیر مفعول مستقیمِ brauche است و به اسم مؤنثِ die Schüssel اشاره می‌کند.",
+      "mark": "eine"
+    },
+    {
+      "noun": "die Birnen (Pl.)",
+      "case": "Nom.",
+      "prompt": "Sind noch Birnen da?",
+      "answer": "Ja, welche liegen in der Schale.",
+      "why": "در این جواب، welche یعنی «چند تا گلابی» و فاعلِ جملهٔ خبری است.",
+      "mark": "welche"
+    }
+  ],
+  "requests": [
+    {
+      "purpose": "سفارش نوشیدنی",
+      "start": "Für mich einen Kräutertee, bitte.",
+      "polite": "Ich hätte gern einen Kräutertee.",
+      "fa": "لطفاً یک دمنوش گیاهی می‌خواهم.",
+      "why": "بعد از hätte gern نام چیزی را بیاورید که می‌خواهید."
+    },
+    {
+      "purpose": "درخواست از پیشخدمت",
+      "start": "Bringen Sie uns bitte noch zwei Gabeln.",
+      "polite": "Könnten Sie uns bitte noch zwei Gabeln bringen?",
+      "fa": "ممکن است لطفاً دو چنگال دیگر برایمان بیاورید؟",
+      "why": "پرسش را با Könnten Sie شروع کنید و bringen را به آخر ببرید."
+    },
+    {
+      "purpose": "اجازه گرفتن",
+      "start": "Kann ich hier am Fenster sitzen?",
+      "polite": "Könnte ich hier am Fenster sitzen?",
+      "fa": "می‌شود اینجا کنار پنجره بنشینم؟",
+      "why": "با Könnte ich برای کاری که خودتان می‌خواهید انجام دهید اجازه می‌گیرید."
+    },
+    {
+      "purpose": "پیشنهاد دادن",
+      "start": "Lass uns zum Nachtisch Obst bestellen.",
+      "polite": "Wir könnten zum Nachtisch Obst bestellen.",
+      "fa": "می‌توانیم برای دسر میوه سفارش بدهیم.",
+      "why": "با Wir könnten کاری را برای انجام دادن با هم پیشنهاد می‌کنید."
+    }
+  ]
+}

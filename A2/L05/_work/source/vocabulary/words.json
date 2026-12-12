@@ -1,0 +1,686 @@
+[
+  {
+    "group": "food",
+    "de": "die Torte",
+    "en": "layer cake; torte",
+    "fa": "کیک لایه‌ای، معمولاً خامه‌ای",
+    "example": "Die Torte ist für Theo.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "der Kuchen",
+    "en": "cake",
+    "fa": "کیک",
+    "example": "Wir essen Kuchen zum Kaffee.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "die Suppe",
+    "en": "soup",
+    "fa": "سوپ",
+    "example": "Die Suppe ist noch heiß.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "die Nudel, -n",
+    "en": "noodle",
+    "fa": "نودل",
+    "example": "Ich koche heute Nudeln.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "die Birne, -n",
+    "en": "pear",
+    "fa": "گلابی",
+    "example": "Die Birnen sind sehr süß.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "die Bohne, -n",
+    "en": "bean",
+    "fa": "لوبیا",
+    "example": "Wir brauchen eine Dose Bohnen.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "das Salz",
+    "en": "salt",
+    "fa": "نمک",
+    "example": "Das Salz steht neben dem Herd.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "die Chips (Pl.)",
+    "en": "potato chips",
+    "fa": "چیپس",
+    "example": "Möchtest du eine Tüte Chips?",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "der Käse",
+    "en": "cheese",
+    "fa": "پنیر",
+    "example": "Ein Stück Käse, bitte.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "die Wurst",
+    "en": "sausage",
+    "fa": "سوسیس",
+    "example": "Ich kaufe Wurst fürs Picknick.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "das Fleisch",
+    "en": "meat",
+    "fa": "گوشت",
+    "example": "Das Fleisch kommt in den Kühlschrank.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "das Brot",
+    "en": "bread",
+    "fa": "نان",
+    "example": "Wir haben noch Brot zu Hause.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "die Tomate, -n",
+    "en": "tomato",
+    "fa": "گوجه‌فرنگی",
+    "example": "Ich nehme drei Tomaten.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "der Orangensaft",
+    "en": "orange juice",
+    "fa": "آب پرتقال",
+    "example": "Der Orangensaft steht im Kühlschrank.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "das Gemüse",
+    "en": "vegetables",
+    "fa": "سبزیجات",
+    "example": "Zum Steak hätte ich gern Gemüse.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "der Salat",
+    "en": "salad",
+    "fa": "سالاد",
+    "example": "Ich hätte gern einen Salat.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "das Steak",
+    "en": "steak",
+    "fa": "استیک",
+    "example": "Das Steak ist sehr lecker.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "das Mineralwasser",
+    "en": "mineral water",
+    "fa": "آب معدنی",
+    "example": "Wir bestellen zwei Mineralwasser.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "food",
+    "de": "das Olivenöl",
+    "en": "olive oil",
+    "fa": "روغن زیتون",
+    "example": "Für den Salat nehme ich Olivenöl.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "die Verpackung, -en",
+    "en": "packaging",
+    "fa": "بسته‌بندی",
+    "example": "Die Verpackung ist aus Papier.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "die Dose, -n",
+    "en": "can; tin",
+    "fa": "قوطی",
+    "example": "Die Bohnen sind in einer Dose.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "die Flasche, -n",
+    "en": "bottle",
+    "fa": "بطری",
+    "example": "Eine Flasche Saft steht auf dem Tisch.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "das Glas, Gläser",
+    "en": "jar; glass",
+    "fa": "شیشه؛ لیوان",
+    "example": "Das Glas Marmelade ist offen.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "die Tüte, -n",
+    "en": "bag",
+    "fa": "کیسه",
+    "example": "Die Chips sind in einer Tüte.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "das Päckchen, -",
+    "en": "small packet",
+    "fa": "بسته کوچک",
+    "example": "Ein Päckchen Salz, bitte.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "der Tetrapak, -s",
+    "en": "carton pack",
+    "fa": "بسته تتراپک",
+    "example": "Der Tetrapak kommt ins Altpapier.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "die Plastiktüte, -n",
+    "en": "plastic bag",
+    "fa": "کیسه پلاستیکی",
+    "example": "Ich brauche keine Plastiktüte.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "der Karton, -s",
+    "en": "cardboard box",
+    "fa": "کارتن",
+    "example": "Der Karton kommt zum Papier.",
+    "level": 2,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "das Papier",
+    "en": "paper",
+    "fa": "کاغذ",
+    "example": "Papier kommt in die blaue Tonne.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "die Mehrwegflasche, -n",
+    "en": "returnable bottle",
+    "fa": "بطری چندبارمصرف",
+    "example": "Diese Flasche bringe ich zurück.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "das Pfand",
+    "en": "deposit on returnable container",
+    "fa": "ودیعه بطری",
+    "example": "Auf der Flasche ist Pfand.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "der Müll",
+    "en": "rubbish; waste",
+    "fa": "زباله",
+    "example": "Der Müll muss getrennt werden.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "die Mülltonne, -n",
+    "en": "rubbish bin",
+    "fa": "سطل زباله",
+    "example": "Die Dose kommt in die gelbe Tonne.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "der Biomüll",
+    "en": "organic waste",
+    "fa": "زباله آلی",
+    "example": "Die Schalen kommen in den Biomüll.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "packaging",
+    "de": "der Elektromüll",
+    "en": "electronic waste",
+    "fa": "زباله الکترونیکی",
+    "example": "Elektromüll gibt man an der Sammelstelle ab.",
+    "level": 4,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "die Batterie, -n",
+    "en": "battery",
+    "fa": "باتری",
+    "example": "Batterien gehören nicht in den Hausmüll.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "der Sperrmüll",
+    "en": "bulky waste",
+    "fa": "زباله حجیم",
+    "example": "Den Stuhl stellt man zum Sperrmüll.",
+    "level": 4,
+    "extra": true
+  },
+  {
+    "group": "packaging",
+    "de": "die Sammelstelle, -n",
+    "en": "collection point",
+    "fa": "مرکز جمع‌آوری",
+    "example": "Die Sammelstelle ist neben dem Markt.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "shopping",
+    "de": "einkaufen",
+    "en": "to shop",
+    "fa": "خرید کردن",
+    "example": "Wir kaufen für die Feier ein.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "die Einkaufsliste, -n",
+    "en": "shopping list",
+    "fa": "فهرست خرید",
+    "example": "Ich schreibe eine Einkaufsliste.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "die Tube, -n",
+    "en": "tube",
+    "fa": "تیوب",
+    "example": "Die Creme ist in einer Tube.",
+    "level": 2,
+    "extra": true
+  },
+  {
+    "group": "shopping",
+    "de": "der Supermarkt, -märkte",
+    "en": "supermarket",
+    "fa": "سوپرمارکت",
+    "example": "Der Supermarkt schließt um acht.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "das Geschäft, -e",
+    "en": "shop",
+    "fa": "فروشگاه",
+    "example": "Das Geschäft ist gleich um die Ecke.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "der Markt, Märkte",
+    "en": "market",
+    "fa": "بازار",
+    "example": "Auf dem Markt kaufe ich Birnen.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "das Produkt, -e",
+    "en": "product",
+    "fa": "محصول",
+    "example": "Dieses Produkt ist teuer.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "der Preis, -e",
+    "en": "price",
+    "fa": "قیمت",
+    "example": "Wie hoch ist der Preis?",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "kosten",
+    "en": "to cost",
+    "fa": "قیمت داشتن",
+    "example": "Was kostet eine Flasche Saft?",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "brauchen",
+    "en": "to need",
+    "fa": "نیاز داشتن",
+    "example": "Wir brauchen zwei Dosen Suppe.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "nehmen",
+    "en": "to take; choose",
+    "fa": "برداشتن؛ انتخاب کردن",
+    "example": "Ich nehme ein Kilo Birnen.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "ein Kilo",
+    "en": "one kilogram",
+    "fa": "یک کیلو",
+    "example": "Ein Kilo Tomaten, bitte.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "500 Gramm",
+    "en": "500 grams",
+    "fa": "۵۰۰ گرم",
+    "example": "Ich kaufe 500 Gramm Nudeln.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "ein Stück",
+    "en": "one piece",
+    "fa": "یک تکه",
+    "example": "Ein Stück Kuchen nehme ich auch.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "die Selbstbedienung",
+    "en": "self-service",
+    "fa": "خودخدمتی",
+    "example": "Im Laden ist heute Selbstbedienung.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "der Einkaufswagen, -",
+    "en": "shopping trolley",
+    "fa": "چرخ خرید",
+    "example": "Der Einkaufswagen steht am Eingang.",
+    "level": 2,
+    "extra": true
+  },
+  {
+    "group": "shopping",
+    "de": "ein Liter",
+    "en": "one litre",
+    "fa": "یک لیتر",
+    "example": "Ich kaufe einen Liter Saft.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "sortieren",
+    "en": "to sort",
+    "fa": "دسته‌بندی کردن",
+    "example": "Zu Hause sortieren wir den Müll.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "shopping",
+    "de": "die Geburtstagsfeier, -n",
+    "en": "birthday party",
+    "fa": "جشن تولد",
+    "example": "Für die Feier kaufen wir ein.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "das Restaurant, -s",
+    "en": "restaurant",
+    "fa": "رستوران",
+    "example": "Das Restaurant ist heute voll.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "der Gast, Gäste",
+    "en": "guest",
+    "fa": "مهمان",
+    "example": "Der Gast bestellt eine Suppe.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "der Kellner, -",
+    "en": "waiter",
+    "fa": "پیشخدمت",
+    "example": "Der Kellner bringt die Speisekarte.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "die Kellnerin, -nen",
+    "en": "waitress",
+    "fa": "پیشخدمت زن",
+    "example": "Die Kellnerin kommt gleich.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "die Speisekarte, -n",
+    "en": "menu",
+    "fa": "منو",
+    "example": "Die Speisekarte, bitte.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "bestellen",
+    "en": "to order",
+    "fa": "سفارش دادن",
+    "example": "Könnte ich bitte bestellen?",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "möchten",
+    "en": "would like",
+    "fa": "خواستن (مودبانه)",
+    "example": "Wir möchten gern zahlen.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "hätte gern",
+    "en": "would like",
+    "fa": "مایلم",
+    "example": "Ich hätte gern ein Steak.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "könnte ich",
+    "en": "could I",
+    "fa": "می‌توانم؟",
+    "example": "Könnte ich bitte zahlen?",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "die Rechnung, -en",
+    "en": "bill",
+    "fa": "صورتحساب",
+    "example": "Wir hätten gern die Rechnung.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "zahlen",
+    "en": "to pay",
+    "fa": "پرداخت کردن",
+    "example": "Könnten wir bitte zahlen?",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "bezahlen",
+    "en": "to pay",
+    "fa": "پول دادن",
+    "example": "Ich bezahle mit Karte.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "das Trinkgeld, -er",
+    "en": "tip",
+    "fa": "انعام",
+    "example": "Sie gibt dem Kellner Trinkgeld.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "reservieren",
+    "en": "to reserve",
+    "fa": "رزرو کردن",
+    "example": "Ich reserviere einen Tisch.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "der Tisch, -e",
+    "en": "table",
+    "fa": "میز",
+    "example": "Wir hätten gern einen Tisch am Fenster.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "die Bestellung, -en",
+    "en": "order",
+    "fa": "سفارش",
+    "example": "Ihre Bestellung kommt gleich.",
+    "level": 2,
+    "extra": true
+  },
+  {
+    "group": "restaurant",
+    "de": "empfehlen",
+    "en": "to recommend",
+    "fa": "توصیه کردن",
+    "example": "Was können Sie empfehlen?",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "einladen",
+    "en": "to invite",
+    "fa": "دعوت کردن",
+    "example": "Ich lade Freunde zum Essen ein.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "restaurant",
+    "de": "getrennt",
+    "en": "separately",
+    "fa": "جداگانه",
+    "example": "Wir zahlen getrennt.",
+    "level": 2,
+    "extra": false
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "title": "درخواست مؤدبانه با hätte",
+    "subtitle": "hätte · Konjunktiv II von haben",
+    "lead": "برای سفارش دادن یا خواستن چیزی با لحن مؤدبانه، می‌توانید از hätte gern استفاده کنید. hätte شکلِ Konjunktiv II فعل haben است و در جمله‌های فرضی هم به کار می‌رود.",
+    "notes": [
+      {
+        "title": "سفارش و درخواست",
+        "fa": "در الگوی ich hätte gern، چیزی را که می‌خواهید بعد از gern بیاورید."
+      },
+      {
+        "title": "تغییر با فاعل",
+        "fa": "با ich و er/sie/es از hätte و با wir و Sie از hätten استفاده کنید."
+      },
+      {
+        "title": "گفتن یک فرض",
+        "fa": "در جملهٔ شرطی هم می‌توانید این شکل را ببینید: wenn ich mehr Zeit hätte یعنی «اگر وقت بیشتری داشتم»."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Ich hätte gern eine Tomatensuppe.",
+        "fa": "لطفاً یک سوپ گوجه‌فرنگی می‌خواهم."
+      },
+      {
+        "de": "Wir hätten gern zwei Gläser Wasser.",
+        "fa": "لطفاً دو لیوان آب می‌خواهیم."
+      },
+      {
+        "de": "Was hätten Sie gern zum Nachtisch?",
+        "fa": "برای دسر چه میل دارید؟"
+      },
+      {
+        "de": "Hättest du am Samstag Zeit für ein Geburtstagsessen?",
+        "fa": "شنبه برای یک دورهمیِ تولد و غذا خوردن وقت داری؟"
+      },
+      {
+        "de": "Wenn ich mehr Zeit hätte, würde ich den Kuchen selbst backen.",
+        "fa": "اگر وقت بیشتری داشتم، خودم کیک را می‌پختم."
+      }
+    ],
+    "trap": {
+      "wrong": "Wir hätte gern die Rechnung.",
+      "correct": "Wir hätten gern die Rechnung.",
+      "fa": "با فاعل wir، فعل به شکل hätten می‌آید."
+    }
+  },
+  {
+    "title": "درخواست و پیشنهاد با könnte",
+    "subtitle": "könnte · Konjunktiv II von können",
+    "lead": "با könnte می‌توانید مؤدبانه درخواستی مطرح کنید یا پیشنهادی بدهید. این شکلِ فعل können برای بیان احتمال هم به کار می‌رود.",
+    "notes": [
+      {
+        "title": "پرسش مؤدبانه",
+        "fa": "در پرسش بله‌وخیر، könnte و شکل‌های دیگرش در ابتدای جمله می‌آیند."
+      },
+      {
+        "title": "جای فعل اصلی",
+        "fa": "اگر فعل اصلی در جمله باشد، در جملهٔ ساده مصدر آن به آخر می‌رود: Könnten Sie … bringen?"
+      },
+      {
+        "title": "مخاطب و صرف فعل",
+        "fa": "برای خطاب دوستانه به یک نفر از könntest du و برای خطاب رسمی از könnten Sie استفاده کنید."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Könnten Sie uns bitte die Speisekarte bringen?",
+        "fa": "ممکن است لطفاً منو را برایمان بیاورید؟"
+      },
+      {
+        "de": "Könntest du für die Party Brot mitbringen?",
+        "fa": "می‌شود برای مهمانی نان بیاوری؟"
+      },
+      {
+        "de": "Könnte ich bitte mit Karte bezahlen?",
+        "fa": "می‌شود لطفاً با کارت پرداخت کنم؟"
+      },
+      {
+        "de": "Wir könnten heute zusammen kochen.",
+        "fa": "می‌توانیم امروز با هم غذا درست کنیم."
+      },
+      {
+        "de": "Der Laden könnte schon geschlossen sein.",
+        "fa": "ممکن است مغازه تا حالا بسته شده باشد."
+      }
+    ],
+    "trap": {
+      "wrong": "Könnten Sie mir bitte die Rechnung bringt?",
+      "correct": "Könnten Sie mir bitte die Rechnung bringen?",
+      "fa": "بعد از könnten، فعل اصلی با شکل مصدر، یعنی bringen، در پایان پرسش می‌آید."
+    }
+  },
+  {
+    "title": "ضمیر نامعین در حالت فاعلی",
+    "subtitle": "Indefinitpronomen im Nominativ",
+    "lead": "وقتی از قبل معلوم است دربارهٔ چه چیزی حرف می‌زنیم، می‌توانیم به‌جای تکرار اسم از ضمیر نامعین استفاده کنیم. اگر ضمیر فاعل جمله باشد، شکل نومیناتیو را می‌گیرد.",
+    "notes": [
+      {
+        "title": "مفرد",
+        "fa": "برای اسم مذکر از einer، برای اسم خنثی از eins و برای اسم مؤنث از eine استفاده کنید."
+      },
+      {
+        "title": "جمع",
+        "fa": "برای اسم جمع از welche استفاده کنید. جنس دستوریِ اسم در شکل جمعِ ضمیر تغییری ایجاد نمی‌کند."
+      },
+      {
+        "title": "پیدا کردن فاعل",
+        "fa": "در جملهٔ Einer steht auf dem Tisch، همان Einer فاعلِ فعل steht است و به اسم مذکرِ قبلی اشاره می‌کند."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Sind noch Becher da? Ja, einer steht hier.",
+        "fa": "هنوز لیوان هست؟ بله، یکی اینجاست."
+      },
+      {
+        "de": "Wo sind die Gläser? Eins steht dort.",
+        "fa": "لیوان‌ها کجا هستند؟ یکی آنجاست."
+      },
+      {
+        "de": "Sind noch Zitronen da? Ja, eine liegt im Kühlschrank.",
+        "fa": "هنوز لیمو هست؟ بله، یکی در یخچال است."
+      },
+      {
+        "de": "Sind schon Gäste da? Ja, welche sind da.",
+        "fa": "مهمان‌ها آمده‌اند؟ بله، چند نفر آمده‌اند."
+      },
+      {
+        "de": "Gibt es noch Servietten? Ja, welche liegen neben den Tellern.",
+        "fa": "هنوز دستمال‌سفره هست؟ بله، چند تا کنار بشقاب‌هاست."
+      }
+    ],
+    "trap": {
+      "wrong": "Wo sind die Teller? Einen steht auf dem Tisch.",
+      "correct": "Wo sind die Teller? Einer steht auf dem Tisch.",
+      "fa": "ضمیر به der Teller اشاره می‌کند و فاعلِ steht است. شکل نومیناتیو آن einer است."
+    }
+  },
+  {
+    "title": "ضمیر نامعین در حالت مفعولی",
+    "subtitle": "Indefinitpronomen im Akkusativ",
+    "lead": "وقتی اسم از قبل معلوم است، ضمیر نامعین می‌تواند جای آن را به‌عنوان مفعول مستقیم بگیرد. در جمله‌ای مثل Ich kaufe einen، ضمیرِ einen چیزی را نشان می‌دهد که می‌خرم.",
+    "notes": [
+      {
+        "title": "مفرد مذکر",
+        "fa": "برای اسم مذکرِ مفرد در نقش مفعول مستقیم، شکل einen را به کار ببرید."
+      },
+      {
+        "title": "مفرد خنثی و مؤنث",
+        "fa": "برای اسم خنثی از eins و برای اسم مؤنث از eine استفاده کنید. این دو شکل در نومیناتیو و آکوزاتیو یکسان‌اند."
+      },
+      {
+        "title": "جمع",
+        "fa": "برای اسم جمع در نقش مفعول مستقیم هم از welche استفاده کنید: Ich bringe welche mit."
+      }
+    ],
+    "examples": [
+      {
+        "de": "Brauchen wir einen Kuchen? Ja, ich kaufe einen.",
+        "fa": "یک کیک لازم داریم؟ بله، من یکی می‌خرم."
+      },
+      {
+        "de": "Möchtest du ein Brötchen? Ja, ich nehme eins.",
+        "fa": "یک نان کوچک می‌خواهی؟ بله، یکی برمی‌دارم."
+      },
+      {
+        "de": "Hast du eine Flasche Saft? Ja, ich habe eine.",
+        "fa": "یک بطری آب‌میوه داری؟ بله، یکی دارم."
+      },
+      {
+        "de": "Brauchst du noch Servietten? Ich bringe dir welche mit.",
+        "fa": "باز هم دستمال‌سفره لازم داری؟ برایت چند تا می‌آورم."
+      },
+      {
+        "de": "Möchten die Kinder Kekse? Ja, gib ihnen bitte welche.",
+        "fa": "بچه‌ها بیسکویت می‌خواهند؟ بله، لطفاً چند تا بهشان بده."
+      }
+    ],
+    "trap": {
+      "wrong": "Brauchst du einen Löffel? Ich hole dir einer.",
+      "correct": "Brauchst du einen Löffel? Ich hole dir einen.",
+      "fa": "ضمیر به der Löffel اشاره می‌کند و مفعول مستقیمِ hole است. شکل آکوزاتیو آن einen است."
+    }
+  }
+]
