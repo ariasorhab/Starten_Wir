@@ -1,0 +1,464 @@
+[
+  {
+    "id": "reflexive",
+    "title": "فعل‌های بازتابی",
+    "subtitle": "Reflexive Verben",
+    "lead": "در فعل بازتابی، کار به خود فاعل برمی‌گردد. مثلاً «من خودم را خوشحال می‌کنم»: ich freue mich. ضمیر بازتابی با فاعل عوض می‌شود، اما فعل مثل همیشه در جای دوم جمله می‌ماند.",
+    "rules": [
+      {
+        "fa": "فاعل را ببین و ضمیر بازتابی همان شخص را بگذار: ich → mich، du → dich، wir → uns.",
+        "de": "ich freue mich / du freust dich"
+      },
+      {
+        "fa": "برای er، sie، es و sie/Sie (جمع و رسمی) همیشه sich می‌آید.",
+        "de": "er / sie / es / sie / Sie → sich"
+      },
+      {
+        "fa": "در جملهٔ خبری فعل در جای دوم است و ضمیر بعد از آن می‌آید.",
+        "de": "Ich freue mich auf das Kino."
+      },
+      {
+        "fa": "در سؤال بله/نه فعل اول است و بعد فاعل و ضمیر بازتابی می‌آید.",
+        "de": "Freust du dich auf das Kino?"
+      },
+      {
+        "fa": "با فعل کمکی، ضمیر بازتابی کنار فاعل می‌ماند و مصدر آخر جمله می‌رود. در گذشته هم فعل کمکی haben است.",
+        "de": "Ich muss mich beeilen. / Ich habe mich geärgert."
+      }
+    ],
+    "table": {
+      "head": [
+        "Person",
+        "Reflexivpronomen",
+        "Beispiel"
+      ],
+      "rows": [
+        [
+          "ich",
+          "mich",
+          "Ich setze mich."
+        ],
+        [
+          "du",
+          "dich",
+          "Du fühlst dich gut."
+        ],
+        [
+          "er / sie / es",
+          "sich",
+          "Er ärgert sich."
+        ],
+        [
+          "wir",
+          "uns",
+          "Wir treffen uns."
+        ],
+        [
+          "ihr",
+          "euch",
+          "Ihr beeilt euch."
+        ],
+        [
+          "sie / Sie",
+          "sich",
+          "Sie freuen sich."
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "de": "Ich setze mich neben dich.",
+        "fa": "من کنار تو می‌نشینم."
+      },
+      {
+        "de": "Fühlst du dich heute besser?",
+        "fa": "امروز حالت بهتر است؟"
+      },
+      {
+        "de": "Er ärgert sich über den Regen.",
+        "fa": "او از باران عصبانی است."
+      },
+      {
+        "de": "Wir treffen uns um sechs Uhr vor dem Kino.",
+        "fa": "ساعت شش جلوی سینما همدیگر را می‌بینیم."
+      },
+      {
+        "de": "Ihr müsst euch beeilen.",
+        "fa": "شما باید عجله کنید."
+      }
+    ],
+    "pitfall": "خیلی‌ها ضمیر را یادشان می‌رود یا همیشه mich می‌گویند، اما برای هر شخص باید عوض شود: نه «Du freust mich»، بلکه Du freust dich."
+  },
+  {
+    "id": "prep_acc",
+    "title": "فعل + حرف اضافه + آکوزاتیو",
+    "subtitle": "Verben mit Präposition + Akkusativ",
+    "lead": "بعضی فعل‌ها همیشه با یک حرف اضافهٔ ثابت می‌آیند، مثلاً warten auf. این حرف اضافه را باید همراه فعل یاد بگیری. بعد از آن اسم در حالت آکوزاتیو می‌آید.",
+    "rules": [
+      {
+        "fa": "فعل و حرف اضافه را مثل یک بستهٔ ثابت یاد بگیر. حرف اضافه را نمی‌شود با فارسی حدس زد.",
+        "de": "warten auf, denken an"
+      },
+      {
+        "fa": "بعد از این حرف اضافه‌ها اسم در آکوزاتیو است: der → den، die → die، das → das.",
+        "de": "Ich warte auf den Bus."
+      },
+      {
+        "fa": "sich freuen auf یعنی خوشحال از چیزی که در آینده است. sich freuen über یعنی خوشحال از چیزی که الان یا قبلاً بوده است.",
+        "de": "sich freuen auf / über"
+      },
+      {
+        "fa": "برای سؤال دربارهٔ چیز، wo + حرف اضافه می‌گوییم (wor- پیش از حرف صدادار). برای آدم از حرف اضافه + wen استفاده می‌کنیم.",
+        "de": "Worauf? Woran? Worüber? Wofür? / Auf wen? An wen?"
+      },
+      {
+        "fa": "در جواب می‌شود از da + حرف اضافه استفاده کرد: darauf، daran، darüber.",
+        "de": "Ich freue mich darauf."
+      }
+    ],
+    "table": {
+      "head": [
+        "Verb",
+        "Präposition",
+        "معنی",
+        "Beispiel"
+      ],
+      "rows": [
+        [
+          "sich freuen",
+          "auf",
+          "مشتاق بودن",
+          "Ich freue mich auf die Ferien."
+        ],
+        [
+          "sich freuen",
+          "über",
+          "خوشحال بودن از",
+          "Ich freue mich über das Geschenk."
+        ],
+        [
+          "sich ärgern",
+          "über",
+          "عصبانی شدن از",
+          "Er ärgert sich über den Lärm."
+        ],
+        [
+          "sich erinnern",
+          "an",
+          "به یاد آوردن",
+          "Sie erinnert sich an den Sommer."
+        ],
+        [
+          "sich interessieren",
+          "für",
+          "علاقه داشتن به",
+          "Wir interessieren uns für Kunst."
+        ],
+        [
+          "sich beschweren",
+          "über",
+          "شکایت کردن از",
+          "Ich beschwere mich über die Verspätung."
+        ],
+        [
+          "warten",
+          "auf",
+          "منتظر بودن",
+          "Wir warten auf den Zug."
+        ],
+        [
+          "denken",
+          "an",
+          "فکر کردن به",
+          "Ich denke an meine Familie."
+        ],
+        [
+          "sprechen",
+          "über",
+          "صحبت کردن دربارهٔ",
+          "Sie sprechen über den Film."
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "de": "Ich freue mich auf den Urlaub.",
+        "fa": "من برای تعطیلات ذوق دارم."
+      },
+      {
+        "de": "Wir warten auf den Bus.",
+        "fa": "ما منتظر اتوبوس هستیم."
+      },
+      {
+        "de": "Sie ärgert sich über die Verspätung.",
+        "fa": "او از تأخیر عصبانی است."
+      },
+      {
+        "de": "Woran denkst du? – An den Film.",
+        "fa": "به چه فکر می‌کنی؟ – به فیلم."
+      },
+      {
+        "de": "Er interessiert sich für Streetart.",
+        "fa": "او به هنر خیابانی علاقه دارد."
+      },
+      {
+        "de": "Über wen sprecht ihr? – Über den Künstler.",
+        "fa": "دربارهٔ چه کسی صحبت می‌کنید؟ – دربارهٔ هنرمند."
+      }
+    ],
+    "pitfall": "در فارسی می‌گوییم «منتظر اتوبوس»، اما در آلمانی حرف اضافه لازم است و اسم آکوزاتیو می‌شود: نه «Ich warte den Bus»، بلکه Ich warte auf den Bus."
+  },
+  {
+    "id": "dies_dat",
+    "title": "dies- در حالت داتیو",
+    "subtitle": "dieser, diese, dieses im Dativ",
+    "lead": "dies- یعنی «این» و با آن به چیزی اشاره می‌کنیم. پایان‌های dies- مثل پایان‌های der، die و das عوض می‌شود. بعد از حرف اضافه‌هایی مثل mit، bei، von و in (برای مکان) باید شکل داتیو را بگذاری.",
+    "rules": [
+      {
+        "fa": "در حالت نومیناتیو شکل‌ها این‌ها هستند: dieser (مذکر)، diese (مؤنث)، dieses (خنثی)، diese (جمع).",
+        "de": "dieser Film / diese Stadt / dieses Haus"
+      },
+      {
+        "fa": "در داتیو مذکر و خنثی هر دو diesem می‌شوند و مؤنث dieser می‌شود.",
+        "de": "mit diesem Rucksack / in dieser Stadt"
+      },
+      {
+        "fa": "در داتیو جمع، dies- به diesen تبدیل می‌شود و به اسم هم یک n اضافه می‌شود.",
+        "de": "mit diesen Freunden"
+      },
+      {
+        "fa": "حرف اضافه‌های داتیو را یاد بگیر: mit، bei، von، zu، aus، nach. همچنین in و an وقتی دربارهٔ «کجا؟» هستند.",
+        "de": "Wo? → in diesem Park"
+      }
+    ],
+    "table": {
+      "head": [
+        "",
+        "maskulin",
+        "feminin",
+        "neutral",
+        "Plural"
+      ],
+      "rows": [
+        [
+          "Nominativ",
+          "dieser",
+          "diese",
+          "dieses",
+          "diese"
+        ],
+        [
+          "Dativ",
+          "diesem",
+          "dieser",
+          "diesem",
+          "diesen (+n)"
+        ],
+        [
+          "Beispiel",
+          "mit diesem Rucksack",
+          "in dieser Stadt",
+          "bei diesem Wetter",
+          "mit diesen Freunden"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "de": "Mit diesem Rucksack reise ich gern.",
+        "fa": "با این کوله‌پشتی دوست دارم سفر کنم."
+      },
+      {
+        "de": "In dieser Stadt gibt es viel Streetart.",
+        "fa": "در این شهر هنر خیابانی زیاد است."
+      },
+      {
+        "de": "Bei diesem Wetter bleibe ich zu Hause.",
+        "fa": "در این هوا من در خانه می‌مانم."
+      },
+      {
+        "de": "Ich gehe mit diesen Freunden ins Kino.",
+        "fa": "من با این دوستان به سینما می‌روم."
+      },
+      {
+        "de": "Von diesem Künstler kenne ich viele Bilder.",
+        "fa": "از این هنرمند من تصویرهای زیادی می‌شناسم."
+      }
+    ],
+    "pitfall": "یک اشتباه رایج این است که بعد از mit همان شکل نومیناتیو را می‌گذارند: نه «mit dieser Rucksack» و نه «mit diese Freunde»، بلکه mit diesem Rucksack و mit diesen Freunden."
+  },
+  {
+    "id": "time_prep",
+    "title": "حرف اضافهٔ زمان: in و während",
+    "subtitle": "Temporale Präpositionen in und während",
+    "lead": "هر دو حرف اضافه دربارهٔ زمان هستند. in یعنی «در» یک زمان یا «بعد از» یک مدت. während یعنی «در طول» یک رویداد که مدتی طول می‌کشد.",
+    "rules": [
+      {
+        "fa": "in همیشه با داتیو می‌آید: im Sommer، im Mai، in der Pause. در این‌جا im یعنی in dem.",
+        "de": "im Sommer / in der Pause"
+      },
+      {
+        "fa": "in + مدت زمان یعنی «بعد از این مدت»، مثلاً از الان حساب می‌کنیم.",
+        "de": "in einer Stunde = یک ساعت دیگر"
+      },
+      {
+        "fa": "während با ژنتیو می‌آید: der / das → des (+ s)، die → der، جمع → der.",
+        "de": "während des Films / während der Reise"
+      },
+      {
+        "fa": "در آلمانی محاوره‌ای گاهی während را با داتیو هم می‌شنوی (während dem Film)، اما در نوشتار ژنتیو درست‌تر است.",
+        "de": "während dem Film (محاوره)"
+      }
+    ],
+    "table": {
+      "head": [
+        "Präposition",
+        "Kasus",
+        "معنی",
+        "Beispiele"
+      ],
+      "rows": [
+        [
+          "in",
+          "Dativ",
+          "در (فصل، ماه)؛ بعد از (مدت)",
+          "im Sommer, im Mai, in einer Stunde, in der Pause"
+        ],
+        [
+          "während",
+          "Genitiv",
+          "در طول (یک رویداد)",
+          "während des Films, während der Reise, während des Unterrichts"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "de": "Im Sommer fahre ich nach Hamburg.",
+        "fa": "در تابستان به هامبورگ می‌روم."
+      },
+      {
+        "de": "In einer Stunde beginnt der Film.",
+        "fa": "یک ساعت دیگر فیلم شروع می‌شود."
+      },
+      {
+        "de": "In der Pause trinken wir Kaffee.",
+        "fa": "در زنگ تفریح قهوه می‌نوشیم."
+      },
+      {
+        "de": "Während des Films isst sie Popcorn.",
+        "fa": "در طول فیلم او پاپ‌کورن می‌خورد."
+      },
+      {
+        "de": "Während der Reise schlafe ich viel.",
+        "fa": "در طول سفر زیاد می‌خوابم."
+      }
+    ],
+    "pitfall": "فارسی‌زبان‌ها برای همه چیز «در» می‌گویند و آرتیکل را فراموش می‌کنند: نه «in Sommer»، بلکه im Sommer. و نه «während der Film»، بلکه während des Films."
+  },
+  {
+    "id": "verb_noun",
+    "title": "ساختن اسم از فعل",
+    "subtitle": "Wortbildung: Verb → Nomen",
+    "lead": "از خیلی فعل‌ها می‌شود اسم ساخت. دو راه ساده داریم: مصدر را اسم می‌کنیم (das Malen) یا به ریشهٔ فعل ung اضافه می‌کنیم (die Erinnerung). جنسیت اسم را راهی که انتخاب می‌کنی مشخص می‌کند.",
+    "rules": [
+      {
+        "fa": "مصدر + das: حرف اول را بزرگ بنویس. این اسم همیشه خنثی است و کار را به‌طور کلی می‌گوید.",
+        "de": "malen → das Malen"
+      },
+      {
+        "fa": "ریشهٔ فعل + ung: این اسم همیشه مؤنث است، یعنی die. جمعش ungen است.",
+        "de": "erinnern → die Erinnerung"
+      },
+      {
+        "fa": "اسم‌های ung معمولاً یک چیز مشخص یا نتیجهٔ کار را نشان می‌دهند: die Einladung یعنی «دعوت‌نامه».",
+        "de": "einladen → die Einladung"
+      },
+      {
+        "fa": "برای هر اسم، آرتیکل را همراهش یاد بگیر. پایان ung یعنی die.",
+        "de": "-ung = die"
+      }
+    ],
+    "table": {
+      "head": [
+        "Verb",
+        "Nomen",
+        "Artikel",
+        "Regel"
+      ],
+      "rows": [
+        [
+          "malen",
+          "das Malen",
+          "das (neutral)",
+          "Infinitiv als Nomen"
+        ],
+        [
+          "lesen",
+          "das Lesen",
+          "das (neutral)",
+          "Infinitiv als Nomen"
+        ],
+        [
+          "erinnern",
+          "die Erinnerung",
+          "die (feminin)",
+          "-ung"
+        ],
+        [
+          "einladen",
+          "die Einladung",
+          "die (feminin)",
+          "-ung"
+        ],
+        [
+          "verspäten",
+          "die Verspätung",
+          "die (feminin)",
+          "-ung"
+        ],
+        [
+          "entschuldigen",
+          "die Entschuldigung",
+          "die (feminin)",
+          "-ung"
+        ],
+        [
+          "bestätigen",
+          "die Bestätigung",
+          "die (feminin)",
+          "-ung"
+        ],
+        [
+          "vereinbaren",
+          "die Vereinbarung",
+          "die (feminin)",
+          "-ung"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "de": "Das Malen macht mir Spaß.",
+        "fa": "نقاشی کردن برایم لذت‌بخش است."
+      },
+      {
+        "de": "Danke für die Einladung!",
+        "fa": "ممنون برای دعوت!"
+      },
+      {
+        "de": "Das ist eine schöne Erinnerung.",
+        "fa": "این یک خاطرهٔ زیباست."
+      },
+      {
+        "de": "Bitte schick mir eine Bestätigung.",
+        "fa": "لطفاً برایم یک تأییدیه بفرست."
+      },
+      {
+        "de": "Das Lesen entspannt mich.",
+        "fa": "کتاب خواندن مرا آرام می‌کند."
+      }
+    ],
+    "pitfall": "در فارسی اسم جنسیت ندارد و خیلی‌ها می‌گویند «der Einladung» یا «das Einladung». درست است: die Einladung، چون هر اسم با ung مؤنث است."
+  }
+]

@@ -1,0 +1,713 @@
+[
+  {
+    "group": "trends",
+    "de": "die Straßenkunst",
+    "en": "street art",
+    "fa": "هنر خیابانی",
+    "example": "Die Straßenkunst gefällt mir sehr.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "das Graffiti, -s",
+    "en": "graffiti",
+    "fa": "گرافیتی",
+    "example": "Das Graffiti an der Wand ist bunt.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "die Mauer, -n",
+    "en": "wall (outdoor)",
+    "fa": "دیوار (بیرونی)، حصار",
+    "example": "Auf der Mauer sitzt eine Katze.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "malen",
+    "en": "to paint",
+    "fa": "نقاشی کردن",
+    "example": "Die Kinder malen ein Bild.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "schmutzig",
+    "en": "dirty",
+    "fa": "کثیف",
+    "example": "Die Straße ist heute schmutzig.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "sauber",
+    "en": "clean",
+    "fa": "تمیز",
+    "example": "Mein Zimmer ist sauber.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "der Trend, -s",
+    "en": "trend",
+    "fa": "روند، مُد",
+    "example": "Dieser Trend kommt aus Berlin.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "beliebt",
+    "en": "popular",
+    "fa": "محبوب",
+    "example": "Das Café ist bei Studenten beliebt.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "die Stadt, ¨-e",
+    "en": "city, town",
+    "fa": "شهر",
+    "example": "Ich mag meine Stadt.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "der Künstler, -",
+    "en": "artist",
+    "fa": "هنرمند",
+    "example": "Der Künstler malt eine große Wand.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "die Farbe, -n",
+    "en": "colour; paint",
+    "fa": "رنگ",
+    "example": "Die Farbe ist rot.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "die Sprühdose, -n",
+    "en": "spray can",
+    "fa": "اسپری رنگ",
+    "example": "Er hat eine Sprühdose in der Hand.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "erlaubt",
+    "en": "allowed",
+    "fa": "مجاز",
+    "example": "Sprayen ist hier nicht erlaubt.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "trends",
+    "de": "verboten",
+    "en": "forbidden",
+    "fa": "ممنوع",
+    "example": "Parken ist hier verboten.",
+    "level": 2,
+    "extra": true
+  },
+  {
+    "group": "feelings",
+    "de": "sich setzen",
+    "en": "to sit down",
+    "fa": "نشستن",
+    "example": "Ich setze mich neben dich.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich erinnern",
+    "en": "to remember (an + Akk.)",
+    "fa": "به یاد آوردن (به یاد چیزی بودن)",
+    "example": "Ich erinnere mich an unseren Urlaub.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich beschweren",
+    "en": "to complain (über + Akk.)",
+    "fa": "شکایت کردن (از)",
+    "example": "Wir beschweren uns über den Lärm.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich fühlen",
+    "en": "to feel",
+    "fa": "احساس کردن",
+    "example": "Ich fühle mich heute gut.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich ärgern",
+    "en": "to be annoyed (über + Akk.)",
+    "fa": "عصبانی شدن، حرص خوردن",
+    "example": "Ich ärgere mich über den Regen.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich freuen",
+    "en": "to be happy (auf / über + Akk.)",
+    "fa": "خوشحال بودن؛ مشتاق بودن",
+    "example": "Wir freuen uns auf das Wochenende.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich interessieren",
+    "en": "to be interested (für + Akk.)",
+    "fa": "علاقه داشتن (به)",
+    "example": "Er interessiert sich für Kunst.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich entschuldigen",
+    "en": "to apologise (für + Akk.)",
+    "fa": "عذرخواهی کردن",
+    "example": "Ich entschuldige mich für die Verspätung.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich treffen",
+    "en": "to meet",
+    "fa": "همدیگر را دیدن، قرار گذاشتن",
+    "example": "Wir treffen uns um sechs Uhr.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich verspäten",
+    "en": "to be late, to run late",
+    "fa": "تأخیر داشتن",
+    "example": "Der Zug verspätet sich um zehn Minuten.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich entspannen",
+    "en": "to relax",
+    "fa": "استراحت و آرامش کردن",
+    "example": "Am Sonntag entspanne ich mich zu Hause.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich langweilen",
+    "en": "to be bored",
+    "fa": "حوصله‌ام سر رفتن",
+    "example": "Er langweilt sich im Kino.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "feelings",
+    "de": "sich verlieben",
+    "en": "to fall in love (in + Akk.)",
+    "fa": "عاشق شدن (عاشق ... شدن)",
+    "example": "Sie verliebt sich in die Stadt.",
+    "level": 4,
+    "extra": true
+  },
+  {
+    "group": "feelings",
+    "de": "sich beeilen",
+    "en": "to hurry",
+    "fa": "عجله کردن",
+    "example": "Wir müssen uns beeilen.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich bedanken",
+    "en": "to say thank you (für + Akk.)",
+    "fa": "تشکر کردن",
+    "example": "Ich bedanke mich für die Einladung.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "sich unterhalten",
+    "en": "to chat, to talk (über + Akk.)",
+    "fa": "گپ زدن، صحبت کردن",
+    "example": "Wir unterhalten uns über den Film.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "glücklich",
+    "en": "happy",
+    "fa": "خوشبخت، خوشحال",
+    "example": "Sie ist heute sehr glücklich.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "wütend",
+    "en": "angry",
+    "fa": "خشمگین",
+    "example": "Er ist wütend, weil der Bus nicht kommt.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "traurig",
+    "en": "sad",
+    "fa": "غمگین",
+    "example": "Das Ende des Films ist traurig.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "feelings",
+    "de": "nervös",
+    "en": "nervous",
+    "fa": "عصبی، دلشوره‌دار",
+    "example": "Vor dem Auftritt bin ich nervös.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "der Rucksack, ¨-e",
+    "en": "rucksack, backpack",
+    "fa": "کوله‌پشتی",
+    "example": "Mein Rucksack ist sehr schwer.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "per Anhalter fahren",
+    "en": "to hitchhike",
+    "fa": "اتواستاپ کردن",
+    "example": "Sie fährt per Anhalter nach Italien.",
+    "level": 4,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "das Ziel, -e",
+    "en": "destination; goal",
+    "fa": "مقصد؛ هدف",
+    "example": "Unser Ziel ist das Meer.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "das Tempo",
+    "en": "speed, pace",
+    "fa": "سرعت، آهنگ حرکت",
+    "example": "Das Tempo ist mir zu schnell.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "die Klima-Tour, -en",
+    "en": "climate tour",
+    "fa": "تور اقلیمی (سفر برای محیط زیست)",
+    "example": "Die Klima-Tour startet im Mai.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "die Reise, -n",
+    "en": "trip, journey",
+    "fa": "سفر",
+    "example": "Die Reise dauert drei Tage.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "die E-Mail, -s",
+    "en": "e-mail",
+    "fa": "ایمیل",
+    "example": "Ich schreibe dir eine E-Mail.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "der Termin, -e",
+    "en": "appointment; date",
+    "fa": "قرار ملاقات، وقت",
+    "example": "Ich habe morgen einen Termin.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "die Verspätung, -en",
+    "en": "delay",
+    "fa": "تأخیر",
+    "example": "Der Zug hat zehn Minuten Verspätung.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "vereinbaren",
+    "en": "to arrange, to agree on",
+    "fa": "هماهنگ کردن، توافق کردن",
+    "example": "Wir vereinbaren einen Termin.",
+    "level": 4,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "verschieben",
+    "en": "to postpone, to move",
+    "fa": "به تعویق انداختن، جابه‌جا کردن",
+    "example": "Kannst du den Termin verschieben?",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "absagen",
+    "en": "to cancel, to call off",
+    "fa": "لغو کردن",
+    "example": "Ich muss den Termin leider absagen.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "bestätigen",
+    "en": "to confirm",
+    "fa": "تأیید کردن",
+    "example": "Bitte bestätigen Sie den Termin.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "das Gepäck",
+    "en": "luggage",
+    "fa": "بار و بنه، چمدان",
+    "example": "Mein Gepäck ist im Zug.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "die Unterkunft, ¨-e",
+    "en": "accommodation",
+    "fa": "محل اقامت",
+    "example": "Wir suchen eine billige Unterkunft.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "pünktlich",
+    "en": "on time, punctual",
+    "fa": "به‌موقع، دقیق",
+    "example": "Der Zug ist heute pünktlich.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "travel",
+    "de": "der Fahrplan, ¨-e",
+    "en": "timetable",
+    "fa": "برنامهٔ حرکت (قطار، اتوبوس)",
+    "example": "Der Fahrplan hängt am Bahnhof.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "travel",
+    "de": "die Übernachtung, -en",
+    "en": "overnight stay",
+    "fa": "اقامت شبانه",
+    "example": "Die Übernachtung kostet 30 Euro.",
+    "level": 4,
+    "extra": true
+  },
+  {
+    "group": "film",
+    "de": "der Film, -e",
+    "en": "film, movie",
+    "fa": "فیلم",
+    "example": "Der Film beginnt um neun Uhr.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "das Kino, -s",
+    "en": "cinema",
+    "fa": "سینما",
+    "example": "Wir gehen heute ins Kino.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "das Open-Air-Kino, -s",
+    "en": "open-air cinema",
+    "fa": "سینمای روباز",
+    "example": "Das Open-Air-Kino ist im Park.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "der Lieblingsfilm, -e",
+    "en": "favourite film",
+    "fa": "فیلم محبوب",
+    "example": "Mein Lieblingsfilm ist eine Komödie.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "die Komödie, -n",
+    "en": "comedy",
+    "fa": "کمدی",
+    "example": "Eine Komödie ist lustig.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "der Krimi, -s",
+    "en": "crime film / thriller",
+    "fa": "فیلم یا کتاب جنایی",
+    "example": "Ich sehe gern einen Krimi.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "der Schauspieler, -",
+    "en": "actor",
+    "fa": "بازیگر",
+    "example": "Der Schauspieler ist sehr bekannt.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "die Handlung, -en",
+    "en": "plot",
+    "fa": "داستان، پیرنگ",
+    "example": "Die Handlung ist ganz einfach.",
+    "level": 4,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "die Leinwand, ¨-e",
+    "en": "screen (cinema)",
+    "fa": "پردهٔ سینما",
+    "example": "Die Leinwand ist riesig.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "spannend",
+    "en": "exciting, thrilling",
+    "fa": "هیجان‌انگیز",
+    "example": "Der Krimi ist wirklich spannend.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "lustig",
+    "en": "funny",
+    "fa": "خنده‌دار",
+    "example": "Der Film ist sehr lustig.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "film",
+    "de": "die Untertitel (Pl.)",
+    "en": "subtitles",
+    "fa": "زیرنویس",
+    "example": "Ich lese lieber die Untertitel.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "film",
+    "de": "das Popcorn",
+    "en": "popcorn",
+    "fa": "پاپ‌کورن",
+    "example": "Wir kaufen Popcorn im Kino.",
+    "level": 1,
+    "extra": true
+  },
+  {
+    "group": "film",
+    "de": "der Applaus",
+    "en": "applause",
+    "fa": "تشویق، کف زدن",
+    "example": "Am Ende gibt es viel Applaus.",
+    "level": 3,
+    "extra": true
+  },
+  {
+    "group": "poetry",
+    "de": "der Poetry Slam, -s",
+    "en": "poetry slam",
+    "fa": "پوئتری اسلم (مسابقهٔ شعرخوانی)",
+    "example": "Heute Abend gibt es einen Poetry Slam.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "das Gedicht, -e",
+    "en": "poem",
+    "fa": "شعر",
+    "example": "Ich schreibe ein Gedicht für dich.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "der Vers, -e",
+    "en": "verse, line of a poem",
+    "fa": "بیت، مصراع",
+    "example": "Der erste Vers ist sehr schön.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "der Reim, -e",
+    "en": "rhyme",
+    "fa": "قافیه",
+    "example": "Ein Reim klingt schön.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "reimen",
+    "en": "to rhyme",
+    "fa": "قافیه داشتن، قافیه ساختن",
+    "example": "Haus reimt sich auf Maus.",
+    "level": 4,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "die Bühne, -n",
+    "en": "stage",
+    "fa": "صحنه",
+    "example": "Der Dichter steht auf der Bühne.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "das Publikum",
+    "en": "audience",
+    "fa": "مخاطبان، تماشاگران",
+    "example": "Das Publikum klatscht laut.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "der Text, -e",
+    "en": "text",
+    "fa": "متن",
+    "example": "Ich lerne den Text auswendig.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "vortragen",
+    "en": "to recite, to perform",
+    "fa": "اجرا کردن، خواندن برای جمع",
+    "example": "Sie trägt ihr Gedicht vor.",
+    "level": 4,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "der Auftritt, -e",
+    "en": "performance, appearance",
+    "fa": "اجرا، حضور روی صحنه",
+    "example": "Morgen habe ich meinen ersten Auftritt.",
+    "level": 3,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "das Foto, -s",
+    "en": "photo",
+    "fa": "عکس",
+    "example": "Auf dem Foto lachen alle.",
+    "level": 1,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "lächeln",
+    "en": "to smile",
+    "fa": "لبخند زدن",
+    "example": "Die Frau auf dem Foto lächelt.",
+    "level": 2,
+    "extra": false
+  },
+  {
+    "group": "poetry",
+    "de": "sich benehmen",
+    "en": "to behave",
+    "fa": "رفتار کردن",
+    "example": "Die Kinder benehmen sich sehr gut.",
+    "level": 3,
+    "extra": false
+  }
+]

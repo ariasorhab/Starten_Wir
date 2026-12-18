@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "topic": "reflexive",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Ich freue ___ auf das Wochenende.",
+    "answer": "mich",
+    "why": "فاعل ich است، پس ضمیر بازتابی mich می‌شود."
+  },
+  {
+    "id": 2,
+    "topic": "reflexive",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Wie fühlst du ___ heute?",
+    "answer": "dich",
+    "why": "فاعل du است، پس ضمیر بازتابی dich می‌شود."
+  },
+  {
+    "id": 3,
+    "topic": "reflexive",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Lara beschwert ___ über den Lärm.",
+    "answer": "sich",
+    "why": "برای Lara که مثل sie است، ضمیر بازتابی sich می‌آید."
+  },
+  {
+    "id": 4,
+    "topic": "reflexive",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Ihr müsst ___ beeilen.",
+    "answer": "euch",
+    "why": "فاعل ihr است، پس ضمیر euch می‌شود و مصدر آخر جمله می‌ماند."
+  },
+  {
+    "id": 5,
+    "topic": "reflexive",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Wir treffen ___ um sechs Uhr vor dem Kino.",
+    "answer": "uns",
+    "why": "فاعل wir است، پس ضمیر بازتابی uns می‌شود."
+  },
+  {
+    "id": 6,
+    "topic": "prep_acc",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Ich freue mich ___ den Urlaub im Sommer. (in der Zukunft)",
+    "answer": "auf",
+    "why": "وقتی خوشحالی برای چیزی در آینده است، sich freuen auf می‌گوییم."
+  },
+  {
+    "id": 7,
+    "topic": "prep_acc",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Sie ärgert sich ___ die Verspätung.",
+    "answer": "über",
+    "why": "فعل sich ärgern همیشه با über می‌آید."
+  },
+  {
+    "id": 8,
+    "topic": "prep_acc",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Er interessiert sich ___ Streetart.",
+    "answer": "für",
+    "why": "فعل sich interessieren همیشه با für می‌آید."
+  },
+  {
+    "id": 9,
+    "topic": "prep_acc",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Ich denke oft ___ meine Heimat.",
+    "answer": "an",
+    "why": "فعل denken برای «فکر کردن به» حرف اضافهٔ an می‌گیرد."
+  },
+  {
+    "id": 10,
+    "topic": "prep_acc",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "___ wartest du? – Auf den Zug. (Sache)",
+    "answer": "Worauf",
+    "why": "فعل warten با auf می‌آید و برای چیز، worauf می‌پرسیم."
+  },
+  {
+    "id": 11,
+    "topic": "dies_dat",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Mit ___ Rucksack reise ich gern. (der Rucksack)",
+    "answer": "diesem",
+    "why": "بعد از mit داتیو می‌آید و برای اسم مذکر، diesem می‌شود."
+  },
+  {
+    "id": 12,
+    "topic": "dies_dat",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "In ___ Stadt gibt es viel Streetart. (die Stadt)",
+    "answer": "dieser",
+    "why": "اسم مؤنث در داتیو dieser می‌گیرد."
+  },
+  {
+    "id": 13,
+    "topic": "dies_dat",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Ich gehe mit ___ Freunden ins Kino. (die Freunde)",
+    "answer": "diesen",
+    "why": "بعد از mit، جمع در داتیو diesen می‌گیرد و اسم هم n می‌گیرد."
+  },
+  {
+    "id": 14,
+    "topic": "dies_dat",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Bei ___ Wetter bleibe ich zu Hause. (das Wetter)",
+    "answer": "diesem",
+    "why": "بعد از bei داتیو می‌آید و برای اسم خنثی، diesem می‌شود."
+  },
+  {
+    "id": 15,
+    "topic": "time_prep",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "___ Sommer fahre ich nach Wien. (in + dem)",
+    "answer": "Im",
+    "why": "برای فصل‌ها in + dem می‌گوییم و کوتاه‌شده‌اش im است."
+  },
+  {
+    "id": 16,
+    "topic": "time_prep",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "___ des Films schläft er ein. (در طول)",
+    "answer": "Während",
+    "why": "برای «در طول» یک رویداد، während با ژنتیو می‌آید."
+  },
+  {
+    "id": 17,
+    "topic": "time_prep",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "In ___ Stunde beginnt das Konzert. (eine Stunde)",
+    "answer": "einer",
+    "why": "بعد از in داتیو می‌آید و برای مؤنث، einer می‌شود."
+  },
+  {
+    "id": 18,
+    "topic": "verb_noun",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Das ___ macht mir Spaß. (malen)",
+    "answer": "Malen",
+    "why": "مصدر با das اسم می‌شود و حرف اولش بزرگ است."
+  },
+  {
+    "id": 19,
+    "topic": "verb_noun",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Vielen Dank für die ___. (einladen)",
+    "answer": "Einladung",
+    "why": "ریشهٔ فعل + ung اسم مؤنث می‌سازد، پس die Einladung."
+  },
+  {
+    "id": 20,
+    "topic": "verb_noun",
+    "instruction": "جای خالی را با کلمهٔ درست پر کنید.",
+    "prompt": "Wir brauchen eine ___ für den Termin. (bestätigen)",
+    "answer": "Bestätigung",
+    "why": "ریشهٔ bestätigen + ung می‌شود Bestätigung و مؤنث است."
+  }
+]

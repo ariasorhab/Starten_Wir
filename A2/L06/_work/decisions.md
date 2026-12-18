@@ -11,3 +11,4 @@
 ## Log
 (see Active)
 - D-L6-7 T2 changes 5 files (builder, CSS, generated HTML, PDF, previews) – one booklet; not split (same as L05 D-v2-2).
+- D-L6-8 Review T1 ACCEPTED with minor fix: example for das Tempo changed to "Das Tempo ist mir zu schnell." (old 'im langsamen Tempo' unidiomatic). Flags F1-F4 to checkpoint.
