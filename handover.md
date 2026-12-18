@@ -15,6 +15,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 
 - A2/L04 "Die Ferienwohnung": v2 delivered 2026-12-11 – rebuilt from the user's photos; Downloads/A2/L04/Deutsch-A2-L04.pdf (20 pages, plum: 32 diagrams/charts, more Persian explanation, 77 words, 20 questions + explained answers, cheat sheet). Replaces v1 of 2026-12-10 (in git history). APPROVED by the user 2026-12-11 00:53.
 - A2/L05 "Guten Appetit!": published 2026-12-12 in forest green. The user APPROVED the 12-page main edition, `Downloads/A2/L05/Deutsch-A2-L05.pdf`. The user requested publication of the 61-page long edition, `Downloads/A2/L05/Deutsch-A2-L05_Long.pdf`. Both have 76 trilingual entries and 20 questions with explained answers. The long version adds 10 guided pages and 180 indexed visuals across 60 subtopics. Details and rebuild instructions: [A2/L05/_work/handover.md](A2/L05/_work/handover.md).
+- A2/L06 "Trends & mehr": draft built 2026-12-18 (14 pages, raspberry, 58 diagrams); waiting for user approval. Details: A2/L06/_work/handover.md
   - 2026-12-18: main edition replaced by **v2** (APPROVED 10:52): same 12 pages and content, 34 new diagrams/charts, Persian «در یک نگاه» box on every page and «چرا؟» boxes. Built by `A2/L05/_work/source/build_compact_v2.py`. This richer style (more diagrams, more simple Persian) is the reference for future lessons.
 
 ## Project rules (standing, user 2026-12-06)
