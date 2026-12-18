@@ -1,7 +1,7 @@
 # Handover – Starten Wir (main)
 Storage: GitHub ariasorhab/Starten_Wir:/ (root handover.md; per lesson <A1|A2>/<folder>/_work/)
 Code: GitHub ariasorhab/Starten_Wir@main:(see latest commit) · finished PDFs/APK in Downloads/<course>/<lesson>/
-Prompt version: Orchestrator-GPT v1.0.1 - Last updated: 2026-12-12 - Mode: Auto
+Prompt version: Orchestrator v6.14 - Last updated: 2026-12-18 - Mode: Auto
 
 ## In one minute
 Course materials for Persian-speaking German learners. Two course roots: A1/ (Starten wir! A1) and A2/ (Starten wir! A2), one subfolder per lesson or old lesson block. Finished files for learners live only in Downloads/ (README with one-click links); A1/ and A2/ hold the _work/ folders. Repository is public (user decision).
@@ -41,7 +41,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - 2026-12-12, A2 L05: publish the approved 12-page edition under the standard filename and keep the expanded edition as a clearly labeled long download.
 
 ## Waiting on the user
-- nothing
+- A2 L05 v2 (12 pages, more diagrams + Persian, user request 2026-12-18): draft built and reviewed; approve to replace Downloads/A2/L05/Deutsch-A2-L05.pdf. Details: A2/L05/_work/handover.md
 
 ## Next options
 A2 Lektion 6 is next. Use the approved Lesson 5 compact layout as a reference, with a new theme colour and visual Persian explanations.
