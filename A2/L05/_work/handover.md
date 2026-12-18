@@ -42,7 +42,7 @@ Check that the main PDF has 12 pages, the long PDF has 61 pages, and the chapter
 - The published v1 file is replaced only after the user approves the v2 draft (v1 stays in git history).
 - T1 result 2026-12-18: ACCEPTED by orchestrator review (validator exit 0: 186 svg, 34 v2-diagram, 20 fa-explain, 76 words, 20 questions + reasons, no overflow; all 12 pages viewed). Sub-agent flags F1-F7 in `outputs/T1/return.md` (e.g. F3 no writing line on quiz page, F4 new example amounts on p7 and a 4th bin gelbe Tonne).
 - Draft not committed (rebuildable): run `python3 build_compact_v2.py` in source/, then print `source/compact_v2/booklet.html` to A4 PDF (Playwright, backgrounds on).
-- Waiting on the user: approve v2 and the flags. On approval: replace `Downloads/A2/L05/Deutsch-A2-L05.pdf` with v2 (v1 stays in git history), keep the Long edition as is, update root handover.
+- APPROVED by the user 2026-12-18 10:52 ("Put it"), flags F1-F7 accepted. v2 published as `Downloads/A2/L05/Deutsch-A2-L05.pdf` (v1 in git history). Long edition unchanged. Rebuild v2 with `build_compact_v2.py` (not build_compact.py).
 
 ## Next
 
