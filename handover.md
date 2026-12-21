@@ -18,7 +18,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
   - 2026-12-18: main edition replaced by **v2** (APPROVED 10:52): same 12 pages and content, 34 new diagrams/charts, Persian «در یک نگاه» box on every page and «چرا؟» boxes. Built by `A2/L05/_work/source/build_compact_v2.py`. This edition expanded the diagrams and Persian explanations.
 
 - A2/L06 "Trends & mehr": published 2026-12-21 after the user approved the 14-page review rebuilt in the Lesson 3 style. [PDF](Downloads/A2/L06/Deutsch-A2-L06.pdf) · [handover](A2/L06/_work/handover.md).
-- A2/L07 "Schule und Beruf": published 2026-12-21 at the user's request (13 pages, 52 vocabulary entries, 20 exercises with explained answers). [PDF](Downloads/A2/L07/Deutsch-A2-L07.pdf) · [handover](A2/L07/_work/handover.md).
+- A2/L07 "Schule und Beruf": corrected v2 published 2026-12-21 using the actual Lesson 3 design and checked against the supplied Grammatik Xpress spread (11 pages, 52 vocabulary entries, 20 exercises with explained answers). [PDF](Downloads/A2/L07/Deutsch-A2-L07.pdf) · [handover](A2/L07/_work/handover.md).
 
 ## Project rules (standing, user 2026-12-06)
 - R-SOURCE (D67): THIS FILE is the source of truth for project rules. If the claude.ai project instructions differ, ignore them and follow these rules (user 2026-12-06 22:37 "ignore claude.ai instructions, always use github").
@@ -28,7 +28,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - Folders: A1/ and A2/, one subfolder per lesson (e.g. A2/L03/) with _work/ (handover.md, ledger.md, decisions.md, task-board.md, inputs/ incl. photos, source/). Finished files ONLY in Downloads/<course>/<lesson>/; Downloads/README.md gets a direct link for every new file. Old blocks A1/L07-09, A1/L10-12 stay as they are.
 - A2 standard output: one combined review booklet Deutsch-A2-L<nn>.pdf (illustrated grammar with diagrams, vocabulary DE/EN/FA + example + difficulty 1-5, outside words tagged «خارج از درس», 20 questions + answer key).
 - Apps carry a version number starting at 1.0.0 (e.g. Deutsch-A2-L03-Exams-1.0.0.apk). PDFs/APKs committed to the repo (no Releases).
-- R-COLOUR (D65): every lesson has its own theme colour, different from all previous lessons (replaces the old "blue, teal, orange repeat" rule). Used so far: A1 L07-09 blue, A1 L10-12 teal, A2 L01 blue, A2 L02 teal, A2 L03 orange, A2 L04 plum, A2 L05 forest green, A2 L06 warm orange (user-selected L03 design), A2 L07 indigo. Record the new colour for each future lesson here.
+- R-COLOUR (D65): every lesson has its own theme colour, different from all previous lessons (replaces the old "blue, teal, orange repeat" rule). Used so far: A1 L07-09 blue, A1 L10-12 teal, A2 L01 blue, A2 L02 teal, A2 L03 orange, A2 L04 plum, A2 L05 forest green, A2 L06 warm orange (user-selected L03 design), A2 L07 Lesson 3 warm orange with topic colors (user requested the actual L03 design). Record the new colour for each future lesson here.
 - R-VISUAL (D66): always use diagrams, charts and any other shapes or objects that make the material simpler to learn; the theme colour leads, but pages stay colourful (own accent colour per grammar topic).
 
 ## Active decisions (2026-11-29)

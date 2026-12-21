@@ -63,7 +63,7 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 
 | File | Contents | Pages | Download |
 |---|---|---:|---|
-| Deutsch-A2-L07.pdf | جزوهٔ مصور مدرسه و کار، واژه‌ها و ۲۰ تمرین با پاسخ تشریحی | 13 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L07/Deutsch-A2-L07.pdf) |
+| Deutsch-A2-L07.pdf | جزوهٔ مصور مدرسه و کار، واژه‌ها و ۲۰ تمرین با پاسخ تشریحی | 11 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L07/Deutsch-A2-L07.pdf) |
 
 ---
 

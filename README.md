@@ -20,7 +20,7 @@ Free German learning materials for Persian-speaking A1/A2 learners: exam questio
 | [A2/L05](Downloads/A2/L05) | A2 Lektion 5 · Guten Appetit! | Review booklet PDF + long edition | approved 12-page review, 61-page long version, 76 words, 20 questions + explained answers |
 
 | [A2/L06](Downloads/A2/L06) | A2 Lektion 6 · Trends & mehr | Review booklet PDF | 14 pages, 79 words, 20 questions + explained answers |
-| [A2/L07](Downloads/A2/L07) | A2 Lektion 7 · Schule und Beruf | Review booklet PDF | 13 pages, 52 words, 20 questions + explained answers |
+| [A2/L07](Downloads/A2/L07) | A2 Lektion 7 · Schule und Beruf | Review booklet PDF | 11 pages, 52 words, 20 questions + explained answers |
 
 ## Repository layout
 
