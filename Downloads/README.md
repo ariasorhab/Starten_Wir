@@ -53,5 +53,19 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 | Deutsch-A2-L05.pdf | Review booklet v2 · نسخهٔ اصلی ۱۲ صفحه‌ای، با ۳۴ نمودار و شکل تازه، کادر «در یک نگاه» در هر صفحه، آموزش تصویری، توضیح فارسی، ۷۶ واژهٔ سه‌زبانه و ۲۰ تمرین با پاسخ تشریحی | 12 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L05/Deutsch-A2-L05.pdf) |
 | Deutsch-A2-L05_Long.pdf | Long version · نسخهٔ مفصل، با ۱۰ آموزش تصویری قدم‌به‌قدم و فهرست پیونددار ۶۰ مبحث، همراه با ۳ تصویر آموزشی برای هر مبحث | 61 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L05/Deutsch-A2-L05_Long.pdf) |
 
----Android app: after downloading the APK, allow "install from unknown sources" on your phone.
+### Lektion 6 – Trends & mehr · [folder](A2/L06)
+
+| File | Contents | Pages | Download |
+|---|---|---:|---|
+| Deutsch-A2-L06.pdf | ۵ موضوع دستوری، ۷۹ واژه و ۲۰ تمرین با پاسخ تشریحی | 14 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L06/Deutsch-A2-L06.pdf) |
+
+### Lektion 7 – Schule und Beruf · [folder](A2/L07)
+
+| File | Contents | Pages | Download |
+|---|---|---:|---|
+| Deutsch-A2-L07.pdf | جزوهٔ مصور مدرسه و کار، واژه‌ها و ۲۰ تمرین با پاسخ تشریحی | 13 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L07/Deutsch-A2-L07.pdf) |
+
+---
+
+Android app: after downloading the APK, allow "install from unknown sources" on your phone.
 اپ اندروید: پس از دانلود فایل APK، نصب از «منابع ناشناس» را در گوشی فعال کنید.

@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FONT_DIR = HERE.parents[2] / "L04" / "_work" / "inputs" / "fonts"
+FONT_DIR = HERE.parents[2] / "L03" / "_work" / "inputs" / "fonts"
 OUT = HERE / "booklet" / "booklet.html"
 DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 ARABIC = "U+0600-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF"
@@ -227,16 +227,12 @@ def examples_html(topic, n=None):
 # ================================================================= PAGES
 def p1():
     hero = (
-        '<div class="hero"><div class="ht"><h1>Starten wir! A2</h1><h2>Lektion 6 · Trends &amp; mehr</h2>'
-        '<p>جزوهٔ مرور درس ششم: ساده، تصویری و پر از نمودار. با هر صفحه یک قدم جلو می‌روی.</p></div>'
-        f'<div class="art">{ic("spray", "#C2185B", "#880E4F")}{ic("rucksack", "#EF6C00", "#8a3a00")}{ic("projector", "#3949AB", "#1A237E")}{ic("mic", "#00897B", "#00574B")}</div></div>'
+        '<div class="hero"><span class="cover-level">A2 · Lektion 6</span>'
+        '<h2>جزوهٔ مروری درس ۶ — <bdi dir="ltr">Starten wir! A2</bdi></h2>'
+        '<h1>Trends &amp; mehr</h1>'
+        '<p>ترندها و موضوع‌های دیگر</p>'
+        '<p class="cover-small">هنر خیابانی · سفر با کوله‌پشتی · سینمای روباز · اجرای شعر</p></div>'
     )
-    ex = explain([
-        "این جزوه ۱۴ صفحه دارد: دستور زبان، ایمیل، واژه‌ها، تمرین و جواب.",
-        "درس ۶ چهار بخش دارد: A تا D. هر بخش یک موضوع و یک نماد دارد.",
-        "پنج موضوع دستوری یاد می‌گیری. هر کدام در جزوه رنگ خودش را دارد.",
-        "اول صفحه‌ها را بخوان، بعد واژه‌ها را مرور کن، آخر سؤال‌ها را جواب بده.",
-    ], "rasp", "book")
     stops = [
         ("A", "spray", "Streetart", "از ترند و شهر حرف می‌زنیم و می‌گوییم چه چیزی را در شهرمان دوست داریم.", RASP, DARK),
         ("B", "rucksack", "Mit dem Rucksack", "ایمیل نیمه‌رسمی می‌نویسیم، قرار می‌گذاریم و تأخیر را توضیح می‌دهیم.", "#EF6C00", "#8a3a00"),
@@ -249,31 +245,35 @@ def p1():
         if i < 3:
             parts.append(f'<div class="link">{arrow_r(RASP, 20, 12, "ar").replace("<path", "<g transform=\"translate(20 0) scale(-1 1)\"><path").replace("</svg>", "</g></svg>")}</div>')
     route = dia("مسیر درس: چهار ایستگاه A تا D", f'<div class="route">{"".join(parts)}</div>')
-    # what you learn: bars from quiz counts
-    cnt = {k: sum(1 for q in QUIZ if q["topic"] == k) for k in TOPIC}
-    names = [("reflexive", "فعل‌های بازتابی", "Reflexive Verben", "mirror"), ("prep_acc", "فعل + حرف اضافه + Akk.", "Verb + Präp.", "puzzle"),
-             ("dies_dat", "dies- در داتیو", "dies- im Dativ", "hand"), ("time_prep", "in و während", "Zeit", "clock"), ("verb_noun", "فعل ← اسم", "Verb → Nomen", "noun")]
-    bars = []
-    for k, t, g, icn in names:
-        a, d, p = TOPIC[k]
-        w = cnt[k] * 100 / 5
-        bars.append(
-            f'<div class="bar">{ic(icn, a, d)}<span>{fa(t)}</span>'
-            f'<svg class="b" viewBox="0 0 100 6" preserveAspectRatio="none"><rect width="100" height="6" rx="3" fill="{p}"/><rect width="{w}" height="6" rx="3" fill="{a}"/></svg>'
-            f'<span class="val">{pn(cnt[k])}</span></div>'
-        )
-    learn = dia("تو چه یاد می‌گیری؟ تعداد سؤال تمرین برای هر موضوع", f'<div class="bars">{"".join(bars)}</div>')
-    labels = ["معرفی", "بازتابی ۱", "بازتابی ۲", "فعل+حرف ۱", "فعل+حرف ۲", "dies-", "in/während", "فعل←اسم", "ایمیل", "واژه ۱", "واژه ۲", "سؤال", "جواب", "خلاصه"]
-    cols = [RASP, "#00897B", "#00897B", "#3949AB", "#3949AB", "#EF8F00", "#2E7D32", "#7B1FA2", RASP, RASP, RASP, RASP, RASP, RASP]
-    tiles = "".join(f'<div class="tile" style="--tc:{cols[i]}"><b>{pn(i + 1)}</b><small>{fa(labels[i])}</small></div>' for i in range(14))
-    pm = dia("نقشهٔ جزوه: ۱۴ صفحه، هر رنگ یک موضوع", f'<div class="tiles">{tiles}</div>')
-    stats = (
-        f'<div class="stats"><div class="stat">{ic("book")}<div><b>{pn(len(WORDS))}</b><span>واژه</span></div></div>'
-        f'<div class="stat">{ic("pencil")}<div><b>{pn(len(QUIZ))}</b><span>سؤال تمرین</span></div></div>'
-        f'<div class="stat">{ic("star")}<div><b>۵</b><span>موضوع دستوری</span></div></div></div>'
-    )
-    st = dia("درس ششم با عدد", stats)
-    return sheet(1, "درس ۶: ترند و بیشتر", "Lektion 6 · Trends & mehr", "rasp", hero + ex + route + learn + pm + st, "star", gap=4.5)
+    nodes = [
+        ("Reflexive Verben", "فعل‌های بازتابی", "۲–۳", "#00897B"),
+        ("Verb + Präposition", "فعل و حرف اضافه با آکوزاتیو", "۴–۵", "#3949AB"),
+        ("dies- im Dativ", "صرف اشاره در داتیو", "۶", "#925100"),
+        ("in und während", "زمان و مدت رویداد", "۷", "#2E7D32"),
+        ("Verb → Nomen", "ساختن اسم از فعل", "۸", "#7B1FA2"),
+        ("E-Mail", "ایمیل نیمه‌رسمی", "۹", "#A33B00"),
+        ("Wortschatz", "۷۹ واژه با مثال و درجهٔ سختی", "۱۰–۱۱", "#045883"),
+        ("Quiz & Lösungen", "۲۰ سؤال، پاسخ و مرور نهایی", "۱۲–۱۴", "#A31D50"),
+    ]
+    cards = []
+    for i, (german, persian, pages, color) in enumerate(nodes):
+        column = 1 if i % 2 == 0 else 3
+        row = i // 2 + 1
+        cards.append(f'<div class="cover-node" style="--node:{color};grid-column:{column};grid-row:{row}">'
+                     f'<small>ص {pages}</small>{de(german)}<span>{persian}</span></div>')
+    hub = '<div class="cover-hub"><bdi dir="ltr">Lektion 6</bdi><small>درس ۶</small></div>'
+    pm = dia("درون این جزوه چه خبر است؟", f'<div class="cover-map">{hub}{"".join(cards)}</div>')
+    goals = dia("بعد از این جزوه می‌توانی …", '<div class="cover-goals">'
+                '<div>دربارهٔ احساساتت حرف بزنی' + de("Ich freue mich auf das Kino.") + '</div>'
+                '<div>زمان را دقیق بگویی' + de("In einer Stunde geht es los.") + '</div>'
+                '<div>از فعل اسم بسازی' + de("malen → das Malen") + '</div>'
+                '<div>برای هماهنگی قرار ایمیل بنویسی' + de("Passt Ihnen Freitag?") + '</div></div>')
+    steps = dia("سه قدم برای یادگیری آسان", '<div class="cover-goals cover-steps">'
+                '<div>۱. نمودار و مثال را کنار هم بخوان.</div>'
+                '<div>۲. واژه‌ها را با آرتیکل و جمله مرور کن.</div>'
+                '<div>۳. آزمون را حل کن و دلیل پاسخ را بخوان.</div></div>')
+    legend = '<div class="cover-legend">رنگ حرف تعریف <b style="color:#1565C0">der</b> مذکر <b style="color:#C62848">die</b> مؤنث <b style="color:#17723B">das</b> خنثی <b style="color:#7B1FA2">Plural</b> جمع</div>'
+    return sheet(1, "درس ۶", "Trends & mehr", "rasp", hero + pm + route + goals + steps + legend, "star", gap=3.0)
 
 
 def mirror_cards():
@@ -466,7 +466,7 @@ def p6():
         "{{dies-}} یعنی «این». پایانش مثل پایان {{der / die / das}} عوض می‌شود.".replace("{{", "").replace("}}", ""),
         "بعد از mit، bei، von، zu، aus، nach حالت داتیو داریم.",
         "داتیو: der → diesem، die → dieser، das → diesem، جمع → diesen.",
-        "در جمع، به اسم هم یک n اضافه می‌شود: mit diesen Freunden.",
+        "در جمع، اگر اسم به n یا s ختم نشود، معمولاً n می‌گیرد: mit diesen Freunden؛ mit diesen Autos.",
     ], "dies_dat", "hand")
     items = [("m", "der Rucksack", "dieser", "diesem", "مذکر", "mit diesem Rucksack"), ("f", "die Stadt", "diese", "dieser", "مؤنث", "in dieser Stadt"),
              ("n", "das Wetter", "dieses", "diesem", "خنثی", "bei diesem Wetter"), ("p", "die Freunde", "diese", "diesen", "جمع", "mit diesen Freunden")]
@@ -750,9 +750,9 @@ def p14():
     vn = '<div class="mini"><span class="tg">malen → das Malen</span><span class="tg" style="background:#E53935">erinnern → die Erinnerung</span></div>'
     c1 = cs("reflexive", "فعل بازتابی", "Reflexive Verben", refl, "ضمیر با فاعل عوض می‌شود؛ فعل جای دوم است.", "mirror")
     c2 = cs("prep_acc", "فعل + حرف + Akk.", "Verb + Präposition", prep, "حرف اضافه ثابت است؛ برای چیز Wo(r)- و برای آدم wen.", "puzzle")
-    c3 = cs("dies_dat", "dies- در داتیو", "dies- im Dativ", dies, "-em / -er / -em / -en؛ در جمع اسم هم n می‌گیرد.", "hand")
-    c4 = cs("time_prep", "in و während", "Zeitpräpositionen", tp, "in = نقطه یا بعد از مدت؛ während = در طول رویداد.", "clock")
-    c5 = cs("verb_noun", "فعل ← اسم", "Wortbildung", vn, "das + مصدر = خنثی؛ -ung = مؤنث (die).", "noun")
+    c3 = cs("dies_dat", "dies- در داتیو", "dies- im Dativ", dies, "-em / -er / -em / -en؛ در جمع اسم n می‌گیرد، مگر آنکه به n یا s ختم شود.", "hand")
+    c4 = cs("time_prep", "in و während", "Zeitpräpositionen", tp, "in = موقعیت/بازهٔ زمانی یا بعد از مدت؛ während = مدت یک رویداد.", "clock")
+    c5 = cs("verb_noun", "فعل ← اسم", "Wortbildung", vn, "das + مصدر = خنثی؛ پسوند اسم‌ساز -ung مؤنث است (die).", "noun")
     can = [
         "می‌توانم ضمیر بازتابی را برای هر شخص بگویم.", "فعل و حرف اضافهٔ ثابت را می‌دانم و Akk. می‌گذارم.", "می‌توانم با dies- و داتیو جمله بسازم.",
         "فرق in و während را می‌دانم.", "می‌توانم از فعل اسم بسازم (das Malen، die Einladung).", "می‌توانم ایمیل کوتاه برای قرار بنویسم.",

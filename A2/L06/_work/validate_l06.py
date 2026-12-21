@@ -7,6 +7,7 @@ Prints one PASS/FAIL line per check; exit 0 only if all pass.
 """
 import html
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -86,7 +87,7 @@ def booklet(html_path, pdf_path):
     check("all 20 prompts present", all(re.sub(r"\s+", " ", q["prompt"]) in text for q in quiz))
     check("all 20 Persian reasons present", all(re.sub(r"\s+", " ", q["why"]) in text for q in quiz))
     with sync_playwright() as p:
-        b = p.chromium.launch(executable_path="/usr/bin/google-chrome")
+        b = p.chromium.launch(executable_path=os.environ.get("STARTEN_WIR_CHROMIUM"))
         pg = b.new_page()
         pg.goto(Path(html_path).resolve().as_uri())
         pg.emulate_media(media="print")
@@ -97,7 +98,7 @@ def booklet(html_path, pdf_path):
         b.close()
     check("html has 14 .sheet pages", len(info) == 14, str(len(info)))
     check("no page overflows", not any(i["over"] for i in info), str([k + 1 for k, i in enumerate(info) if i["over"]]))
-    check("one fa-explain box on every page", all(i["exp"] >= 1 for i in info))
+    check("one fa-explain box on every interior page", all(i["exp"] >= 1 for i in info[1:]))
     low = [k + 1 for k, i in enumerate(info) if 1 <= k <= 12 and i["dia"] < 2]
     check("2+ v2-diagram blocks on each of pages 2-13", not low, str(low))
     total = sum(i["dia"] for i in info)
