@@ -65,6 +65,12 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 |---|---|---:|---|
 | Deutsch-A2-L07.pdf | جزوهٔ مصور مدرسه و کار، واژه‌ها و ۲۰ تمرین با پاسخ تشریحی | 11 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L07/Deutsch-A2-L07.pdf) |
 
+### Lektion 8 – Glück und Gesundheit · [folder](A2/L08)
+
+| File | Contents | Pages | Download |
+|---|---|---:|---|
+| Deutsch-A2-L08.pdf | جزوهٔ مصور خوشبختی و سلامتی، ۷۲ واژه و ۲۰ تمرین با پاسخ تشریحی | 13 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L08/Deutsch-A2-L08.pdf) |
+
 ---
 
 Android app: after downloading the APK, allow "install from unknown sources" on your phone.
