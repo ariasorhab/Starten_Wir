@@ -20,7 +20,7 @@ Course materials for Persian-speaking German learners. Two course roots: A1/ (St
 - A2/L06 "Trends & mehr": published 2026-12-21 after the user approved the 14-page review rebuilt in the Lesson 3 style. [PDF](Downloads/A2/L06/Deutsch-A2-L06.pdf) · [handover](A2/L06/_work/handover.md).
 - A2/L07 "Schule und Beruf": corrected v2 published 2026-12-21 using the actual Lesson 3 design and checked against the supplied Grammatik Xpress spread (11 pages, 52 vocabulary entries, 20 exercises with explained answers). [PDF](Downloads/A2/L07/Deutsch-A2-L07.pdf) · [handover](A2/L07/_work/handover.md).
 
-- A2/L08 "Glück und Gesundheit": review booklet built 2026-12-29, awaiting user review (13 pages, violet theme, B Nazanin Persian, 72 vocabulary entries, 20 exercises with explained answers). [PDF](Downloads/A2/L08/Deutsch-A2-L08.pdf) · [handover](A2/L08/_work/handover.md).
+- A2/L08 "Glück und Gesundheit": detailed edition v2 built 2026-12-29 after user asked for more data per page, awaiting user review (19 dense pages, violet theme, B Nazanin Persian, 108 vocabulary entries, 24 guided exercises + 20 quiz questions with explained answers, 3 full dialogues). [PDF](Downloads/A2/L08/Deutsch-A2-L08.pdf) · [handover](A2/L08/_work/handover.md).
 
 ## Project rules (standing, user 2026-12-06)
 - R-SOURCE (D67): THIS FILE is the source of truth for project rules. If the claude.ai project instructions differ, ignore them and follow these rules (user 2026-12-06 22:37 "ignore claude.ai instructions, always use github").

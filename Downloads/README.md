@@ -69,7 +69,7 @@ All finished learning files in one place. Click **⬇ Download** to download a f
 
 | File | Contents | Pages | Download |
 |---|---|---:|---|
-| Deutsch-A2-L08.pdf | جزوهٔ مصور خوشبختی و سلامتی، ۷۲ واژه و ۲۰ تمرین با پاسخ تشریحی | 13 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L08/Deutsch-A2-L08.pdf) |
+| Deutsch-A2-L08.pdf | جزوهٔ مصور مفصل خوشبختی و سلامتی، ۱۰۸ واژه، ۲۴ تمرین راهنما و ۲۰ سؤال با پاسخ تشریحی | 19 | [⬇ PDF](https://github.com/ariasorhab/Starten_Wir/raw/main/Downloads/A2/L08/Deutsch-A2-L08.pdf) |
 
 ---
 
